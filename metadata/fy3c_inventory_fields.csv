@@ -1,0 +1,31 @@
+output_file,field_name,category,description,unit_or_format
+fy3c_inventory.csv,file_name,文件信息,HDF 文件名,文本
+fy3c_inventory.csv,file_path,文件信息,相对项目根目录的路径；外部目录则记录绝对路径,路径
+fy3c_inventory.csv,date,日期,产品日期，优先从文件名提取，失败时读取观测开始日期,YYYY-MM-DD
+fy3c_inventory.csv,read_status,读取状态,文件是否成功打开并完成字段检查,success/failed
+fy3c_inventory.csv,error_message,读取状态,读取失败时的异常类型和消息,文本
+fy3c_inventory.csv,satellite_name,产品元数据,卫星名称,文本
+fy3c_inventory.csv,sensor_name,产品元数据,传感器名称,文本
+fy3c_inventory.csv,dataset_name,产品元数据,产品数据集名称,文本
+fy3c_inventory.csv,projection_type,网格元数据,产品声明的投影或网格类型,文本
+fy3c_inventory.csv,resolution_x,网格元数据,X 方向空间分辨率,resolution_unit
+fy3c_inventory.csv,resolution_y,网格元数据,Y 方向空间分辨率,resolution_unit
+fy3c_inventory.csv,resolution_unit,网格元数据,分辨率单位,文本
+fy3c_inventory.csv,file_data_quality,质量元数据,生产方给出的文件级数据质量等级,等级
+fy3c_inventory.csv,vsm_a_exists,VSM_A,是否存在升轨土壤湿度数据集,布尔值
+fy3c_inventory.csv,vsm_a_shape,VSM_A,升轨数组形状,行x列
+fy3c_inventory.csv,vsm_a_dtype,VSM_A,升轨原始数组数据类型,NumPy dtype
+fy3c_inventory.csv,vsm_a_units,VSM_A,升轨物理值单位,文本
+fy3c_inventory.csv,vsm_a_valid_ratio,VSM_A,升轨有效像元数除以总网格像元数,0-1
+fy3c_inventory.csv,vsm_d_exists,VSM_D,是否存在降轨土壤湿度数据集,布尔值
+fy3c_inventory.csv,vsm_d_shape,VSM_D,降轨数组形状,行x列
+fy3c_inventory.csv,vsm_d_dtype,VSM_D,降轨原始数组数据类型,NumPy dtype
+fy3c_inventory.csv,vsm_d_units,VSM_D,降轨物理值单位,文本
+fy3c_inventory.csv,vsm_d_valid_ratio,VSM_D,降轨有效像元数除以总网格像元数,0-1
+fy3c_daily_inventory.csv,date,日期,产品日期，优先从文件名提取，失败时读取观测开始日期,YYYY-MM-DD
+fy3c_daily_inventory.csv,file_count,逐日汇总,该日期发现的 HDF 文件数,文件
+fy3c_daily_inventory.csv,has_ascending,逐日汇总,该日是否至少有一份可读的升轨数据,布尔值
+fy3c_daily_inventory.csv,has_descending,逐日汇总,该日是否至少有一份可读的降轨数据,布尔值
+fy3c_daily_inventory.csv,ascending_valid_ratio,逐日汇总,该日升轨有效像元比例,0-1
+fy3c_daily_inventory.csv,descending_valid_ratio,逐日汇总,该日降轨有效像元比例,0-1
+fy3c_daily_inventory.csv,daily_status,逐日汇总,日期状态：complete、missing_ascending、missing_descending、missing_both 或 read_error,枚举

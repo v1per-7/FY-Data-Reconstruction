@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.idea/
+
+# Generated figures and local data are not source code.
+outputs/
+data/

@@ -1,0 +1,8 @@
+cdsapi
+h5py
+matplotlib
+numpy
+requests
+
+# Archived flash-drought code additionally used:
+# netCDF4, pandas, scipy, GDAL, geopandas
