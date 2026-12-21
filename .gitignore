@@ -5,3 +5,11 @@ __pycache__/
 # Generated figures and local data are not source code.
 outputs/
 data/
+
+# Local credentials, virtual environment and archived runs
+/Earthdata_Token.txt
+/tmp/modis_env/
+/archive/01_早期模型实验/
+/archive/02_ERA5辅助实验/
+/archive/03_早期数据探索/
+/archive/04_开题及历史汇报/

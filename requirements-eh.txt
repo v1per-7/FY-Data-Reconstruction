@@ -1,0 +1,9 @@
+# Annual EH prototype; Python 3.12. Separate environment from neural experiments.
+numpy==1.26.1
+scipy==1.16.0
+h5py==3.16.0
+pyproj==3.7.2
+netCDF4==1.7.4
+matplotlib==3.10.3
+numba==0.61.2
+llvmlite==0.44.0

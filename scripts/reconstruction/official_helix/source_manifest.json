@@ -1,0 +1,23 @@
+{
+  "repository": "https://github.com/WenjieDu/PyPOTS",
+  "commit": "4d09d6c2990b2fe2a846dfd033daa095ce9a62ca",
+  "files": {
+    "backbone.py": {
+      "url": "https://raw.githubusercontent.com/WenjieDu/PyPOTS/4d09d6c2990b2fe2a846dfd033daa095ce9a62ca/pypots/nn/modules/helix/backbone.py",
+      "upstream_sha256": "77edc3d7b47abb45708c72a48492fd4ed5077de5aa21b5fac97d72804da0d436",
+      "local_sha256": "0c8496288426fa55b64cf4e8249c569e76ee9a3ed4f51b1a58646776c517c489"
+    },
+    "embedding.py": {
+      "url": "https://raw.githubusercontent.com/WenjieDu/PyPOTS/4d09d6c2990b2fe2a846dfd033daa095ce9a62ca/pypots/nn/modules/transformer/embedding.py",
+      "upstream_sha256": "4bc496d88bfc45fc14707623aaae5e688f2234ed4d20486fa9f1defbc4989093",
+      "local_sha256": "4bc496d88bfc45fc14707623aaae5e688f2234ed4d20486fa9f1defbc4989093"
+    },
+    "LICENSE": {
+      "url": "https://raw.githubusercontent.com/WenjieDu/PyPOTS/4d09d6c2990b2fe2a846dfd033daa095ce9a62ca/LICENSE",
+      "upstream_sha256": "dd2a7246a537117ab02bb7f3551a4b0dfa238c213d2d670d9defe0edc1f50785",
+      "local_sha256": "dd2a7246a537117ab02bb7f3551a4b0dfa238c213d2d670d9defe0edc1f50785"
+    }
+  },
+  "license": "BSD-3-Clause",
+  "changes": "Backbone imports the local PyPOTS positional-encoding module and disables visualization-only attention weight capture to use scaled dot-product attention. The FY adapter uses the PyPOTS backbone with 25 variables, two layers, and 64 or 128 hidden units. The shared trainer uses center-only MSE."
+}

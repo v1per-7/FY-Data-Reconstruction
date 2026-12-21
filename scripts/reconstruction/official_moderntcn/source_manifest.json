@@ -1,0 +1,30 @@
+{
+  "repository": "https://github.com/luodhhh/ModernTCN",
+  "commit": "56a9a2c018385cd5acef015378cae7f084d1b11c",
+  "files": [
+    {
+      "upstream_path": "ModernTCN-imputation/models/ModernTCN.py",
+      "local_path": "model.py",
+      "upstream_sha256": "d1ff4c4a25afcda5f2933580f67852ec692e1b2e533821ac98df79eb09eed863",
+      "local_sha256": "c4c80654ecbf23c10a3ac5d06cccca89d8569c409dbc77ea27c775476c1102df"
+    },
+    {
+      "upstream_path": "ModernTCN-imputation/models/ModernTCN_Layer.py",
+      "local_path": "layers.py",
+      "upstream_sha256": "b2291534c6a11ebd80882bed89f7cf8c76c721b8e0495294659f2c5b0fe88cea",
+      "local_sha256": "b2291534c6a11ebd80882bed89f7cf8c76c721b8e0495294659f2c5b0fe88cea"
+    },
+    {
+      "upstream_path": "ModernTCN-imputation/layers/RevIN.py",
+      "local_path": "revin.py",
+      "upstream_sha256": "486c3d24e2d776c066e21b6f57b3bd556f501c210c58941de4d00a0ca3484c6b",
+      "local_sha256": "486c3d24e2d776c066e21b6f57b3bd556f501c210c58941de4d00a0ca3484c6b"
+    },
+    {
+      "upstream_path": "LICENSE",
+      "local_path": "LICENSE",
+      "upstream_sha256": "3f320fee174a7b89f06e7b1ee02f3f70ce0e0d90fd565f35defb1e9cf8bb3e1f",
+      "local_sha256": "3f320fee174a7b89f06e7b1ee02f3f70ce0e0d90fd565f35defb1e9cf8bb3e1f"
+    }
+  ]
+}

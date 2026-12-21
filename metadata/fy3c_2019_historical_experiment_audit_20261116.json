@@ -1,0 +1,291 @@
+{
+  "audit_date": "2026-11-16",
+  "scope": "Read-only provenance/value verification, no training or model inference",
+  "historical_source": "D:\\风云数据\\FY-3C_VSM",
+  "historical_available_2019_files": 364,
+  "current_project_2019_files": 364,
+  "calendar_days": 365,
+  "missing_dates": [
+    "2019-06-19"
+  ],
+  "cache_sha256": "7b636d67277ce0aca479ea32e75b302fbe384c42c2429939e1c9c1854099ff60",
+  "selected_pixels": 4096,
+  "cached_2019_series_matches_fresh_project_hdf": true,
+  "original_saits_truth_and_mask_match": true,
+  "spatial_25pixel_windows_match_fresh_project_hdf": true,
+  "natural_gap_annual_observations_match": true,
+  "all_nan_dates_in_selected_series": [
+    "2019-06-19"
+  ],
+  "valid_selected_observations_by_month": {
+    "1": 55692,
+    "2": 52884,
+    "3": 65756,
+    "4": 75289,
+    "5": 83576,
+    "6": 75405,
+    "7": 77113,
+    "8": 83868,
+    "9": 86566,
+    "10": 78395,
+    "11": 61442,
+    "12": 56581
+  },
+  "test_windows": 2000,
+  "window_start_date_min": "2019-01-01",
+  "window_start_date_max": "2019-11-07",
+  "test_window_days": 31,
+  "lineage": [
+    {
+      "configuration": "outputs/experiments/fy3c_moderntcn_baseline/run_20261109_v1/suite_config.json",
+      "cache_sha256_match": true
+    },
+    {
+      "configuration": "outputs/experiments/fy3c_spatiotemporal_pilot/run_20261111_v1/run_config.json",
+      "cache_sha256_match": true
+    },
+    {
+      "configuration": "outputs/experiments/fy3c_cnn_moderntcn/run_20261113_v1/details/config.json",
+      "cache_sha256_match": true
+    }
+  ],
+  "stored_evaluation_label_checks": [
+    {
+      "experiment": "fy3c_saits_comparison/run_20261102_v1",
+      "file": "outputs\\experiments\\fy3c_saits_comparison\\run_20261102_v1\\A_31d_random_seed20261026\\test_predictions.npz",
+      "scored_truths_checked": 43631,
+      "match": true
+    },
+    {
+      "experiment": "fy3c_saits_comparison/run_20261102_v1",
+      "file": "outputs\\experiments\\fy3c_saits_comparison\\run_20261102_v1\\A_31d_random_seed20261027\\test_predictions.npz",
+      "scored_truths_checked": 43631,
+      "match": true
+    },
+    {
+      "experiment": "fy3c_saits_comparison/run_20261102_v1",
+      "file": "outputs\\experiments\\fy3c_saits_comparison\\run_20261102_v1\\A_31d_random_seed20261028\\test_predictions.npz",
+      "scored_truths_checked": 43631,
+      "match": true
+    },
+    {
+      "experiment": "fy3c_saits_comparison/run_20261102_v1",
+      "file": "outputs\\experiments\\fy3c_saits_comparison\\run_20261102_v1\\B_31d_mixed_seed20261026\\test_predictions.npz",
+      "scored_truths_checked": 43631,
+      "match": true
+    },
+    {
+      "experiment": "fy3c_saits_comparison/run_20261102_v1",
+      "file": "outputs\\experiments\\fy3c_saits_comparison\\run_20261102_v1\\B_31d_mixed_seed20261027\\test_predictions.npz",
+      "scored_truths_checked": 43631,
+      "match": true
+    },
+    {
+      "experiment": "fy3c_saits_comparison/run_20261102_v1",
+      "file": "outputs\\experiments\\fy3c_saits_comparison\\run_20261102_v1\\B_31d_mixed_seed20261028\\test_predictions.npz",
+      "scored_truths_checked": 43631,
+      "match": true
+    },
+    {
+      "experiment": "fy3c_saits_comparison/run_20261102_v1",
+      "file": "outputs\\experiments\\fy3c_saits_comparison\\run_20261102_v1\\C_61d_random_seed20261026\\test_predictions.npz",
+      "scored_truths_checked": 43631,
+      "match": true
+    },
+    {
+      "experiment": "fy3c_saits_comparison/run_20261102_v1",
+      "file": "outputs\\experiments\\fy3c_saits_comparison\\run_20261102_v1\\C_61d_random_seed20261027\\test_predictions.npz",
+      "scored_truths_checked": 43631,
+      "match": true
+    },
+    {
+      "experiment": "fy3c_saits_comparison/run_20261102_v1",
+      "file": "outputs\\experiments\\fy3c_saits_comparison\\run_20261102_v1\\C_61d_random_seed20261028\\test_predictions.npz",
+      "scored_truths_checked": 43631,
+      "match": true
+    },
+    {
+      "experiment": "fy3c_saits_comparison/run_20261102_v1",
+      "file": "outputs\\experiments\\fy3c_saits_comparison\\run_20261102_v1\\D_61d_mixed_seed20261026\\test_predictions.npz",
+      "scored_truths_checked": 43631,
+      "match": true
+    },
+    {
+      "experiment": "fy3c_saits_comparison/run_20261102_v1",
+      "file": "outputs\\experiments\\fy3c_saits_comparison\\run_20261102_v1\\D_61d_mixed_seed20261027\\test_predictions.npz",
+      "scored_truths_checked": 43631,
+      "match": true
+    },
+    {
+      "experiment": "fy3c_saits_comparison/run_20261102_v1",
+      "file": "outputs\\experiments\\fy3c_saits_comparison\\run_20261102_v1\\D_61d_mixed_seed20261028\\test_predictions.npz",
+      "scored_truths_checked": 43631,
+      "match": true
+    },
+    {
+      "experiment": "fy3c_moderntcn_baseline/run_20261109_v1",
+      "file": "outputs\\experiments\\fy3c_moderntcn_baseline\\run_20261109_v1\\details\\moderntcn_31d_random_seed20261026\\test_predictions.npz",
+      "scored_truths_checked": 43631,
+      "match": true
+    },
+    {
+      "experiment": "fy3c_moderntcn_baseline/run_20261109_v1",
+      "file": "outputs\\experiments\\fy3c_moderntcn_baseline\\run_20261109_v1\\details\\moderntcn_31d_random_seed20261027\\test_predictions.npz",
+      "scored_truths_checked": 43631,
+      "match": true
+    },
+    {
+      "experiment": "fy3c_moderntcn_baseline/run_20261109_v1",
+      "file": "outputs\\experiments\\fy3c_moderntcn_baseline\\run_20261109_v1\\details\\moderntcn_31d_random_seed20261028\\test_predictions.npz",
+      "scored_truths_checked": 43631,
+      "match": true
+    },
+    {
+      "experiment": "fy3c_moderntcn_baseline/run_20261109_v1",
+      "file": "outputs\\experiments\\fy3c_moderntcn_baseline\\run_20261109_v1\\details\\moderntcn_61d_random_seed20261026\\test_predictions.npz",
+      "scored_truths_checked": 43631,
+      "match": true
+    },
+    {
+      "experiment": "fy3c_moderntcn_baseline/run_20261109_v1",
+      "file": "outputs\\experiments\\fy3c_moderntcn_baseline\\run_20261109_v1\\details\\moderntcn_61d_random_seed20261027\\test_predictions.npz",
+      "scored_truths_checked": 43631,
+      "match": true
+    },
+    {
+      "experiment": "fy3c_moderntcn_baseline/run_20261109_v1",
+      "file": "outputs\\experiments\\fy3c_moderntcn_baseline\\run_20261109_v1\\details\\moderntcn_61d_random_seed20261028\\test_predictions.npz",
+      "scored_truths_checked": 43631,
+      "match": true
+    }
+  ],
+  "cnn_evaluation_month_coverage": [
+    {
+      "scene": "2019_center_random",
+      "n_scored": 8701,
+      "scored_by_month": {
+        "1": 622,
+        "2": 550,
+        "3": 708,
+        "4": 850,
+        "5": 925,
+        "6": 754,
+        "7": 748,
+        "8": 1011,
+        "9": 993,
+        "10": 866,
+        "11": 559,
+        "12": 115
+      }
+    },
+    {
+      "scene": "2019_center_gap7",
+      "n_scored": 9795,
+      "scored_by_month": {
+        "1": 697,
+        "2": 656,
+        "3": 833,
+        "4": 1051,
+        "5": 1044,
+        "6": 805,
+        "7": 822,
+        "8": 1183,
+        "9": 1163,
+        "10": 936,
+        "11": 605,
+        "12": 0
+      }
+    },
+    {
+      "scene": "2019_center_gap14",
+      "n_scored": 19704,
+      "scored_by_month": {
+        "1": 1391,
+        "2": 1332,
+        "3": 1645,
+        "4": 2053,
+        "5": 2115,
+        "6": 1725,
+        "7": 1641,
+        "8": 2384,
+        "9": 2307,
+        "10": 1902,
+        "11": 1209,
+        "12": 0
+      }
+    },
+    {
+      "scene": "2019_patch_random",
+      "n_scored": 8701,
+      "scored_by_month": {
+        "1": 622,
+        "2": 550,
+        "3": 708,
+        "4": 850,
+        "5": 925,
+        "6": 754,
+        "7": 748,
+        "8": 1011,
+        "9": 993,
+        "10": 866,
+        "11": 559,
+        "12": 115
+      }
+    },
+    {
+      "scene": "2019_patch_gap7",
+      "n_scored": 9795,
+      "scored_by_month": {
+        "1": 697,
+        "2": 656,
+        "3": 833,
+        "4": 1051,
+        "5": 1044,
+        "6": 805,
+        "7": 822,
+        "8": 1183,
+        "9": 1163,
+        "10": 936,
+        "11": 605,
+        "12": 0
+      }
+    },
+    {
+      "scene": "2019_patch_gap14",
+      "n_scored": 19704,
+      "scored_by_month": {
+        "1": 1391,
+        "2": 1332,
+        "3": 1645,
+        "4": 2053,
+        "5": 2115,
+        "6": 1725,
+        "7": 1641,
+        "8": 2384,
+        "9": 2307,
+        "10": 1902,
+        "11": 1209,
+        "12": 0
+      }
+    },
+    {
+      "scene": "2019_stripe_gap7",
+      "n_scored": 9795,
+      "scored_by_month": {
+        "1": 697,
+        "2": 656,
+        "3": 833,
+        "4": 1051,
+        "5": 1044,
+        "6": 805,
+        "7": 822,
+        "8": 1183,
+        "9": 1163,
+        "10": 936,
+        "11": 605,
+        "12": 0
+      }
+    }
+  ],
+  "conclusion": "Project-local Jan-Oct copies were absent; historical experiments used external 364-day 2019 data. No retraining/retesting is required solely because of this synchronization. June19 was already represented as a calendar-day NaN. Block-gap scoring lacks December because of fixed nonoverlapping-window placement; monthly balance is a separate evaluation improvement, not a data-copy repair."
+}

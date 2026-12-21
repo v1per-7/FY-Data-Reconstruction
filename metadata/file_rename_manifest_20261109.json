@@ -1,0 +1,142 @@
+[
+  {
+    "old": "scripts/exploration/explore_hdf.py",
+    "new": "scripts/exploration/inspect_fy3c_hdf.py",
+    "sha256_before": "eeffd4eb30fc34d058e5b71ab2ae45158ac4b06e48b741a53bac927472ac986d"
+  },
+  {
+    "old": "scripts/exploration/analyze_vsm.py",
+    "new": "scripts/exploration/plot_fy3c_vsm_daily.py",
+    "sha256_before": "b1857dc50552fc40a8ed7943b86c9a9f3582f178c970bf33f9bc016ca7bca6c0"
+  },
+  {
+    "old": "scripts/exploration/explore_full.py",
+    "new": "scripts/exploration/plot_fy3c_vsm_two_days.py",
+    "sha256_before": "d52cbbb062f4d069056709ecf1eeeba8c05dbd91369b5b216c18cfcc9988d65c"
+  },
+  {
+    "old": "scripts/exploration/compare_fy3c_era5.py",
+    "new": "scripts/exploration/compare_fy3c_era5_grid_mapping.py",
+    "sha256_before": "bfba358eb939a2d7e944dba30d2eec881b39dabe783cb5cfa6ea0390825fadeb"
+  },
+  {
+    "old": "scripts/exploration/analyze_fy3c_orbit_relationship_201601.py",
+    "new": "scripts/exploration/analyze_fy3c_orbit_relationship_2016q1.py",
+    "sha256_before": "4828cf73ab81b9adf4d5d358e8197aa0f0201d3fec7bbabecb77333e1f0e6c07"
+  },
+  {
+    "old": "scripts/exploration/analyze_fy3c_2016_observation_frequency.py",
+    "new": "scripts/exploration/analyze_fy3c_observation_frequency_2016.py",
+    "sha256_before": "fa83f720ccffbf6b41c1f190576a8425796e3333acee7e52940a2639ae3f039c"
+  },
+  {
+    "old": "scripts/reconstruction/train_fy3c_saits_pilot.py",
+    "new": "scripts/reconstruction/run_fy3c_saits_pilot.py",
+    "sha256_before": "30f8ab0821c519cdf9ef60a89ce413dcc0390a18eb244b3e75c44af656f1e51e"
+  },
+  {
+    "old": "scripts/reconstruction/saits_training.py",
+    "new": "scripts/reconstruction/fy3c_saits_training.py",
+    "sha256_before": "cd2db6fd502850d98863b190add5f7525c5d302bc7fe598a3eed48a506a783f6"
+  },
+  {
+    "old": "_tmp_inspect_nc.py",
+    "new": "scripts/quality/inspect_era5_land_netcdf.py",
+    "sha256_before": "2ef26f4dee74ab5e8ab45802c9ac6527a80a2add18f4b91b9d0e35fa20dc6427"
+  },
+  {
+    "old": "_tmp_pip.conf",
+    "new": "archive/environment/pip_ustc_example.conf",
+    "sha256_before": "a692f6abb2cb34036e7708e9aa4dc388a1dcb1f0052901a496349c944b16fb70"
+  },
+  {
+    "old": "outputs/figures/fy3c_orbit_relationship_2016_Q1",
+    "new": "outputs/figures/fy3c_orbit_relationship_2016q1",
+    "sha256_before": null
+  },
+  {
+    "old": "outputs/figures/fy3c_vsm_exploration.png",
+    "new": "outputs/figures/fy3c_vsm_20200101_20200102_exploration.png",
+    "sha256_before": "445183d3b0525ec92dc8f872e357afce62bdf3ea5a6023be70f6bf23b3dc9e59"
+  },
+  {
+    "old": "outputs/figures/fy3c_orbit_relationship_201601/pixel_common_valid_days.png",
+    "new": "outputs/figures/fy3c_orbit_relationship_201601/fy3c_orbit_201601_pixel_common_valid_days.png",
+    "sha256_before": "6c2ee3507635eb4822f8ba4662bddd88e98e60e9b6c27f9c73aa1b597c67adbf"
+  },
+  {
+    "old": "outputs/figures/fy3c_orbit_relationship_201601/pixel_temporal_bias_rmse.png",
+    "new": "outputs/figures/fy3c_orbit_relationship_201601/fy3c_orbit_201601_pixel_temporal_bias_rmse.png",
+    "sha256_before": "82e0db0778ded76e027bcfcb59e3e8df236f93090e56ae63a49ab94af8d57d88"
+  },
+  {
+    "old": "outputs/figures/fy3c_orbit_relationship_201601/pixel_temporal_correlations.png",
+    "new": "outputs/figures/fy3c_orbit_relationship_201601/fy3c_orbit_201601_pixel_temporal_correlations.png",
+    "sha256_before": "89196802cbbb447a2e300155621ec6eeac437d1f324e68ac17c1d7bb7bc2f0c6"
+  },
+  {
+    "old": "outputs/figures/fy3c_orbit_relationship_201601/selected_days_spatial_scatter.png",
+    "new": "outputs/figures/fy3c_orbit_relationship_201601/fy3c_orbit_201601_selected_days_spatial_scatter.png",
+    "sha256_before": "d0246c66faf27ce506f570182275fe7581856c58e43efd326ba17b71f17cb846"
+  },
+  {
+    "old": "outputs/figures/fy3c_orbit_relationship_2016q1/pixel_common_valid_days.png",
+    "new": "outputs/figures/fy3c_orbit_relationship_2016q1/fy3c_orbit_2016q1_pixel_common_valid_days.png",
+    "sha256_before": "d317ccc4ae88e742d804d6a783c6d2daa0e47610de0173cfc9bd529989c975b6"
+  },
+  {
+    "old": "outputs/figures/fy3c_orbit_relationship_2016q1/pixel_temporal_bias_rmse.png",
+    "new": "outputs/figures/fy3c_orbit_relationship_2016q1/fy3c_orbit_2016q1_pixel_temporal_bias_rmse.png",
+    "sha256_before": "2a8edb6a14a22b52ed778551aecde9a83b8b8bba10a5b6032423e2df7d986331"
+  },
+  {
+    "old": "outputs/figures/fy3c_orbit_relationship_2016q1/pixel_temporal_correlations.png",
+    "new": "outputs/figures/fy3c_orbit_relationship_2016q1/fy3c_orbit_2016q1_pixel_temporal_correlations.png",
+    "sha256_before": "28ceb7c82a38d03a479484a76d72d285236e0a63ac2c1a52431c3c2640d79c5b"
+  },
+  {
+    "old": "outputs/figures/fy3c_orbit_relationship_2016q1/selected_days_spatial_scatter.png",
+    "new": "outputs/figures/fy3c_orbit_relationship_2016q1/fy3c_orbit_2016q1_selected_days_spatial_scatter.png",
+    "sha256_before": "9b3e02a8094291f8888ae35d11dcd9edcb19e63b250c06fe426f364dec116f84"
+  },
+  {
+    "old": "data/ERA5_Land/ERA5-Land_vswl1_daily_mean_2016_global.nc",
+    "new": "data/ERA5_Land/ERA5-Land_swvl1_daily_mean_2016_global.nc",
+    "size_before": 1814057484
+  },
+  {
+    "old": "data/ERA5_Land/ERA5-Land_vswl1_daily_mean_20190101_20190228_global.nc",
+    "new": "data/ERA5_Land/ERA5-Land_swvl1_daily_mean_20190101_20190228_global.nc",
+    "size_before": 296057370
+  },
+  {
+    "old": "data/ERA5_Land/ERA5-Land_vswl1_daily_mean_20190301_20191031_global.nc",
+    "new": "data/ERA5_Land/ERA5-Land_swvl1_daily_mean_20190301_20191031_global.nc",
+    "size_before": 1231885909
+  },
+  {
+    "old": "data/ERA5_Land/ERA5-Land_vswl1_daily_mean_201911_global.nc",
+    "new": "data/ERA5_Land/ERA5-Land_swvl1_daily_mean_201911_global.nc",
+    "size_before": 152696686
+  },
+  {
+    "old": "data/ERA5_Land/ERA5-Land_vswl1_daily_mean_201912_global.nc",
+    "new": "data/ERA5_Land/ERA5-Land_swvl1_daily_mean_201912_global.nc",
+    "size_before": 161271117
+  },
+  {
+    "old": "data/ERA5_Land/ERA5-Land_vswl1_daily_mean_202001_global.nc",
+    "new": "data/ERA5_Land/ERA5-Land_swvl1_daily_mean_202001_global.nc",
+    "size_before": 157053349
+  },
+  {
+    "old": "outputs/figures/era5_land_vswl1_202001_preview.png",
+    "new": "outputs/figures/era5_land_swvl1_202001_preview.png",
+    "size_before": 1403198
+  },
+  {
+    "old": "requirements-saits.txt",
+    "new": "requirements-reconstruction.txt",
+    "size_before": 281
+  }
+]

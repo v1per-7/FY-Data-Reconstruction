@@ -1,0 +1,28 @@
+{
+  "repository": "https://github.com/tongnie/ImputeFormer",
+  "commit": "1c3868cf499951ac43b4fc7280593fbb745f58c7",
+  "files": {
+    "model.py": {
+      "url": "https://raw.githubusercontent.com/tongnie/ImputeFormer/1c3868cf499951ac43b4fc7280593fbb745f58c7/experiments/imputeformer/models/ImputeFormer.py",
+      "upstream_sha256": "e5c85644a587c207e2f0cfcd623118d15ad855bbccd01972a6783a40b1f51278",
+      "local_sha256": "1a2a4020c41f7688a7cbd170ec3e1b1309297e906781194cabb8fe2e3ff1ef50"
+    },
+    "Attention_layers.py": {
+      "url": "https://raw.githubusercontent.com/tongnie/ImputeFormer/1c3868cf499951ac43b4fc7280593fbb745f58c7/experiments/imputeformer/models/Attention_layers.py",
+      "upstream_sha256": "02c777501b84d6b0f6b9af2a08dfced9b81a47ea2fae64186268422a02634eec",
+      "local_sha256": "b0908db26e6aeed294b8fc947ae5d31d5271f738fb5ed0e5d1cff179ae74d671"
+    },
+    "mlp.py": {
+      "url": "https://raw.githubusercontent.com/tongnie/ImputeFormer/1c3868cf499951ac43b4fc7280593fbb745f58c7/experiments/tsl/nn/blocks/encoders/mlp.py",
+      "upstream_sha256": "13bc0c8a6b61433a1a6e1cf2b28e6df54a8ac2a95fbc765bed425bbe4e90d9ba",
+      "reference_only": true
+    },
+    "LICENSE": {
+      "url": "https://raw.githubusercontent.com/tongnie/ImputeFormer/1c3868cf499951ac43b4fc7280593fbb745f58c7/LICENSE",
+      "upstream_sha256": "291e46d9606c6ccf9c4166901dcf427d209b02c133f6bb6c8abc94af3d6804d9",
+      "local_sha256": "291e46d9606c6ccf9c4166901dcf427d209b02c133f6bb6c8abc94af3d6804d9"
+    }
+  },
+  "license": "MIT",
+  "changes": "Replaced tsl two-layer ReLU MLP plus readout with equivalent torch layers; replaced einops repeat with torch expand. Explicitly append the observation mask after zeroing masked inputs and omit calendar covariates. Set 25 nodes, 31 steps, and 96-dimensional learned embeddings. The shared trainer uses center-only MSE."
+}

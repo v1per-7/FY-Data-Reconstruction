@@ -1,0 +1,370 @@
+{
+  "status": "complete",
+  "date": "2026-11-16",
+  "source_root": "D:\\风云数据\\ERA5-land_VSM",
+  "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\ERA5_Land",
+  "external_source_unchanged": true,
+  "variable": "swvl1",
+  "years": [
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020
+  ],
+  "expected_days": 2557,
+  "annual_files": [
+    {
+      "path": "D:\\风云数据\\ERA5-land_VSM\\derived-era5-land-daily-statistics_20140101_20141231.nc",
+      "bytes": 1805647334,
+      "first_date": "2014-01-01",
+      "last_date": "2014-12-31",
+      "days": 365,
+      "variable": "swvl1",
+      "units": "m**3 m**-3",
+      "shape": [
+        365,
+        1801,
+        3600
+      ],
+      "consecutive_daily": true,
+      "history": "2026-08-28T09:26 GRIB to CDM+CF via cfgrib-0.9.15.1/ecCodes-2.48.0 with {\"source\": \"volumetric_soil_water_layer_1.grib\", \"filter_by_keys\": {}, \"encode_cf\": [\"parameter\", \"time\", \"geography\", \"vertical\"]}\nearthkit.transforms.temporal.daily_reduce(volumetric_soil_water_layer_1_0, how=mean, **{'time_shift': {'hours': 0}})",
+      "sample_payload_readable": true,
+      "year": 2014,
+      "sha256": "ae44a867b679d7ef4fa2ad46b5d90a347e6343c0b79c032a9c41e1c43741f719",
+      "project_path": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\ERA5_Land\\ERA5-Land_swvl1_daily_mean_2014_global.nc",
+      "action": "copied_and_standardized_filename",
+      "verified": true
+    },
+    {
+      "path": "D:\\风云数据\\ERA5-land_VSM\\derived-era5-land-daily-statistics_20150101_20151231.nc",
+      "bytes": 1807279850,
+      "first_date": "2015-01-01",
+      "last_date": "2015-12-31",
+      "days": 365,
+      "variable": "swvl1",
+      "units": "m**3 m**-3",
+      "shape": [
+        365,
+        1801,
+        3600
+      ],
+      "consecutive_daily": true,
+      "history": "2026-08-28T03:03 GRIB to CDM+CF via cfgrib-0.9.15.1/ecCodes-2.48.0 with {\"source\": \"volumetric_soil_water_layer_1.grib\", \"filter_by_keys\": {}, \"encode_cf\": [\"parameter\", \"time\", \"geography\", \"vertical\"]}\nearthkit.transforms.temporal.daily_reduce(volumetric_soil_water_layer_1_0, how=mean, **{'time_shift': {'hours': 0}})",
+      "sample_payload_readable": true,
+      "year": 2015,
+      "sha256": "a6cfaac1a37be67170acf171f90ca9e36ca0725c15b4c0d4ceb584886681ec55",
+      "project_path": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\ERA5_Land\\ERA5-Land_swvl1_daily_mean_2015_global.nc",
+      "action": "copied_and_standardized_filename",
+      "verified": true
+    },
+    {
+      "path": "D:\\风云数据\\ERA5-land_VSM\\derived-era5-land-daily-statistics_20160101_20161231.nc",
+      "bytes": 1814057484,
+      "first_date": "2016-01-01",
+      "last_date": "2016-12-31",
+      "days": 366,
+      "variable": "swvl1",
+      "units": "m**3 m**-3",
+      "shape": [
+        366,
+        1801,
+        3600
+      ],
+      "consecutive_daily": true,
+      "history": "2026-08-26T10:52 GRIB to CDM+CF via cfgrib-0.9.15.1/ecCodes-2.48.0 with {\"source\": \"volumetric_soil_water_layer_1.grib\", \"filter_by_keys\": {}, \"encode_cf\": [\"parameter\", \"time\", \"geography\", \"vertical\"]}\nearthkit.transforms.temporal.daily_reduce(volumetric_soil_water_layer_1_0, how=mean, **{'time_shift': {'hours': 0}})",
+      "sample_payload_readable": true,
+      "year": 2016,
+      "sha256": "38eed06befc8a0852f15a7faff901d2f1187edf9e4fb8f2f1620995558267bd6",
+      "project_path": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\ERA5_Land\\ERA5-Land_swvl1_daily_mean_2016_global.nc",
+      "action": "retained_identical_annual_file",
+      "verified": true
+    },
+    {
+      "path": "D:\\风云数据\\ERA5-land_VSM\\derived-era5-land-daily-statistics_20170101_20171231.nc",
+      "bytes": 1819837811,
+      "first_date": "2017-01-01",
+      "last_date": "2017-12-31",
+      "days": 365,
+      "variable": "swvl1",
+      "units": "m**3 m**-3",
+      "shape": [
+        365,
+        1801,
+        3600
+      ],
+      "consecutive_daily": true,
+      "history": "2026-08-26T04:15 GRIB to CDM+CF via cfgrib-0.9.15.1/ecCodes-2.48.0 with {\"source\": \"volumetric_soil_water_layer_1.grib\", \"filter_by_keys\": {}, \"encode_cf\": [\"parameter\", \"time\", \"geography\", \"vertical\"]}\nearthkit.transforms.temporal.daily_reduce(volumetric_soil_water_layer_1_0, how=mean, **{'time_shift': {'hours': 0}})",
+      "sample_payload_readable": true,
+      "year": 2017,
+      "sha256": "f76c3ef4af7a59a642ff8e0c2af25537542f9f9dfd39d1f809c51165e9e1cf74",
+      "project_path": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\ERA5_Land\\ERA5-Land_swvl1_daily_mean_2017_global.nc",
+      "action": "copied_and_standardized_filename",
+      "verified": true
+    },
+    {
+      "path": "D:\\风云数据\\ERA5-land_VSM\\derived-era5-land-daily-statistics_20180101_20181231.nc",
+      "bytes": 1806686905,
+      "first_date": "2018-01-01",
+      "last_date": "2018-12-31",
+      "days": 365,
+      "variable": "swvl1",
+      "units": "m**3 m**-3",
+      "shape": [
+        365,
+        1801,
+        3600
+      ],
+      "consecutive_daily": true,
+      "history": "2026-08-23T00:15 GRIB to CDM+CF via cfgrib-0.9.15.1/ecCodes-2.48.0 with {\"source\": \"volumetric_soil_water_layer_1.grib\", \"filter_by_keys\": {}, \"encode_cf\": [\"parameter\", \"time\", \"geography\", \"vertical\"]}\nearthkit.transforms.temporal.daily_reduce(volumetric_soil_water_layer_1_0, how=mean, **{'time_shift': {'hours': 0}})",
+      "sample_payload_readable": true,
+      "year": 2018,
+      "sha256": "55547dd1499a811185442c9bd2b933a2f86d77446af70b6d0de14f918220acad",
+      "project_path": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\ERA5_Land\\ERA5-Land_swvl1_daily_mean_2018_global.nc",
+      "action": "copied_and_standardized_filename",
+      "verified": true
+    },
+    {
+      "path": "D:\\风云数据\\ERA5-land_VSM\\derived-era5-land-daily-statistics_20190101_20191231.nc.nc",
+      "bytes": 1825901814,
+      "first_date": "2019-01-01",
+      "last_date": "2019-12-31",
+      "days": 365,
+      "variable": "swvl1",
+      "units": "m**3 m**-3",
+      "shape": [
+        365,
+        1801,
+        3600
+      ],
+      "consecutive_daily": true,
+      "history": "2026-08-30T01:17 GRIB to CDM+CF via cfgrib-0.9.15.1/ecCodes-2.48.0 with {\"source\": \"volumetric_soil_water_layer_1.grib\", \"filter_by_keys\": {}, \"encode_cf\": [\"parameter\", \"time\", \"geography\", \"vertical\"]}\nearthkit.transforms.temporal.daily_reduce(volumetric_soil_water_layer_1_0, how=mean, **{'time_shift': {'hours': 0}})",
+      "sample_payload_readable": true,
+      "year": 2019,
+      "sha256": "8a3c930bc6c1b71082402972527f882c45c371d1dcaa80124e8d284ba8abcf06",
+      "project_path": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\ERA5_Land\\ERA5-Land_swvl1_daily_mean_2019_global.nc",
+      "action": "copied_and_standardized_filename",
+      "verified": true
+    },
+    {
+      "path": "D:\\风云数据\\ERA5-land_VSM\\derived-era5-land-daily-statistics_20200101_20201231.nc",
+      "bytes": 1809938464,
+      "first_date": "2020-01-01",
+      "last_date": "2020-12-31",
+      "days": 366,
+      "variable": "swvl1",
+      "units": "m**3 m**-3",
+      "shape": [
+        366,
+        1801,
+        3600
+      ],
+      "consecutive_daily": true,
+      "history": "2026-08-30T06:30 GRIB to CDM+CF via cfgrib-0.9.15.1/ecCodes-2.48.0 with {\"source\": \"volumetric_soil_water_layer_1.grib\", \"filter_by_keys\": {}, \"encode_cf\": [\"parameter\", \"time\", \"geography\", \"vertical\"]}\nearthkit.transforms.temporal.daily_reduce(volumetric_soil_water_layer_1_0, how=mean, **{'time_shift': {'hours': 0}})",
+      "sample_payload_readable": true,
+      "year": 2020,
+      "sha256": "b67ac99ac5503314b0303b02429bf3bd523cf3905f7dec43e9dc5b77bbb8faa4",
+      "project_path": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\ERA5_Land\\ERA5-Land_swvl1_daily_mean_2020_global.nc",
+      "action": "copied_and_standardized_filename",
+      "verified": true
+    }
+  ],
+  "replaced_fragments": [
+    {
+      "path": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\ERA5_Land\\ERA5-Land_swvl1_daily_mean_2016_global.nc",
+      "bytes": 1814057484,
+      "first_date": "2016-01-01",
+      "last_date": "2016-12-31",
+      "days": 366,
+      "variable": "swvl1",
+      "units": "m**3 m**-3",
+      "shape": [
+        366,
+        1801,
+        3600
+      ],
+      "consecutive_daily": true,
+      "history": "2026-08-26T10:52 GRIB to CDM+CF via cfgrib-0.9.15.1/ecCodes-2.48.0 with {\"source\": \"volumetric_soil_water_layer_1.grib\", \"filter_by_keys\": {}, \"encode_cf\": [\"parameter\", \"time\", \"geography\", \"vertical\"]}\nearthkit.transforms.temporal.daily_reduce(volumetric_soil_water_layer_1_0, how=mean, **{'time_shift': {'hours': 0}})",
+      "sample_payload_readable": true,
+      "sha256": "38eed06befc8a0852f15a7faff901d2f1187edf9e4fb8f2f1620995558267bd6",
+      "replacement_year": 2016,
+      "comparison": {
+        "exact_values_equal": true,
+        "comparison": "SHA256 identical entire file"
+      },
+      "action": "retained_as_canonical_annual_file"
+    },
+    {
+      "path": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\ERA5_Land\\ERA5-Land_swvl1_daily_mean_20190101_20190228_global.nc",
+      "bytes": 296057370,
+      "first_date": "2019-01-01",
+      "last_date": "2019-02-28",
+      "days": 59,
+      "variable": "swvl1",
+      "units": "m**3 m**-3",
+      "shape": [
+        59,
+        1801,
+        3600
+      ],
+      "consecutive_daily": true,
+      "history": "2026-08-25T03:17 GRIB to CDM+CF via cfgrib-0.9.15.1/ecCodes-2.48.0 with {\"source\": \"volumetric_soil_water_layer_1.grib\", \"filter_by_keys\": {}, \"encode_cf\": [\"parameter\", \"time\", \"geography\", \"vertical\"]}\nearthkit.transforms.temporal.daily_reduce(volumetric_soil_water_layer_1_0, how=mean, **{'time_shift': {'hours': 0}})",
+      "sample_payload_readable": true,
+      "sha256": "235930f06aab4b76883eb59db76b3fac1d852e92da36d75cdd769046420315ab",
+      "replacement_year": 2019,
+      "comparison": {
+        "comparison": "every overlapping swvl1 element; exact equality, NaNs equal",
+        "overlap_days": 59,
+        "total_elements": 382532400,
+        "exact_values_equal": true,
+        "unequal_elements": 0,
+        "finite_pair_count": 130558917,
+        "missing_mask_mismatch": 0,
+        "differing_finite_values": 0,
+        "max_absolute_difference": 0.0,
+        "mean_new_minus_old": 0.0,
+        "rmse_difference": 0.0
+      },
+      "action": "removed_verified_redundant_fragment"
+    },
+    {
+      "path": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\ERA5_Land\\ERA5-Land_swvl1_daily_mean_20190301_20191031_global.nc",
+      "bytes": 1231885909,
+      "first_date": "2019-03-01",
+      "last_date": "2019-10-31",
+      "days": 245,
+      "variable": "swvl1",
+      "units": "m**3 m**-3",
+      "shape": [
+        245,
+        1801,
+        3600
+      ],
+      "consecutive_daily": true,
+      "history": "2026-08-25T07:13 GRIB to CDM+CF via cfgrib-0.9.15.1/ecCodes-2.48.0 with {\"source\": \"volumetric_soil_water_layer_1.grib\", \"filter_by_keys\": {}, \"encode_cf\": [\"parameter\", \"time\", \"geography\", \"vertical\"]}\nearthkit.transforms.temporal.daily_reduce(volumetric_soil_water_layer_1_0, how=mean, **{'time_shift': {'hours': 0}})",
+      "sample_payload_readable": true,
+      "sha256": "d374c34c9d2362c4eac0d772e526acee884ae9bb9204f5ad9b348ccf6e6936d9",
+      "replacement_year": 2019,
+      "comparison": {
+        "comparison": "every overlapping swvl1 element; exact equality, NaNs equal",
+        "overlap_days": 245,
+        "total_elements": 1588482000,
+        "exact_values_equal": true,
+        "unequal_elements": 0,
+        "finite_pair_count": 542151435,
+        "missing_mask_mismatch": 0,
+        "differing_finite_values": 0,
+        "max_absolute_difference": 0.0,
+        "mean_new_minus_old": 0.0,
+        "rmse_difference": 0.0
+      },
+      "action": "removed_verified_redundant_fragment"
+    },
+    {
+      "path": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\ERA5_Land\\ERA5-Land_swvl1_daily_mean_201911_global.nc",
+      "bytes": 152696686,
+      "first_date": "2019-11-01",
+      "last_date": "2019-11-30",
+      "days": 30,
+      "variable": "swvl1",
+      "units": "m**3 m**-3",
+      "shape": [
+        30,
+        1801,
+        3600
+      ],
+      "consecutive_daily": true,
+      "history": "2026-08-20T08:30 GRIB to CDM+CF via cfgrib-0.9.15.1/ecCodes-2.48.0 with {\"source\": \"volumetric_soil_water_layer_1.grib\", \"filter_by_keys\": {}, \"encode_cf\": [\"parameter\", \"time\", \"geography\", \"vertical\"]}\nearthkit.transforms.temporal.daily_reduce(volumetric_soil_water_layer_1_0, how=mean, **{'time_shift': {'hours': 0}})",
+      "sample_payload_readable": true,
+      "sha256": "8e5922f9f58dca3c1d04e186c054137e092454305ace170c88165e5dd778eae8",
+      "replacement_year": 2019,
+      "comparison": {
+        "comparison": "every overlapping swvl1 element; exact equality, NaNs equal",
+        "overlap_days": 30,
+        "total_elements": 194508000,
+        "exact_values_equal": true,
+        "unequal_elements": 0,
+        "finite_pair_count": 66385890,
+        "missing_mask_mismatch": 0,
+        "differing_finite_values": 0,
+        "max_absolute_difference": 0.0,
+        "mean_new_minus_old": 0.0,
+        "rmse_difference": 0.0
+      },
+      "action": "removed_verified_redundant_fragment"
+    },
+    {
+      "path": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\ERA5_Land\\ERA5-Land_swvl1_daily_mean_201912_global.nc",
+      "bytes": 161271117,
+      "first_date": "2019-12-01",
+      "last_date": "2019-12-31",
+      "days": 31,
+      "variable": "swvl1",
+      "units": "m**3 m**-3",
+      "shape": [
+        31,
+        1801,
+        3600
+      ],
+      "consecutive_daily": true,
+      "history": "2026-08-20T07:58 GRIB to CDM+CF via cfgrib-0.9.15.1/ecCodes-2.48.0 with {\"source\": \"volumetric_soil_water_layer_1.grib\", \"filter_by_keys\": {}, \"encode_cf\": [\"parameter\", \"time\", \"geography\", \"vertical\"]}\nearthkit.transforms.temporal.daily_reduce(volumetric_soil_water_layer_1_0, how=mean, **{'time_shift': {'hours': 0}})",
+      "sample_payload_readable": true,
+      "sha256": "7fc4af98c0695f72a1d7bee3e2a662f833f2894e84ef7f0a11d5ef36daeee0af",
+      "replacement_year": 2019,
+      "comparison": {
+        "comparison": "every overlapping swvl1 element; exact equality, NaNs equal",
+        "overlap_days": 31,
+        "total_elements": 200991600,
+        "exact_values_equal": true,
+        "unequal_elements": 0,
+        "finite_pair_count": 68598753,
+        "missing_mask_mismatch": 0,
+        "differing_finite_values": 0,
+        "max_absolute_difference": 0.0,
+        "mean_new_minus_old": 0.0,
+        "rmse_difference": 0.0
+      },
+      "action": "removed_verified_redundant_fragment"
+    },
+    {
+      "path": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\ERA5_Land\\ERA5-Land_swvl1_daily_mean_202001_global.nc",
+      "bytes": 157053349,
+      "first_date": "2020-01-01",
+      "last_date": "2020-01-31",
+      "days": 31,
+      "variable": "swvl1",
+      "units": "m**3 m**-3",
+      "shape": [
+        31,
+        1801,
+        3600
+      ],
+      "consecutive_daily": true,
+      "history": "2026-08-16T12:25 GRIB to CDM+CF via cfgrib-0.9.15.1/ecCodes-2.48.0 with {\"source\": \"volumetric_soil_water_layer_1.grib\", \"filter_by_keys\": {}, \"encode_cf\": [\"parameter\", \"time\", \"geography\", \"vertical\"]}\nearthkit.transforms.temporal.daily_reduce(volumetric_soil_water_layer_1_0, how=mean, **{'time_shift': {'hours': 0}})",
+      "sample_payload_readable": true,
+      "sha256": "5846a6ec4915670bf93d21514919a6ff4bdebeb19da95b5e67ee934210659ccf",
+      "replacement_year": 2020,
+      "comparison": {
+        "comparison": "every overlapping swvl1 element; exact equality, NaNs equal",
+        "overlap_days": 31,
+        "total_elements": 200991600,
+        "exact_values_equal": true,
+        "unequal_elements": 0,
+        "finite_pair_count": 68598753,
+        "missing_mask_mismatch": 0,
+        "differing_finite_values": 0,
+        "max_absolute_difference": 0.0,
+        "mean_new_minus_old": 0.0,
+        "rmse_difference": 0.0
+      },
+      "action": "removed_verified_redundant_fragment"
+    }
+  ],
+  "final_files": 7,
+  "final_bytes": 12689349662,
+  "available_dates": 2557,
+  "missing_dates": [],
+  "duplicate_dates": 0
+}

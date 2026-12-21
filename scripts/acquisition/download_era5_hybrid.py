@@ -167,7 +167,13 @@ def main() -> int:
     succeeded, failed = 0, []
     total_months = args.end_month - args.start_month + 1
     for index, month in enumerate(range(args.start_month, args.end_month + 1), 1):
-        output_path = output_dir / f"ERA5-Land_vswl1_daily_mean_{args.year:04d}{month:02d}_global.nc"
+        output_path = output_dir / f"ERA5-Land_swvl1_daily_mean_{args.year:04d}{month:02d}_global.nc"
+        # External download folders may still use the historical misspelling.
+        legacy_path = output_path.with_name(output_path.name.replace("swvl1", "vswl1"))
+        if not output_path.exists() and not output_path.with_suffix(output_path.suffix + ".part").exists():
+            if legacy_path.exists() or legacy_path.with_suffix(legacy_path.suffix + ".part").exists():
+                output_path = legacy_path
+                print(f"    [兼容旧命名] 继续使用已有文件或断点：{output_path.name}")
         steps = calendar.monthrange(args.year, month)[1]
         print(f"\n[{index}/{total_months}] {args.year:04d}-{month:02d}")
         try:

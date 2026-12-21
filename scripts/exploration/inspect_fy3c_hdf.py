@@ -3,7 +3,7 @@ import numpy as np
 from pathlib import Path
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
-filepath = PROJECT_ROOT / "data" / "FY3C_VSM_2020_1.1-2" / "FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20200101_POAD_025KM_MS.HDF"
+filepath = PROJECT_ROOT / "data" / "FY3C_VSM_202001" / "FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20200101_POAD_025KM_MS.HDF"
 
 def print_structure(name, obj):
     """递归打印HDF5文件结构"""

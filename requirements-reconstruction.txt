@@ -1,0 +1,7 @@
+# Isolated FY-3C reconstruction experiments: SAITS and ModernTCN (Python 3.12).
+# Official model cores are vendored; no PyPOTS/einops installation is required.
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.11.0+cu128
+numpy==1.26.4
+h5py==3.16.0
+matplotlib==3.10.7

@@ -1,0 +1,18 @@
+{
+  "repository": "https://github.com/Oppenheimerdinger/T1",
+  "commit": "823b76aab57a2e60eb5029caab06fdfec8b19256",
+  "files": {
+    "model.py": {
+      "url": "https://raw.githubusercontent.com/Oppenheimerdinger/T1/823b76aab57a2e60eb5029caab06fdfec8b19256/models/T1.py",
+      "upstream_sha256": "3f87aac66745029a88907b7ce65766d3ce5f785a6d4190f6343f9649d4ad3de8",
+      "local_sha256": "3f87aac66745029a88907b7ce65766d3ce5f785a6d4190f6343f9649d4ad3de8"
+    },
+    "LICENSE": {
+      "url": "https://raw.githubusercontent.com/Oppenheimerdinger/T1/823b76aab57a2e60eb5029caab06fdfec8b19256/LICENSE",
+      "upstream_sha256": "f4d5465131eb99397d1ca666023cea25661e5b3d9e386db049af300005ad6986",
+      "local_sha256": "f4d5465131eb99397d1ca666023cea25661e5b3d9e386db049af300005ad6986"
+    }
+  },
+  "license": "MIT",
+  "changes": "Upstream model.py is unchanged. FY adapter configures 25 channels, two stages, a 31-day window, and an observation mask. The shared trainer uses center-only MSE."
+}

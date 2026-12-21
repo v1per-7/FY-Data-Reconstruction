@@ -1,0 +1,3787 @@
+{
+  "status": "complete",
+  "date": "2026-11-16",
+  "source_root": "D:\\风云数据\\FY-3C_VSM",
+  "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019",
+  "expected_days": 365,
+  "available_dates": 364,
+  "missing_dates": [
+    "2019-06-19"
+  ],
+  "source_unchanged": true,
+  "files": [
+    {
+      "date": "2019-01-01",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190101_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190101_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "590090bca7c96e67106c20059cc43d23d0be23c1630e873d83800b4d05f0b331",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-01-02",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190102_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190102_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "01a203b58bd54f5c9d77062f50f5da5bf7657d7c7ec0f06d0ce816496c8e230b",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-01-03",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190103_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190103_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "107070948bdd4597eed237ef1ac904047b67c0e20f6ebfed04c3a45c26be9485",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-01-04",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190104_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190104_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "6899b322f9a635b000c55b14dcd2214aa2bb66b9f0a705db5290f0ab928580a4",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-01-05",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190105_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190105_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "77f1ec98dc4bb16b2e8fd2af9145fdd4e2462910337218dc786a788d574ebf3a",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-01-06",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190106_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190106_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "b93e7af16ea796c50aa9424b55a52f3dd3d66a8aa0c3552145e30a823d202af3",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-01-07",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190107_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190107_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "7743b1dedef153fa57961fd1478455b80249fda169e5681b3ffff3e01fdb0ff3",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-01-08",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190108_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190108_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "913674e6a9ec4bde40c81027c5da4fdca411fd70c839ddb19e2b03c00eb75caa",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-01-09",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190109_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190109_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "f41e8df709287dcfd1803c4bca02b38e0ed96ee12c604217558637d965cd3b2b",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-01-10",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190110_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190110_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "02be207851fad71165e44410003b4ed56bb6fb24c10902a2ea11915339812139",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-01-11",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190111_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190111_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "cb86e10fbe80d518466060d6416ef78da1819c6691886bdc2b8d140738c93e2b",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-01-12",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190112_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190112_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "2b20a93938ed7eb0e0a5b27067618bbac2ac8d9e3a048955ab381036c8ac07f6",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-01-13",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190113_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190113_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "5d30e7fe35c04712271029d7ed719ad08b7551ffc409605017aeab8d98dd528a",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-01-14",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190114_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190114_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "eeea78c468b6aab4258b2241139db0cf052340014598c71acf93efdab17ef95a",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-01-15",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190115_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190115_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "71cf582dbe30f0a985d984adb6d0d9a9838b3a8c92d50bb9bc43cfd2cd408a7c",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-01-16",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190116_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190116_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "fb59ef15a70c6d2eee4b8d10ca6f6cd20364fce11a0b9660a2eba2343db5f88e",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-01-17",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190117_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190117_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "e446b9f0e73bd30dcacf3f24285a4dcc14133617d8fdbd3774662798112a4ec2",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-01-18",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190118_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190118_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "0ad590b4bb807af968017225299c4c4da482d75c4b0ef9efc74379e9809b7621",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-01-19",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190119_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190119_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "59497ad1ba5a5887a9693d955983356363b5e0fa09d745150e321cb4ee408b2c",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-01-20",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190120_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190120_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "35d7fe821bcf7ca505f6f89ce422b68b986395d2f22bab61a809ef233f068a11",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-01-21",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190121_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190121_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "2e28e6c0403b4fc1b18f9d7c5f6f085f38249fdaec63bc1775f2afce403e85d5",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-01-22",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190122_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190122_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "0cf40bf51691ecf64e4649503295635ad7a7c694770ef86cf0ff684c4955bcfc",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-01-23",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190123_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190123_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "c27b7448e50b0f57a54e1d88ccb22cfbec96f17352725ba2bfd49f35611ed0b8",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-01-24",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190124_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190124_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "025e5a2efd03a84785e6c8cf9b3211e8111b4873a4d19c2a45bc3b0557b3862c",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-01-25",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190125_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190125_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "d883ebf8f4785860ddaf50a92894aa9147c3c394fd18c59130160fab18108e72",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-01-26",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190126_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190126_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "b5a32c2f2fb5dbf7fba2a876073baca661e69c9896c02b39b816bbf2f913ee3e",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-01-27",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190127_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190127_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "9653182e05c5d8940701f8406557b3da1cf2b37fd975f43ca4f237e4ed9f29b8",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-01-28",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190128_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190128_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "699d9c919c801780ef0d36854060c6045d77b0aac4f9ae1cd547011492a305bc",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-01-29",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190129_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190129_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "10e431436f1ecc20a3a165c2792e68d6f83ca7c91716e0426ecf1dd46409bb59",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-01-30",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190130_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190130_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "9246250c8fa18607715e3340ea77124fdda0a8dd6435a2d0a5c86b6bd45d5b21",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-01-31",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190131_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190131_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "e6dec894ec02a8abb5b35c0ad44ea62c344ba316543d92671a73038a664ce245",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-02-01",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190201_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190201_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "fa7239edbff59633d613ce8d2368b89031a226c7bf006e50c5e299c372dffff4",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-02-02",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190202_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190202_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "e9dd9d04adf2c5477c73b6adf68ad8849816759c32ce057b372b3083dda0ac2a",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-02-03",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190203_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190203_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "e9c392b0a337f7fb5deda154cc4bca03cc0e289075b7e18fc6cb95ee5470ee9a",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-02-04",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190204_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190204_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "a2e43f66de12f6abe47a1ded39502717cb5f2e467df1ea2b4b826327152046df",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-02-05",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190205_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190205_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "0ee7ad91e2e92140dbbb2c271ab1cb3e10e22ca942209874e0577e1d2f935127",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-02-06",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190206_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190206_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "07e8d035bb225fade9e3784c3536f3de025dd1d03913603b427fc0b8f890a125",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-02-07",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190207_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190207_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "314d5d03ae90a81b700c9dc84b4893d4efa92739d45654bab59734832e8e5088",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-02-08",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190208_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190208_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "02746512c49eed9e245ebd9151ccbe6835cb0698643af673cccaacdd2f515e8e",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-02-09",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190209_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190209_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "cd4f90eea59c0bd61c1d834e903d62ac319bf080216f07003745588fb51031de",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-02-10",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190210_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190210_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "d36923e16dc41a7d2808b4e9ea66136aa2d310974580bfdd987372354a8755eb",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-02-11",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190211_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190211_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "f5029ec7d17e8a23f0df4c9c9867bf38c40d2e0169c005a87cde1a478f15214b",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-02-12",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190212_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190212_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "6daf6e655faf1fb7eeff03853ebffcf459b76f4e896d4e0ae169fe61b8f9e62e",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-02-13",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190213_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190213_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "38024b432eb7745f9a813457a085455e38f974d952405f4221f49e9a7fc16b99",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-02-14",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190214_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190214_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "8d3f9496630334e62bb70511e9d00ec7a6899fd9cc53dcd87fcfee0ac9006aa9",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-02-15",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190215_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190215_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "2a279019e1154fbf44b6caca07892fe43a6e98a433c40ba88c768c7e75bba40e",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-02-16",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190216_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190216_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "a2935cb2ea666f9bc0c7eb6a66b502f8188d1ff26df0eef009f7a361cb82467a",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-02-17",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190217_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190217_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "860e5ca01dbeb807e54beb149a8b53cb63c50f7102bdfa1b6ee4bdf304ce7e38",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-02-18",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190218_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190218_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "18ee038d416360bf3f403e737767decdee0e7034a79d9c750b9ec9cf41c58a16",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-02-19",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190219_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190219_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "317b7596e28ed43bb3f85bebd2200b7d1647bc1636e2f707380314a30d76cd0c",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-02-20",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190220_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190220_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "9675bb3e1ee9b8d666a1da77f99329a37de83005a533a0b924bca801bc2dfe1d",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-02-21",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190221_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190221_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "f5507b11b34c4f5a2838e53bda644860e5891db9589ae7e031fe2100e65f7aee",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-02-22",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190222_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190222_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "8b641da7977d952a0524cb6b45c258e6f6c82b25e7039487487d942266f2e193",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-02-23",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190223_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190223_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "45511df5423552166372c90e71995a0ed5254f2c2f125bea636f5903d4a6093e",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-02-24",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190224_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190224_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "c2a97710d3267ae76bbbb57d54d421a2f610f081f7f2328ecc51425ae8465fa3",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-02-25",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190225_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190225_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "8884cc1c1214baa119535f2f77a9a5d56f2c02fab77042bb915e5810bd7ad04f",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-02-26",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190226_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190226_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "08444ab18cfc295ac3ba4e1cd18a7ca40cf5dd7d20a195d77aa38412526b1c40",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-02-27",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190227_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190227_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "99babad35550a57fd57359c6ee4639c3159f7c90ea1ffffc980bc9ce28f00d49",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-02-28",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190228_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190228_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "a05c34a9648fb8873ca794e08d843237cfe8120cfccf867f88f5dcfd493f1ba0",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-03-01",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190301_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190301_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "c1d9a793b34bd35496c9d908bf399a103c9c24c97c8187a06e6b8746fbfa477e",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-03-02",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190302_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190302_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "bd1b6024a6e134668ab68e3d12b2010d003a3e408a8bc7611138328bbca104fa",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-03-03",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190303_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190303_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "6a268c07b501279fd5a68be9de461e7a7d19b02f13db837ab1f5fa4828dd2976",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-03-04",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190304_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190304_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "8bacd57a2f35decab4b39d8f881e38eda0c0693cfb7ed69ca73746f2d777f180",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-03-05",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190305_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190305_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "58964ffdc87c1faef5993c2fa0d2690f156632a3e4ee2157bea34b17b766344e",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-03-06",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190306_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190306_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "7e231ae625c2ff7c7eb8f6845a58c18f33c5acca3eea090c3e5c9b4b869a2bc8",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-03-07",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190307_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190307_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "9e1e2453ee2f231026e3bb3ba5119b81f86efc4f9dfafabc46b7e70a97ef6da7",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-03-08",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190308_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190308_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "e0bff5fa2be2d1232259e2328c293880a686a632667aadc6af40134317c7ef42",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-03-09",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190309_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190309_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "ae7e4c6787b3ed0db342a91ce425df5a911fef39a6d9d32a68b6c5bb51ef6dd6",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-03-10",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190310_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190310_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "f1853a81556bda83cda121bf4231f951334b45112f6494144e41214ef9cc94e4",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-03-11",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190311_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190311_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "107aaa3663561e6ab7016092791e0b44b77e76376ecf836894dedc73313e3eb3",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-03-12",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190312_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190312_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "a9372fdcd6d36bcc4993a78cea70baf46310e096c6cec61d1e2c28b7c24b70e2",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-03-13",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190313_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190313_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "f807bce645e2d8cadfce49f9afd1ea3c1bdf3397e4625b550de5158e2196b711",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-03-14",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190314_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190314_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "451f4e65ec870caee7f47e2e3e15b75345794a0aed34791e2629086b78c51436",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-03-15",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190315_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190315_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "9fff26512bb53c15e45314cc2cac38f0e3cf3726c581b5f78d3555a6e2ebfad5",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-03-16",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190316_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190316_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "b2782b2bbde11511ae7d9cf5164ef6ff66ea7fa17662526cfe2aa3df2b44dbb7",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-03-17",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190317_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190317_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "f70beac9a080adb4679c9cafd636e75154b9bcf670c00bdfa1efea272366b891",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-03-18",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190318_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190318_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "a967323c31b3eb9ca9c0797fcd003d7b94049e8bc1dd94ddfd54d540bad7b7b4",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-03-19",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190319_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190319_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "3b574db7bf7d48380f492efcc5a0b51dad260d519df7eacd2e0f68aa71fa1a1d",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-03-20",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190320_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190320_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "26712c6b5d030000375183d52083efb8ff3b9332322590def7a37b6fdb6b8696",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-03-21",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190321_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190321_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "042a9818d945d28e74fd50e8822069330225675600fee8a5696233fec20cc468",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-03-22",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190322_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190322_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "78fa32a2abb66a1a563416669ca0018674b90619b62c21b1ee47532adbc04835",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-03-23",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190323_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190323_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "2a0796e361f5b967adf51b434b421ecd2b4e707436acbe149629e35678a1adcc",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-03-24",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190324_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190324_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "4164e28f193806624d99c9a0bbcc6e79a7773c224d9daa33f427771f070707f5",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-03-25",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190325_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190325_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "9edff78f43ec515d63172974b27a5fd961c5c7e6187aa6e289b0b1d4540c777e",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-03-26",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190326_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190326_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "6bbd47faf35f7d5f6e04d27a184fa0cdc8d4bdc48213bdbf2a59f65e06f23e5e",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-03-27",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190327_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190327_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "5a2e37ed5bf48684e5b4709a8db735095c045d457296d4b2611a8c103ebb6e89",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-03-28",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190328_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190328_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "933cdfdc76d5db4538dc7710f66ef2b8924cf32087ee1ba08836094d0555609e",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-03-29",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190329_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190329_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "7ee2d59db383fb436d4fe90d2e75b9fe4734c52c210975ea8538bea838ad0134",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-03-30",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190330_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190330_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "5123c8849960015ed0eb0574905e882260f876bc92dcc6c8d71b50b1611810ce",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-03-31",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190331_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190331_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "0a451d0b4f7802ab52d5dd6d63c19e3255f00858ffc75789bcf309cc0811eaa2",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-04-01",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190401_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190401_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "6286dae23b408ddb73f8ef183452edc900a0b34a3124002b741cf30801967275",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-04-02",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190402_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190402_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "0ba6b02e0f8af58d51e71b1fd7be231b70a0068fa4cdf1e769b0484c0f5a1764",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-04-03",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190403_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190403_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "a8538e2befe57717482f20f37a61e4cb28a9c9ed8b4d9b429d317d856b93387a",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-04-04",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190404_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190404_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "bce6e3c6d076f673d061a61b3de8265f99b05f119ad1ba8853f87d29aa046356",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-04-05",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190405_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190405_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "ec6cef7e41c678bcdf8b151b8cd1269a3d3300e8adf8e314bcd3a6d1f1351407",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-04-06",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190406_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190406_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "2f2b509151adbf0a5f929fb636508b34e44a90822abfac4a45c2c7f80b9e1596",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-04-07",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190407_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190407_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "cacb0b25a44a78ba2cebea8dfe4024fe0e64eb913e8682d63bf9f067cc4f216d",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-04-08",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190408_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190408_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "3f405cf005e802319b46ed01dbda30dca04a82626aeb61f0bf8dfea9452e3a7c",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-04-09",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190409_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190409_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "612162f226e1f1a18db70ee162f9aa19e60ab5bbe5c9bf84814ed9d45b46062e",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-04-10",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190410_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190410_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "d02ab4189f1dd8aeb3562c8f30b8ba7f73fe6c2c1ee32cabf2f196a6065db9ac",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-04-11",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190411_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190411_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "d1ce67b8d1903e9907e53316bdaf93b2e8b50716efee66b6978c1ac026dc5d3e",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-04-12",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190412_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190412_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "86303933b84a1e4133631f5ff0ec6d15f846a6ed25602b9695e43df30d39c042",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-04-13",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190413_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190413_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "a68f34d1110d3e590754c42f90b1e7306b8f95d09f7d102a32dbb663b061fb92",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-04-14",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190414_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190414_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "5a0cdc72c88e8f36032ee8333ecdf97bf77e2f4c747b0e7c098603c20be8d50e",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-04-15",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190415_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190415_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "946c25e0466068b47549bc0a5f79596745389a48bc07a311d3c5f77d8e448243",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-04-16",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190416_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190416_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "48cfb4b599537fc4613d793bbc1ec0bed14ade3dc6a91d9d93a7fa62756e407b",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-04-17",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190417_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190417_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "1053e5edcdf07751f0a1cdbf93389388cea444aa53fe035949bc78ca47fd52bc",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-04-18",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190418_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190418_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "610e9398cf15964cdaa52f275330747fb8c3aa18fb66f2d3737cf13169d701ab",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-04-19",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190419_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190419_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "a63965bb192d55b2c895a3eaea3ac29e8d3c21810c853a7a28cc9b13df22e02e",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-04-20",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190420_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190420_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "e8fe7cef76cc7d2ffaad7a63c430a62adf3333fcf40bc34bed9d3922f1a81982",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-04-21",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190421_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190421_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "f89bc1ffbd819d114cb15aeabf8861a5af45c4201cfe62b23fbbc7db780f8d0b",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-04-22",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190422_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190422_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "cd95f21524079e12b79be61229c563fafde88208b7e70922c8a2f5c1a06d39b8",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-04-23",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190423_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190423_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "5fb984a7330043e2b0423c6bd5ea017c53eda644b1af8c53b1993170167333b3",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-04-24",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190424_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190424_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "34f3a289d149cb9034d39fd4d82eb695dccd721929f08cd3ab0d29bff39da2e6",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-04-25",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190425_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190425_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "9df7f4d41e52e80129459d01693e00c824c5ed0c31f4a112307b897d086c1939",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-04-26",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190426_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190426_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "6a11a6183ea1c883137a2b1ad79554e1d3b2771243044771f41c908d6060d8bf",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-04-27",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190427_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190427_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "9b9b863e63cbe3ff046e597712de938bc231cfaf099734b7a1670464f518ac17",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-04-28",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190428_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190428_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "a600532c803d1e6a330e79bfa8f306ae43c112cd9565e53e952d0d1c63c99ed3",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-04-29",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190429_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190429_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "1ba21ba182cd05254e1e615ee5b56d57ea5c28a0f4b59ed9899f88fbcf637a86",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-04-30",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190430_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190430_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "c9fce27f418ca475872901bfffdf480ac11bb3be58fd67512e4382743a4fc889",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-05-01",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190501_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190501_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "34e70c66f16e928d8b3a478fc7b6b55d66fd171cb10f265b409e96c5776791d3",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-05-02",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190502_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190502_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "5c54085c159a074d884db645c63181ce2978293d58b4cd693cedfe3079ac5495",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-05-03",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190503_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190503_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "e76f3f822941addc6986baa36c6d15e82f504ad98b63197b538de09086beb9a9",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-05-04",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190504_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190504_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "9516c95270182d5b924e1a091eb3d1f0acc586c82736527999b09c2e084fee6c",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-05-05",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190505_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190505_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "010b81434a146f97f6989ef11d714bc1d710cf7c547efb1bed073cedb6f9531a",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-05-06",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190506_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190506_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "7ce2988589cae53ec802380c51bfcfa3be1b278c164326fc935bdc9fa161f639",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-05-07",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190507_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190507_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "8318155a7ee08acff9103dbede7bce883a81d911215e5e6aa60fd7e55252d0c0",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-05-08",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190508_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190508_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "2288a690e1ee64117bcc659825883f18326acdd8657a784bd570a48a44e15178",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-05-09",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190509_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190509_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "ef279f40a09b9516402ce8ae979284c8dab624ba38f18e13762cfcf86bd1fde1",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-05-10",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190510_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190510_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "74fa9da80f95ec3e738eed00f0decbc458334bb93a00102091c0ff17a99d7f52",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-05-11",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190511_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190511_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "9e259601412cec19e4d2fea5bb96a097ff459aa85b7f280c9d543994bec301b6",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-05-12",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190512_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190512_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "817632439d8c43908e494d683db1f2be7c94c6e8a4a631b5effd4d48660360df",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-05-13",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190513_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190513_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "a003ffb815caea1668834918fe7c47b1a5b806bf01166963c28c62f561ad7123",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-05-14",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190514_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190514_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "b193e9ec073a3c451ebd06aeaed6901ade0dae22a97193a1b524f8ce07b4ed4c",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-05-15",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190515_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190515_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "201b0c713a39f334a3aa3c5c795d698e6d77e831e3d272f7bb6d672a434726d1",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-05-16",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190516_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190516_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "27d5d4bc702077b54cfbd616c4ea1f19af435f6aecb1d2aeb1ab0a1457f9be8e",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-05-17",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190517_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190517_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "9b9d40ade4b2fa2f302451f9dda65275fe750d7d2d5b22338583784f0ae41a55",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-05-18",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190518_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190518_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "3d5624985766b522da7b1ec7e646bfb3d44d1ed0592b3f9a95ae47b7032f21f8",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-05-19",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190519_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190519_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "f5fab0086aad8e98f66ba12e64d68f053faf299d66268f727ada361ca302577b",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-05-20",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190520_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190520_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "03cb6a7e5c1b0c1b67fd835141b442f1127db8eeb51b4662fa16867c569d31a7",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-05-21",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190521_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190521_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "40c53d3fb69b2500c5e7cdf68e683f6bfd4070e6b8ac28163f1a5c46dd77d4bb",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-05-22",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190522_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190522_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "3842e8e7b56f037b9b86caec6fbcea2eaccacdeb77fefe5637b9cc8756176aad",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-05-23",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190523_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190523_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "daef60a453867374a5789ce08f21d46a0c4dcd5f10bb22752cedd770a54760df",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-05-24",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190524_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190524_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "560bc1e89411836dfbcb94403405ef2b28d1b6679fadb34462893d8fd0c5a6f0",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-05-25",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190525_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190525_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "9f188b97dc24addb1de2a1db646780c274a33353c498c15a146846ca38739b4c",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-05-26",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190526_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190526_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "73a2fedb397907093a32d800fdb44b5d79dc5c5fcdaed45760dd3570aae19560",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-05-27",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190527_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190527_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "522912139e93279f4a6bbd523cf22fec2a23e614cea38f2f598d08dba6e04a96",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-05-28",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190528_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190528_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "1e618c6ddbbbe3530714108a9791274a210c96590fcc0aa171356e52b4f2efe2",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-05-29",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190529_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190529_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "98500e442c5cf8f1641f9ecdd6e32d197b8d0311f70bd4056e09c14add36f119",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-05-30",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190530_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190530_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "3b8cfbed95c956a1759494da308455113f117638e79a46bf92b93beb6d4f2aed",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-05-31",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190531_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190531_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "a650ec8ba408edd7ae625ef831b146f6552060fea3e8c422e032259eba9d77ed",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-06-01",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190601_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190601_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "f1796b076e668fa22ae1c1657a375d26e968a1d7e59a638da872e3b97835669d",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-06-02",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190602_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190602_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "dcad8389b76d06f3c07c839cd1501161c402b3e60438dfddba7f1c3c75bfd116",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-06-03",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190603_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190603_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "613f3676bbff62e1e14f3136f26c88c8e4657d820b8dad2913b0a97000889fb8",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-06-04",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190604_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190604_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "3eaf4d2b500a31ef44fb9bb0c23dbeb0637be41ae10f5ac477447359453354a8",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-06-05",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190605_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190605_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "92d849b58dfebbaf56707ed729d62619e29fbb5d430f0bedb4cb977468496a15",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-06-06",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190606_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190606_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "431cf61e084cb33cfe58a2f7980dec62f3e6ce65094e9d803846daa5bcdc2584",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-06-07",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190607_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190607_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "c269b1720418fba4073db04a8dff6adab1cbfa4848f7e08b7f98fc167b6611b8",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-06-08",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190608_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190608_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "af9e9cf5ea236b9909363bd71dd4d48334bf023e7f97fb80d9f1feee0cfcd263",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-06-09",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190609_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190609_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "bad0446f77f475360401f0573ec5ca5d5d085159441c5d11146fb501fbad8815",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-06-10",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190610_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190610_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "1739128576f7b643b66827b0dcba6b9954fee1cf9125f706dca9bb7443b799c9",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-06-11",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190611_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190611_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "f9e840203f81ecfbb4df4134cfeb32838535397ea215a611eac2e0a6ea7c3d29",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-06-12",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190612_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190612_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "59e51244da710b0babd4926903efabcf3a24eec56e45456ee8a8af6ea9b6761e",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-06-13",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190613_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190613_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "b8e61c366d794a85e0a1b77b3367b326039e456054564c9728c8011269805159",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-06-14",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190614_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190614_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "77788c8e8d4c063085b5099dd5331dfb79307d4f07601f6391d5a9d79fd8e242",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-06-15",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190615_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190615_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "7fb49f34af12b32fc75a00189aca6cdeeeff75c2edf0969aaecf29f3024ed367",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-06-16",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190616_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190616_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "f7849d15b3946850d39634dfa6ece7845aa88eec8a09ed164f205672407c0ebf",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-06-17",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190617_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190617_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "85169c61161915875ba5ce31b9380ca84b528e7d2633587331baaa2465c7ce3b",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-06-18",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190618_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190618_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "bbc19fdc365bcebbf6ef19647ed76bbd62e5fbc6152f72cf3a551f78294ead69",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-06-20",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190620_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190620_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "3b7c5d84b3f2018c0628f3d1c822ac07bd7e78f05358abb5fa00389f635338c2",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-06-21",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190621_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190621_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "5d6129054163cacd4ec7bc2bd5836df265509195d27960ece3028a1ce950c057",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-06-22",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190622_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190622_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "d9bfb46d14b6fb3093fa42f6a74290c0333a69f60c7fb59ac8110a73b14b8fda",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-06-23",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190623_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190623_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "b89560d5cd95db921cbe3ad8d5b379f9a79c8b14f3cbafec661d971fb39c166b",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-06-24",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190624_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190624_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "e1eef7cd06b85f3ffffeb5cb2437679797e9d2ea56d6a10d5d667b4e09f49f46",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-06-25",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190625_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190625_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "b55ebcc3e6b1cf0438ba8a987df24c640d771da5c71d692b85df8bc2aeaa3403",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-06-26",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190626_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190626_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "df363e3759ceecd8b3c8c339feb6685b143b8573f985888781278fe222a77d70",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-06-27",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190627_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190627_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "4ad0c9e6de47e1a0cccadc5ae6b4c03b8d5d9ba6a2b03c8e61e88226d6e0897b",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-06-28",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190628_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190628_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "b960336d006d678093fd322858a2055fb197184bf6df4de91f6fd6a51ee93c00",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-06-29",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190629_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190629_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "bd55a86c8f30e68af342a26711dc9c75068c242e1eab1f7d9e007fed643225b1",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-06-30",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190630_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190630_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "7cfae1bf863781326eb905de0a7aa588985b3d9243b50f80b36cfc3e7e691ae8",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-07-01",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190701_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190701_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "bd475727790ed99d109b055a90c92583fe8ca53740b172416762a13858db68a5",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-07-02",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190702_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190702_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "e2c11c9b066bf0f33d2945eca5abb327b4ccc4a24b715f53efb69d3878c8596d",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-07-03",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190703_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190703_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "39e8e02110f4af6fbfbff14e437a13e71a84cde279cd4da4b58b8226e745b9a1",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-07-04",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190704_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190704_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "1aa45b97be9634560074d8f8dc9b19b611c0ed1b42d0efb657cbb2ba1039bae2",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-07-05",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190705_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190705_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "c83e745788a840a5c33c9449519a305745c52c3dd6923f7b712ced70f3d61587",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-07-06",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190706_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190706_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "dde3ba49af4348ae2679bcff834cb7b3c49d5bb8627145ac2898eeda28549927",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-07-07",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190707_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190707_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "33b47dfb670c378fd700353984de65adf4b71024c0b96e5e7f460b9cc6003830",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-07-08",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190708_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190708_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "ffe968b11bac4dddffd241bd20ac173fb1f7c54e9409d50d733963290a2577fc",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-07-09",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190709_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190709_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "8903e15b626ffbd38b0dbb5b1adf43921eaa1ef45d857b0cbc01eb39f18dd3ea",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-07-10",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190710_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190710_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "73e832b527d5b4166de3f0f3d9d66fbc1314a4404f892350826d2491fe3f5bda",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-07-11",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190711_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190711_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "a791fa1250975d98ac9e6ed2a749aa62c15ea3cadedf61394709bfefcdb8ff71",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-07-12",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190712_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190712_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "3e5b5f951d263a736ef7fb59ca183c6fcb6530828c96e6dd804edc051151ef1f",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-07-13",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190713_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190713_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "4147d7ec921f7dc5ea440f5ea14ca155bbeb1488fc6c7777b0f848868f9a3aac",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-07-14",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190714_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190714_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "b6b3ac5f4cba34d9acfaec2aa22f46e4773bc9397fca443c0d365c33ab834e88",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-07-15",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190715_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190715_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "6fcb78da380e59da879104f301e5bced65c916b05b0ab8bb0549a06cc35ff116",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-07-16",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190716_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190716_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "cb1acf05a88380f8412078f2289cc4900fd7cbc1c116859c159d1b768f32dd62",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-07-17",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190717_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190717_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "c2fe74f78d06398b080a9e376d0142bc11bc73a4fd62784b5dd0438b87015dff",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-07-18",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190718_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190718_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "5b9adc314ef96e8d6cf6050f8736b207ba1ced450bdb21e25c0040b727afc50c",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-07-19",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190719_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190719_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "6021d107913e48db8f4fa087dba071d8cf0b4ebb6c18ad84c1d62c11c47216a3",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-07-20",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190720_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190720_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "853fb4cd93d3a9b18efacac970b6b5756f18419774f0b3e0e6f0b775770a58aa",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-07-21",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190721_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190721_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "6d9ef822a7d3fd560a69c192c32dbace28b0e9806d00db3735dd966797051ed5",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-07-22",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190722_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190722_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "186218cccd164211442544eeca5cd34076f1448c23b65a0fa728db66f36afc4d",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-07-23",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190723_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190723_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "36edb5488d1307a5c1dd2be84ef75f7c79255eb4d2cf89dc69dc452a772f5df4",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-07-24",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190724_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190724_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "c374e69e1b9912c498065d4c195a20466bad403c4d77c3af2ce7518b869aede9",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-07-25",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190725_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190725_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "83c6ef5081d90ec84c5d6a9493eb93d6dd9e95f2edeb6efd867a02665c904cd9",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-07-26",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190726_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190726_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "bce0864d51a73277cf5b379b1f0b490e863e09ef3e41d8b8f4e0ae658d5d6e77",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-07-27",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190727_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190727_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "a850daa8724a00de784daea4a02b405d085e3617bbf0b51d9d2bed8fe544b27c",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-07-28",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190728_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190728_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "9cc59e3de20e7ee16547216b1404ad2ea7e734a6f2af9907fffb4a11aeb71edb",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-07-29",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190729_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190729_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "23dd7440ec456de39eace7146e3ed9803378305ec8d258f96fefcb1fa903dcaa",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-07-30",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190730_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190730_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "419ac30b30dbde4e3127637a03e0ed9d36b272e92025e1b095a36fdb4a5e3ada",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-07-31",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190731_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190731_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "649ae002dabf1dc1351817eacaf9a0c846f283a3cd20472c1443bf41d82d142b",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-08-01",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190801_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190801_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "2bf656f12b546c3b26afa77fdd480af6ff18029418a33648f47f69ac7b287768",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-08-02",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190802_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190802_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "5173bdbdbf8384f7e3e55cfcb1b71f8e23c9fa0d32cf6b678042849914ebaa20",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-08-03",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190803_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190803_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "67bfbe6fd21128f67bba6cba3bcd61cd9da3ae1dca86b24261f6ac1d4e198739",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-08-04",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190804_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190804_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "17d9b71ce02e1082cec52c37db906a467313f2a95083e3e4370c2c19d573aa8c",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-08-05",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190805_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190805_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "c6d977de30f815d06595d4d604c7e7261b752a85d2c5cb57d66739ac0e273068",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-08-06",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190806_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190806_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "7cf435cf3eda478d91bc63b10498bc07002f383e33501f0782da91ffd741da06",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-08-07",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190807_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190807_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "d22412c8484cda81fcc4bda38c7d495bc7bb45d311108d75d4c1924d336b0dc7",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-08-08",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190808_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190808_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "88547e2b4041d7c85b94c8df3d43b674fd88d5f1414d38c9d19fd929ffb863f7",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-08-09",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190809_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190809_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "1be0f68e7ccbd311bcf7a14a12cbad3e5bfa23640dac9c01b541b391035b7805",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-08-10",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190810_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190810_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "ae8759250952cdc3a121a8d2daefea4d41c0a1b22331eec44ccaccb0956d794e",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-08-11",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190811_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190811_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "e3298a54502faf45c2be8d1bdf4cea80af5d29c3bb8e4b07643bfc5731e757ab",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-08-12",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190812_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190812_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "93b53a8b5716af2291b624576ae8425594f491dc974acd125a3c744f5d1b256c",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-08-13",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190813_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190813_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "bedf3557d0a685bb7950302058b7812205354a70a43b1c69f9fc2e8b43f352bf",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-08-14",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190814_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190814_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "0d7c21f715c273845be13c4bd0428d5fb28d7f2a5a98d56bb2591cb173a1120d",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-08-15",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190815_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190815_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "69606b3616e40d57a6bb38173d6e974bc0d453eccb88036d82c20e938e3fdb3a",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-08-16",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190816_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190816_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "7e577a228467c5b94ee0ebf57f7d7f722cb23f586f0ff5556b3fe648294d8c24",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-08-17",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190817_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190817_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "83cbe73ac172be5946b02ef18a1da874f8f254ce26f034bde51b9b6441b22f5d",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-08-18",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190818_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190818_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "df93bb9e05db2549ce88c4fc504921d749e16237a7587fdadcbeac9452417b9c",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-08-19",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190819_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190819_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "5c916b2981091f1fe17c2697e8d0d42a4c8a0f11f1a50a0461f074b048d782e5",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-08-20",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190820_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190820_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "59eb2601a8cab1bef996ae65f51fe0db1eaa20e9355e6f4122d3d1b6e548c850",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-08-21",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190821_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190821_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "55d2b27947b5512312c2e85a5c011c5a95a6ba2cc5b709e41590cc5e28143412",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-08-22",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190822_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190822_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "77433484f44537040186943b3397b1202136c0d8bdee82b3ccf07f528b67eace",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-08-23",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190823_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190823_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "03737eb626a30d897d26518792cf7234f5f346744d2d781f9f260c2140e0e33d",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-08-24",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190824_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190824_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "2c4d0e143b233633b05cc069e0ec78ba1c4127881e67ab6692d475ac8416cbe9",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-08-25",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190825_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190825_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "30c9594b5cbd0a46c39c7ae730b49b023ed6201598ed0c186bf98312ae42c9d0",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-08-26",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190826_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190826_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "1a27926a974b63b47846d370792757b861749f1420818dfe9f7338b43ae7ccb2",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-08-27",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190827_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190827_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "7f911670b2bcd3a505869c78e312e5ecde3e60a6afa329c3b852d0b4dd5ca404",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-08-28",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190828_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190828_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "7cc4ec295447089d21f61e587a8e0421d9df60f98cc68d905224b056fbded871",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-08-29",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190829_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190829_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "8cec926e118b8288c87ee93d8ed7b629d4f80e12a9ecbf47ea1b0ff6cd48e757",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-08-30",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190830_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190830_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "d8d24dfcb411b9f80a11eb1371b26fb5b4321aeb7b801484e3c0bdb39074989c",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-08-31",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190831_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190831_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "042dd36368f9bef8e4d554497c2dae422d2f365eff3ea761c92514f391a5d82e",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-09-01",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190901_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190901_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "b4bd53fc9d757e3159ee1abd1e20fec1817b9673e6cf01a51553d8234f485a3e",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-09-02",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190902_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190902_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "3b911e09c22dc06ea41911ceb7636ee6302f84d86ee4de343c703afe762c47bc",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-09-03",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190903_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190903_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "f25e3f5e2fac13c51af7655c089001c48c68be82b2dd1789a9e267aef9088da7",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-09-04",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190904_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190904_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "8e5bff5335d890e9d2d11f011b3399d83784da45cfec7deccfdeca63b34323b5",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-09-05",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190905_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190905_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "ad073be7cb5efed9c46be859e86d4135bb3f0601bd3932548296742385ac61b2",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-09-06",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190906_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190906_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "75240f73a638ab0f86d73f68a9072694b56cd6afacc6679b5064278bdec9982a",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-09-07",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190907_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190907_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "6e76304919497b54933686ad343697fe1ec528b5cab2c071f5101d5cc81dc4a5",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-09-08",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190908_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190908_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "30bab4849324124c7d5339d8d1a3ed84a0b450b8579c935ae956e1ed46cde24b",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-09-09",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190909_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190909_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "b70d0b689d0bffbbfb88aaee53a41aae824d2dbb1f7bea21dfb422ed796b2a7a",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-09-10",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190910_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190910_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "94a2543c1ef8ab3553af7b2ad6c29ccc4fd3567b78934b9c5dc1c038ff79f85f",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-09-11",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190911_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190911_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "9024938515c1506c3916f31dd2f4afb5d66cfa26314ba4a1820db769055a4c7f",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-09-12",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190912_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190912_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "02a912b91199748ed2ab156af3310e050af163a6836858df94faffda1205bb75",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-09-13",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190913_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190913_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "3b265d14acd486e418d81c6e567ac86b9b83323787291777340c350bbe8ca8bd",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-09-14",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190914_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190914_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "a16b26ef5d47b248b98ff7c30db4de1a8da009558d98c59251f37398eff48339",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-09-15",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190915_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190915_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "cc336274a9f980e16f5a9a661b0cb8c4c86d07c85e929a46593e0b2cecb26c26",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-09-16",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190916_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190916_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "d1e66e0073f875e612b92fd3b137fd40fdd636e60ad151e3cd6a4149320dfb1e",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-09-17",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190917_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190917_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "54729fc38641144b80888c946bde3bbfe3303fba0b76ab3c842dc88d1948041d",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-09-18",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190918_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190918_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "b8bf856d495643f19fd33aecf32bdc49261aad250e9b0a58c20b0d345e55c901",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-09-19",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190919_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190919_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "ee97873203fddee7480971ddf8114e5345bb46054ee0878cd4932a41621e29f8",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-09-20",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190920_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190920_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "1719fcc1f47182f7788ea4eb72dd771fbc77ada82c4760c0d678a82f51659d8b",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-09-21",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190921_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190921_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "8af60aa470d8f2ed29765cd8bbf582d12ec03878f9dc8a42fcecd2189bd24029",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-09-22",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190922_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190922_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "695390d72de2fe3944619a060bf79c1fef3e64504f5383af75333f18032722bf",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-09-23",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190923_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190923_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "9f10293a87334d770b62b3fbbd769832cec60dfff92b4782ea186c231f979286",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-09-24",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190924_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190924_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "f1efc2e97a9e69285e6e3be10f7c92d6ea6a0cea6c5d6c5138a832a14eb54f75",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-09-25",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190925_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190925_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "9c1963cf6823f366e9a249d0ed9bb188bec3be3482fc646d985aa42ab687e274",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-09-26",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190926_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190926_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "c6fc3b6d7787e2f94bdff39623d828f9b6ab75c602892dbaa30e0f2593d9408a",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-09-27",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190927_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190927_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "5b14e6f26812d1070972084d08cd0d63b9a1ec8566e066a9d7716a70163a4f7d",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-09-28",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190928_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190928_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "05e6ea995a100960b7477675c699623723b595f169ee2c95919345f4c1572f44",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-09-29",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190929_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190929_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "d25f73cf56e2d3f4ffda5513358d8ba19d2405e5b89b8b1f17ed145a1fc64f54",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-09-30",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190930_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20190930_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "6001ee91eee460ff3f053d1187e2b1ba1d0e2bdd8ee20d8e650add29e6057f1a",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-10-01",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191001_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191001_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "f89e0041a0ece4a1441e1b04c3638ad3404527b62627c230ccf99897e7e65a2d",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-10-02",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191002_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191002_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "c9cec230ce041a8c0a0676a731164cb40d9a66de8660d466d08d722cba27d754",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-10-03",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191003_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191003_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "d67710a823d1867a571ed3a69533e392be27aab82504b78a32c44aef7053e8d8",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-10-04",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191004_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191004_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "bbf527877433e47bc30d04d4910c41a5d90f4976b025f90bb384de3865b282c9",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-10-05",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191005_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191005_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "8f014a94538ea0de63cd34a9a0b57b61812f094030a1f49ee08b04a76dbfd2fb",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-10-06",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191006_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191006_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "d4a431bb906fe7244f6575f99978b0ab1c44863d50c1ca4b477593a294c7f6e4",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-10-07",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191007_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191007_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "68abefc83c20c3142a5cee91dc355378381b273329a899e06edecc97ad691d60",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-10-08",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191008_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191008_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "cb99b4962c8ba66cf131271eaff022837ff28d885fb446c6631812471cec071f",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-10-09",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191009_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191009_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "913d47b2907fc0e785bda9153c900260f7161faad0b9ca59e7c7169efb297447",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-10-10",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191010_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191010_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "19132e5cf78c6c29f4e15cea2fedae8cc3bca452afde46aa96a4edda70d32780",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-10-11",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191011_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191011_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "f173eadfc71dafcf52ae05dc0ab04901905eb19f350a12213d0cd6a1236ea61f",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-10-12",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191012_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191012_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "a9d75ef34cfb560c28945a490e31aec854056603a272fb08aad1decc4a992041",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-10-13",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191013_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191013_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "5d6fb3d4700042584f415ff01198e17116eda3a89a0839351b9f97d70d41dc03",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-10-14",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191014_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191014_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "0139f53204d6740ef17c1fd5cc9a76d64476e0e8cf5dbe5e3f5d7540ffdd5cae",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-10-15",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191015_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191015_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "cfb6e5ee0dbbb389424379e3a16a7601a30c5fd4cd3fd4d76d9fd3fc3ce5d942",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-10-16",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191016_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191016_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "ec0b1d276bff52667ce8b08ea29151a337ed372e2cbd7fa5689374781ab3836f",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-10-17",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191017_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191017_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "aa554f898c40101adfa86a6a422fe9741d0992ed098323a2cb542cb029f05711",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-10-18",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191018_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191018_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "390b8d1ec3b16d027169808b492aa657b320862abb66785f62234c22f0a7f1a1",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-10-19",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191019_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191019_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "f9fc50d3fdcd4dcbdffa23c62689b59eac6bfa693bb1729611bb6bb7b05e5f0f",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-10-20",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191020_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191020_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "aa427b6bf498975cb3d1a61a1541e7fd7c6abdc665a32fd10b447834f07afa17",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-10-21",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191021_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191021_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "268430a4417956eab2eaedc6fbc501ee67102fa9da8b308d17a0d15722163d75",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-10-22",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191022_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191022_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "3a8e0f009b7664c45e5c47edf93f69d6fb2e03a05cd3de24a148ec4ca8669766",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-10-23",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191023_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191023_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "42a4144cea3b9aa52f33a88e9223dfc95c6bbbec4cc027af7ac1c8af00085601",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-10-24",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191024_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191024_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "b54603fc7b68e34e9d7eb0ee4e80b378162bb46b73170a1f0dc78c3faf769eae",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-10-25",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191025_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191025_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "d249d9d0a61ce70e171771ae967288aff642f454fa60afddcbe896a7d5212654",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-10-26",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191026_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191026_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "1fc8b7b30a767e709471aba360f3e97e4c16dc78e7afe25c4e642b4f03139601",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-10-27",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191027_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191027_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "6c7cbae9bc799fe89c1d125c0812e481bea1f44cb7dd2b698d0bb2dda250cc4e",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-10-28",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191028_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191028_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "71fbb33c658a690129f9b59afaf1fe49f42aec8702d51cfc4fbdaf3c3e076b5b",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-10-29",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191029_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191029_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "987d9af7d737cdba6c3ed3347d3a2003bca7480abde110c1ba9f065e98046930",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-10-30",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191030_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191030_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "754e798e3ce89b7366155dcebaf26475304e97ee76df2984575b3e0bfc685091",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-10-31",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_1月到10月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191031_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191031_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "83a8e7c77d576afc45308bd1160ce71dbd15dbdbbaa6fb4e939a455b69954492",
+      "previous_project_paths": [],
+      "action": "copied_external_source",
+      "verified": true
+    },
+    {
+      "date": "2019-11-01",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_11月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191101_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191101_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "1ea59351d59f2678a915a712372e4d55c9b9df566aca1f9a96a3f310feac1712",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201911\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191101_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-11-02",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_11月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191102_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191102_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "52ac6f666f15847f8a6cf122e1f0928d5a3dce9d18f132f57d68166c80ca3749",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201911\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191102_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-11-03",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_11月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191103_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191103_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "bcbd7a6d062a5335b6cfdf178033f5a930f5b1d6b6f2cd413a0e32c0cf5b22cf",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201911\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191103_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-11-04",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_11月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191104_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191104_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "beb8516bb57ecb426f6775b3119766d1789cae8fa8473333fb67ae849956c974",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201911\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191104_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-11-05",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_11月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191105_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191105_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "7c14927006753a05dc2c4d4058123ba5f15a5a2eaf10251109d5ce4427847448",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201911\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191105_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-11-06",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_11月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191106_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191106_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "e2a05099c31aa15a28258d7480755ff36f84a38bac3cde4e17219c643f322d32",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201911\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191106_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-11-07",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_11月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191107_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191107_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "dc3941c29bd37bcd5ee80e395be1287873cbb046d7d31ef3a890b0ed74a3695b",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201911\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191107_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-11-08",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_11月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191108_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191108_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "1c60c71d004705e12d6feef5b7a3b41fb493dcc069a3855941e006e1734c7b0b",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201911\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191108_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-11-09",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_11月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191109_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191109_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "d9e89afcda1943d82b2ffb6ca24b110da829ef01275652c580a35dc56ae03ca8",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201911\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191109_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-11-10",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_11月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191110_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191110_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "1b5d733cbd54824343505a6882b420c014c455a9975bdf83052e24c75e59179e",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201911\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191110_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-11-11",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_11月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191111_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191111_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "aecf8f1b5957b3d68a9b2aa3b00d640050c839cff849626414ce52c431e4c797",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201911\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191111_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-11-12",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_11月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191112_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191112_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "753064590a5357da9705c26b7da69869407d47507f6e323919c33b62c7866d06",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201911\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191112_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-11-13",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_11月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191113_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191113_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "9d3731e97b7d225e4a97ffd5a36b9da71617b037791fc929dd1c0259e19cf6f6",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201911\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191113_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-11-14",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_11月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191114_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191114_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "2feb9d1afef01e4ab0b03fadeb88e63f749154474d318339a89c924f3a5761ac",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201911\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191114_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-11-15",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_11月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191115_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191115_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "5fe91cd1d985cafb5a73a088c67af395e743a5a56e610698c8ee3dd12ea5c304",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201911\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191115_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-11-16",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_11月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191116_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191116_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "a8f3069745115bf0377e1d276d1686d16e9a224832116be9e1512896ad0a5cea",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201911\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191116_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-11-17",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_11月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191117_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191117_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "131b54c2ca6f8368701d37fb826f6cff2f066accca9ecaf7ccc070b86273e81b",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201911\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191117_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-11-18",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_11月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191118_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191118_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "22bea85e8369b5a6b5c8e38d7489367288a6563724f99f29fb1b5dc7459d254f",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201911\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191118_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-11-19",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_11月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191119_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191119_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "055824e56bf7393f39b468c254dc1dfd4b8dddff516eed3ac629b9a15708d15b",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201911\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191119_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-11-20",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_11月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191120_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191120_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "c647373e02246e4e2b585e1731ff9dfe63e6cbd6a62caac14f08682d2e0b5e61",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201911\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191120_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-11-21",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_11月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191121_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191121_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "2d743581e7afc11ed11335a38afe4346c77800abdea0e6e62f58eaf315fe5948",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201911\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191121_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-11-22",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_11月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191122_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191122_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "7fc890d5185cbe68a0efcc4303759c9c8ba485984f1caebe4247ca854819a997",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201911\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191122_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-11-23",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_11月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191123_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191123_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "072a8fe1f11bd27881d23c3f553333930bdfdedfd1e84f670428b37318483341",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201911\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191123_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-11-24",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_11月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191124_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191124_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "07e9650a1678b2e514cecbbc3d3d3a52cf1e2fef6180cad5408f0c0a9a380ef4",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201911\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191124_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-11-25",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_11月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191125_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191125_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "eeb26996d27b8e1beaa9e1ae7995feb9ac4d0a81eff56824f43343e015569212",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201911\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191125_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-11-26",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_11月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191126_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191126_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "fdda945bf61d3a96f467c96f74247dda5eb4ebe088b9fd511e33fcfc713fd045",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201911\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191126_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-11-27",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_11月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191127_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191127_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "78bddaa2dd81755b7793757562f453af67cf0320d204453c5142f11e765bc8db",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201911\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191127_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-11-28",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_11月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191128_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191128_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "291c424b0ac5059742547290cff8b1f97f81cea617f4d2a93c7b040ee43acb20",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201911\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191128_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-11-29",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_11月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191129_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191129_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "1733877c946a926d23853a57428482dfba7d918fc831a8ea494050e90efcd5c4",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201911\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191129_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-11-30",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_11月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191130_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191130_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "9e2edd414849ae57df4c8aeebd1d095ba1e9b6087500256eff68316d7bfc35d1",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201911\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191130_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-12-01",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_12月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191201_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191201_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "97d5fc443927f13e31f193d5e7acf34e78e3af80a86c1353a605e5a11e35c835",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201912\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191201_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-12-02",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_12月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191202_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191202_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "77caac43e9289d5f373519321863364fa0c55cec3a7829c03be6f22a2b71a058",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201912\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191202_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-12-03",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_12月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191203_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191203_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "ce6f8378b7f4e3327d351aaf3771b271c127b9d6e3e17f3cb3cd85db2bd973cb",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201912\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191203_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-12-04",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_12月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191204_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191204_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "e8a044e059ab16a14ea1a44a098992095bf75eeefb9515a5821b713e713d9481",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201912\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191204_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-12-05",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_12月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191205_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191205_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "695a672f82965bdd00d7af2548e56f4117fc58e992e48fee835c6cdf6c37836c",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201912\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191205_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-12-06",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_12月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191206_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191206_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "a423ef1cbeb6eb7705e030a58cc3a839c0904fc5cd647822a7a5293e9c9b373b",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201912\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191206_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-12-07",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_12月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191207_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191207_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "e60f87eb36975de951526e6379ae5eb59a913304d12eb5f200be96fe118de38d",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201912\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191207_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-12-08",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_12月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191208_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191208_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "1abc13cd7fa4324a5e2a895410f2de2033204288f829aba2b3ee5bd1738187df",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201912\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191208_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-12-09",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_12月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191209_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191209_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "36bb118794d2082ff803240f1b39b06dce0f232dc01b17df7b971b4a04b5c809",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201912\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191209_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-12-10",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_12月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191210_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191210_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "32d8c8fabceab0982690858fc1970a914e2f5aa1697bc67b41ab40e2763cc05b",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201912\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191210_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-12-11",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_12月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191211_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191211_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "135bd9c22175fb32c24c16bc22660887cf19cc056bda1e8477a260b7ef5bce72",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201912\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191211_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-12-12",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_12月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191212_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191212_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "d2685ac217f5aaf1dbd2d0565d9222a8e887544a77ff77a7d53859b32f0f1eb9",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201912\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191212_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-12-13",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_12月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191213_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191213_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "5756734483fb2570a0e35fc6cb6dc5675e7e7b61c1ee1717acbdce49c29cad81",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201912\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191213_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-12-14",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_12月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191214_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191214_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "6c71b9fb829866214710fd7c33bca6e14bcd8076220b72bed41daa905da31e36",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201912\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191214_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-12-15",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_12月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191215_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191215_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "d0e9c66839fbb13ae67fb87fa78dda640044ef79031a759786b22d0e063b1678",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201912\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191215_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-12-16",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_12月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191216_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191216_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "d7eab37e168ffbbf82f3c832b97be4e94dfdd0a4f08d6336f50021d7ba97e35c",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201912\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191216_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-12-17",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_12月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191217_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191217_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "a11d1149d4eb5aff0d8031af2c8e1b77aa5c6ccebd8520285d63b04d9e954f3b",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201912\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191217_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-12-18",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_12月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191218_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191218_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "a06eaf6bbf822d1a16aefaf49d8c7a8bf786f48ade66b8f66639a55f38f226ec",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201912\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191218_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-12-19",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_12月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191219_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191219_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "94c70e748ab353377fcf19b455674dc0216a43db4046a14679e2907c4f2c0613",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201912\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191219_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-12-20",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_12月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191220_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191220_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "3ef5ee8a59f4eda1e34bbcfc5b4c133a53f4e29341382ab1829c91a2e671f7cb",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201912\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191220_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-12-21",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_12月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191221_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191221_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "55a9a4ca402016dfc3a30a14004e0f369542150d8f1826f05906577e48512491",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201912\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191221_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-12-22",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_12月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191222_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191222_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "ca1e9e2af335f288ee7d44c4516be58679da90a5d67c7dd3def7d972644e93f2",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201912\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191222_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-12-23",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_12月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191223_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191223_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "882791a65f20068487d01c1360625a1f1ce9050383388c97e4b943cf1a3c3a13",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201912\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191223_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-12-24",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_12月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191224_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191224_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "33eabe39c212a8b55577667c20e7c4f8494a4609d8820ab95b393c8defddc6ee",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201912\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191224_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-12-25",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_12月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191225_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191225_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "619a92527f5a697ebd1a7bcf6b2b9529f0f694a273418ee9574c2aa95b915767",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201912\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191225_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-12-26",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_12月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191226_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191226_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "78c0997f894719e1253483c19c31564385f143cff5eff354d771c7c7bbac9c2b",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201912\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191226_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-12-27",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_12月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191227_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191227_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "8ff3b78d9095f0a98dcbe3d14ef0f7fa269c7e63a82248c8d7064db18648ce7c",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201912\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191227_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-12-28",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_12月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191228_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191228_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "d55deb75c101442bfde7aa704daf3eea97f88593a3219b8271da19981c1da774",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201912\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191228_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-12-29",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_12月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191229_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191229_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "3e640cb7e23f3a4717e22080d785abf6de36a889a879864c4db0319b4d483485",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201912\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191229_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-12-30",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_12月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191230_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191230_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "94dd4d0039ce0b723769a882f3aacd7cf83b788b8d34cf6d4e1b4e175a3b5d9c",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201912\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191230_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    },
+    {
+      "date": "2019-12-31",
+      "source": "D:\\风云数据\\FY-3C_VSM\\FY3C_VSM_2019_12月\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191231_POAD_025KM_MS.HDF",
+      "destination": "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_2019\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191231_POAD_025KM_MS.HDF",
+      "bytes": 3250600,
+      "sha256": "db81d6d55f3af9d9b74c331d7b023d042ec76ec9a757fc5c5fef1d704277d856",
+      "previous_project_paths": [
+        "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201912\\FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20191231_POAD_025KM_MS.HDF"
+      ],
+      "action": "moved_existing_project_copy",
+      "verified": true
+    }
+  ],
+  "verified_files": 364,
+  "duplicate_dates": 0,
+  "total_bytes": 1183218400,
+  "removed_empty_legacy_directories": [
+    "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201911",
+    "D:\\学习资料\\全球干旱预警\\VSM_reconstruction\\data\\FY3C_VSM_201912"
+  ],
+  "action_counts": {
+    "copied_external_source": 303,
+    "moved_existing_project_copy": 61
+  }
+}

@@ -1,0 +1,3493 @@
+{
+  "date": "2026-12-16",
+  "moves": {
+    "outputs/experiments/fy3c_saits_pilot": "archive/01_早期模型实验/fy3c_saits_pilot",
+    "outputs/experiments/fy3c_saits_comparison": "archive/01_早期模型实验/fy3c_saits_comparison",
+    "outputs/experiments/fy3c_moderntcn_baseline": "archive/01_早期模型实验/fy3c_moderntcn_baseline",
+    "outputs/experiments/fy3c_spatiotemporal_pilot": "archive/01_早期模型实验/fy3c_spatiotemporal_pilot",
+    "outputs/experiments/fy3c_cnn_moderntcn": "archive/01_早期模型实验/fy3c_cnn_moderntcn",
+    "outputs/experiments/fy3c_eh_comparison": "archive/02_ERA5辅助实验/fy3c_eh_comparison",
+    "outputs/figures/fy3c_vsm_overview_2019": "archive/03_早期数据探索/fy3c_vsm_overview_2019",
+    "outputs/figures/fy3d_vs_fy3c_coverage": "archive/03_早期数据探索/fy3d_vs_fy3c_coverage",
+    "outputs/figures/fy3c_observation_frequency_2016": "archive/03_早期数据探索/fy3c_observation_frequency_2016",
+    "outputs/figures/fy3c_orbit_relationship_2016_annual": "archive/03_早期数据探索/fy3c_orbit_relationship_2016_annual",
+    "outputs/reports": "archive/04_开题及历史汇报"
+  },
+  "eh_status_rename": "details/data/prepared.json -> details/prepared_before_cleanup.json",
+  "identical_copies": {
+    "outputs/reports/proposal_defense_draft/candidate_complete.pptx": "outputs/reports/proposal_defense_draft/output/开题答辩_初版.pptx",
+    "outputs/reports/proposal_defense_revision_20261124/candidate_embedded.pptx": "outputs/reports/proposal_defense_revision_20261124/output/开题答辩_完善版.pptx",
+    "outputs/reports/fy3c_progress_20261113/details/rendered/研究进展汇报.pdf": "outputs/reports/fy3c_progress_20261113/FY3C土壤湿度日尺度填补_研究进展汇报.pdf",
+    "data/FY3C_VSM_2020_1.1-2/FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20200101_POAD_025KM_MS.HDF": "data/FY3C_VSM_202001/FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20200101_POAD_025KM_MS.HDF",
+    "data/FY3C_VSM_2020_1.1-2/FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20200102_POAD_025KM_MS.HDF": "data/FY3C_VSM_202001/FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20200102_POAD_025KM_MS.HDF"
+  },
+  "removed": [
+    {
+      "group": "A_training",
+      "path": "outputs/experiments/fy3c_long_gap/run_20261214_strategy_v1/details/view0.npz",
+      "bytes": 85561426
+    },
+    {
+      "group": "A_training",
+      "path": "outputs/experiments/fy3c_long_gap/run_20261214_strategy_v1/details/weights_input0.npz",
+      "bytes": 20303088
+    },
+    {
+      "group": "A_training",
+      "path": "outputs/experiments/fy3c_long_gap/run_20261214_strategy_v1/details/view1.npz",
+      "bytes": 85561426
+    },
+    {
+      "group": "A_training",
+      "path": "outputs/experiments/fy3c_long_gap/run_20261214_strategy_v1/details/weights_input1.npz",
+      "bytes": 20271217
+    },
+    {
+      "group": "A_training",
+      "path": "outputs/experiments/fy3c_long_gap/run_20261214_strategy_v1/details/view2.npz",
+      "bytes": 85561426
+    },
+    {
+      "group": "A_training",
+      "path": "outputs/experiments/fy3c_long_gap/run_20261214_strategy_v1/details/weights_input2.npz",
+      "bytes": 20245270
+    },
+    {
+      "group": "A_training",
+      "path": "outputs/experiments/fy3c_long_gap/run_20261214_strategy_v1/details/view3.npz",
+      "bytes": 85561426
+    },
+    {
+      "group": "A_training",
+      "path": "outputs/experiments/fy3c_long_gap/run_20261214_strategy_v1/details/weights_input3.npz",
+      "bytes": 20322238
+    },
+    {
+      "group": "A_training",
+      "path": "outputs/experiments/fy3c_long_gap/run_20261214_strategy_v1/details/view4.npz",
+      "bytes": 85561426
+    },
+    {
+      "group": "A_training",
+      "path": "outputs/experiments/fy3c_long_gap/run_20261214_strategy_v1/details/weights_input4.npz",
+      "bytes": 20266291
+    },
+    {
+      "group": "A_training",
+      "path": "outputs/experiments/fy3c_long_gap/run_20261214_strategy_v1/details/view5.npz",
+      "bytes": 85561426
+    },
+    {
+      "group": "A_training",
+      "path": "outputs/experiments/fy3c_long_gap/run_20261214_strategy_v1/details/weights_input5.npz",
+      "bytes": 20340904
+    },
+    {
+      "group": "A_training",
+      "path": "outputs/experiments/fy3c_long_gap/run_20261214_strategy_v1/details/view6.npz",
+      "bytes": 85561426
+    },
+    {
+      "group": "A_training",
+      "path": "outputs/experiments/fy3c_long_gap/run_20261214_strategy_v1/details/weights_input6.npz",
+      "bytes": 20336628
+    },
+    {
+      "group": "A_training",
+      "path": "outputs/experiments/fy3c_long_gap/run_20261214_strategy_v1/details/view7.npz",
+      "bytes": 85561426
+    },
+    {
+      "group": "A_training",
+      "path": "outputs/experiments/fy3c_long_gap/run_20261214_strategy_v1/details/weights_input7.npz",
+      "bytes": 20291046
+    },
+    {
+      "group": "A_training",
+      "path": "outputs/experiments/fy3c_long_gap/run_20261214_strategy_v1/details/view8.npz",
+      "bytes": 85561426
+    },
+    {
+      "group": "A_training",
+      "path": "outputs/experiments/fy3c_long_gap/run_20261214_strategy_v1/details/weights_input8.npz",
+      "bytes": 20368059
+    },
+    {
+      "group": "A_training",
+      "path": "outputs/experiments/fy3c_long_gap/run_20261214_strategy_v1/details/view9.npz",
+      "bytes": 85561426
+    },
+    {
+      "group": "A_training",
+      "path": "outputs/experiments/fy3c_long_gap/run_20261214_strategy_v1/details/weights_input9.npz",
+      "bytes": 20271435
+    },
+    {
+      "group": "A_training",
+      "path": "outputs/experiments/fy3c_long_gap/run_20261214_strategy_v1/details/view10.npz",
+      "bytes": 85561426
+    },
+    {
+      "group": "A_training",
+      "path": "outputs/experiments/fy3c_long_gap/run_20261214_strategy_v1/details/weights_input10.npz",
+      "bytes": 20294679
+    },
+    {
+      "group": "A_training",
+      "path": "outputs/experiments/fy3c_long_gap/run_20261214_strategy_v1/details/view11.npz",
+      "bytes": 85561426
+    },
+    {
+      "group": "A_training",
+      "path": "outputs/experiments/fy3c_long_gap/run_20261214_strategy_v1/details/weights_input11.npz",
+      "bytes": 20293525
+    },
+    {
+      "group": "A_training",
+      "path": "outputs/experiments/fy3c_AB_20261214_v1/details/B/view0.npz",
+      "bytes": 196880724
+    },
+    {
+      "group": "A_training",
+      "path": "outputs/experiments/fy3c_AB_20261214_v1/details/B/view1.npz",
+      "bytes": 196880724
+    },
+    {
+      "group": "A_training",
+      "path": "outputs/experiments/fy3c_AB_20261214_v1/details/B/view2.npz",
+      "bytes": 196880724
+    },
+    {
+      "group": "A_training",
+      "path": "outputs/experiments/fy3c_AB_20261214_v1/details/B/view3.npz",
+      "bytes": 196880724
+    },
+    {
+      "group": "A_preview",
+      "path": "outputs/experiments/fy3c_AB_20261214_v1/details/check.png",
+      "bytes": 484956
+    },
+    {
+      "group": "A_preview",
+      "path": "outputs/experiments/fy3c_AB_20261214_v1/details/check7.png",
+      "bytes": 52230
+    },
+    {
+      "group": "A_preview",
+      "path": "outputs/experiments/fy3c_AB_20261214_v1/details/check8.png",
+      "bytes": 46113
+    },
+    {
+      "group": "A_preview",
+      "path": "outputs/experiments/fy3c_AB_20261214_v1/details/check9.png",
+      "bytes": 39961
+    },
+    {
+      "group": "A_preview",
+      "path": "outputs/experiments/fy3c_B2_daily_20261215/details/preview01.png",
+      "bytes": 380115
+    },
+    {
+      "group": "A_preview",
+      "path": "outputs/experiments/fy3c_B2_daily_20261215/details/preview02.png",
+      "bytes": 176684
+    },
+    {
+      "group": "A_preview",
+      "path": "outputs/experiments/fy3c_B2_daily_20261215/details/preview03.png",
+      "bytes": 211310
+    },
+    {
+      "group": "A_preview",
+      "path": "outputs/experiments/fy3c_B2_daily_20261215/details/preview04.png",
+      "bytes": 97443
+    },
+    {
+      "group": "A_preview",
+      "path": "outputs/experiments/fy3c_B2_daily_20261215/details/preview05.png",
+      "bytes": 69162
+    },
+    {
+      "group": "A_preview",
+      "path": "outputs/experiments/fy3c_MODIS_20261215/details/01_研究范围变化_check.png",
+      "bytes": 79966
+    },
+    {
+      "group": "A_preview",
+      "path": "outputs/experiments/fy3c_MODIS_20261215/details/02_复核后缺失分区_check.png",
+      "bytes": 183306
+    },
+    {
+      "group": "A_preview",
+      "path": "outputs/experiments/fy3c_MODIS_20261215/details/03_check.png",
+      "bytes": 47769
+    },
+    {
+      "group": "A_preview",
+      "path": "outputs/experiments/fy3c_MODIS_20261215/details/04_check.png",
+      "bytes": 53177
+    },
+    {
+      "group": "A_preview",
+      "path": "outputs/experiments/fy3c_MODIS_20261215/details/test_run/01_研究范围变化.png",
+      "bytes": 252352
+    },
+    {
+      "group": "A_preview",
+      "path": "outputs/experiments/fy3c_MODIS_20261215/details/test_run/02_复核后缺失分区.png",
+      "bytes": 274621
+    },
+    {
+      "group": "A_preview",
+      "path": "outputs/experiments/fy3c_MODIS_20261215/details/test_run/annual.csv",
+      "bytes": 1137
+    },
+    {
+      "group": "A_preview",
+      "path": "outputs/experiments/fy3c_MODIS_20261215/details/test_run/changed_pixels.csv",
+      "bytes": 156295
+    },
+    {
+      "group": "A_preview",
+      "path": "outputs/experiments/fy3c_MODIS_20261215/details/test_run/comparison.csv",
+      "bytes": 3585
+    },
+    {
+      "group": "A_preview",
+      "path": "outputs/experiments/fy3c_MODIS_20261215/details/test_run/diagnostics.json",
+      "bytes": 410
+    },
+    {
+      "group": "A_preview",
+      "path": "outputs/experiments/fy3c_MODIS_20261215/details/test_run/FY3C_MODIS_2014-2019.nc",
+      "bytes": 11933204
+    },
+    {
+      "group": "A_preview",
+      "path": "outputs/experiments/fy3c_MODIS_20261215/details/test_run/monthly.csv",
+      "bytes": 2122
+    },
+    {
+      "group": "A_preview",
+      "path": "outputs/experiments/fy3c_MODIS_20261215/details/test_run/projection_check.csv",
+      "bytes": 12158
+    },
+    {
+      "group": "A_preview",
+      "path": "outputs/experiments/fy3c_MODIS_20261215/details/test_run/quality_histogram.csv",
+      "bytes": 1286
+    },
+    {
+      "group": "A_preview",
+      "path": "outputs/experiments/fy3c_MODIS_20261215/details/test_run/regions.csv",
+      "bytes": 2491
+    },
+    {
+      "group": "A_preview",
+      "path": "outputs/experiments/fy3c_MODIS_20261215/details/test_run/sample_areas.csv",
+      "bytes": 338
+    },
+    {
+      "group": "A_preview",
+      "path": "outputs/experiments/fy3c_MODIS_20261215/details/test_run/uncertain.csv",
+      "bytes": 607
+    },
+    {
+      "group": "A_preview",
+      "path": "outputs/experiments/fy3c_MODIS_20261215/details/test_run/zones.csv",
+      "bytes": 4244
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/acquisition/__pycache__/download_era5_hybrid.cpython-312.pyc",
+      "bytes": 14963
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/exploration/__pycache__/analyze_fy3c_observation_frequency_2016.cpython-312.pyc",
+      "bytes": 26388
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/exploration/__pycache__/analyze_fy3c_orbit_relationship_2016_annual.cpython-312.pyc",
+      "bytes": 51770
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/exploration/__pycache__/analyze_fy3c_orbit_relationship_2016q1.cpython-312.pyc",
+      "bytes": 23261
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/exploration/__pycache__/compare_fy3c_era5_grid_mapping.cpython-312.pyc",
+      "bytes": 18704
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/exploration/__pycache__/inspect_fy3c_hdf.cpython-312.pyc",
+      "bytes": 2173
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/exploration/__pycache__/plot_fy3c_vsm_daily.cpython-312.pyc",
+      "bytes": 10756
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/exploration/__pycache__/plot_fy3c_vsm_overview.cpython-312.pyc",
+      "bytes": 36566
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/exploration/__pycache__/plot_fy3c_vsm_two_days.cpython-312.pyc",
+      "bytes": 9084
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/preprocessing/__pycache__/fy3c_native_grid.cpython-312.pyc",
+      "bytes": 7355
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/preprocessing/__pycache__/fy3d_vsm_tif_reader.cpython-312.pyc",
+      "bytes": 19959
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/preprocessing/__pycache__/prepare_fy3c_2016_masks.cpython-312.pyc",
+      "bytes": 9411
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/preprocessing/__pycache__/preprocess_era5_land.cpython-312.pyc",
+      "bytes": 17687
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/preprocessing/__pycache__/preprocess_fy3c_monthly.cpython-312.pyc",
+      "bytes": 15723
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/quality/__pycache__/analyze_fy3c_missing_morphology.cpython-312.pyc",
+      "bytes": 29144
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/quality/__pycache__/build_fy3c_inventory.cpython-312.pyc",
+      "bytes": 21364
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/quality/__pycache__/compare_fy3d_fy3c_coverage.cpython-312.pyc",
+      "bytes": 34319
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/quality/__pycache__/inspect_era5_land_netcdf.cpython-312.pyc",
+      "bytes": 8071
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/quality/__pycache__/sync_era5_land_data.cpython-312.pyc",
+      "bytes": 19670
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/official_helix/__pycache__/backbone.cpython-312.pyc",
+      "bytes": 11822
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/official_helix/__pycache__/embedding.cpython-312.pyc",
+      "bytes": 10284
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/official_imputeformer/__pycache__/Attention_layers.cpython-312.pyc",
+      "bytes": 6348
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/official_imputeformer/__pycache__/model.cpython-312.pyc",
+      "bytes": 9141
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/official_moderntcn/__pycache__/__init__.cpython-312.pyc",
+      "bytes": 278
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/official_moderntcn/__pycache__/layers.cpython-312.pyc",
+      "bytes": 4762
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/official_moderntcn/__pycache__/model.cpython-312.pyc",
+      "bytes": 24202
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/official_moderntcn/__pycache__/revin.cpython-312.pyc",
+      "bytes": 3852
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/official_saits/__pycache__/__init__.cpython-312.pyc",
+      "bytes": 285
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/official_saits/__pycache__/layers.cpython-312.pyc",
+      "bytes": 9818
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/official_saits/__pycache__/saits.cpython-312.pyc",
+      "bytes": 7265
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/official_saits/__pycache__/utils.cpython-312.pyc",
+      "bytes": 561
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/official_t1/__pycache__/model.cpython-312.pyc",
+      "bytes": 40841
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/__pycache__/eh_gapfill_core.cpython-312.pyc",
+      "bytes": 17894
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/__pycache__/evaluate_fy3c_anomaly_baseline.cpython-312.pyc",
+      "bytes": 9757
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/__pycache__/evaluate_fy3c_checkpoint_diagnostics.cpython-312.pyc",
+      "bytes": 26854
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/__pycache__/fy3c_benchmark_models.cpython-312.pyc",
+      "bytes": 3869
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/__pycache__/fy3c_benchmark_protocol.cpython-312.pyc",
+      "bytes": 10120
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/__pycache__/fy3c_eh_compute.cpython-312.pyc",
+      "bytes": 12349
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/__pycache__/fy3c_eh_compute.linear_queries-122.py312.1.nbc",
+      "bytes": 130400
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/__pycache__/fy3c_eh_compute.linear_queries-122.py312.nbi",
+      "bytes": 1484
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/__pycache__/fy3c_eh_compute.linear_queries-123.py312.1.nbc",
+      "bytes": 124245
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/__pycache__/fy3c_eh_compute.linear_queries-123.py312.2.nbc",
+      "bytes": 124291
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/__pycache__/fy3c_eh_compute.linear_queries-123.py312.3.nbc",
+      "bytes": 130429
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/__pycache__/fy3c_eh_compute.linear_queries-123.py312.nbi",
+      "bytes": 3698
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/__pycache__/fy3c_eh_compute.nearest_stage-94.py312.1.nbc",
+      "bytes": 72278
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/__pycache__/fy3c_eh_compute.nearest_stage-94.py312.nbi",
+      "bytes": 1482
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/__pycache__/fy3c_eh_compute.nearest_stage-95.py312.1.nbc",
+      "bytes": 66298
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/__pycache__/fy3c_eh_compute.nearest_stage-95.py312.2.nbc",
+      "bytes": 72279
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/__pycache__/fy3c_eh_compute.nearest_stage-95.py312.nbi",
+      "bytes": 2568
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/__pycache__/fy3c_eh_compute.scene_sdi-12.py312.1.nbc",
+      "bytes": 77972
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/__pycache__/fy3c_eh_compute.scene_sdi-12.py312.2.nbc",
+      "bytes": 77943
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/__pycache__/fy3c_eh_compute.scene_sdi-12.py312.3.nbc",
+      "bytes": 76376
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/__pycache__/fy3c_eh_compute.scene_sdi-12.py312.nbi",
+      "bytes": 3892
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/__pycache__/fy3c_eh_compute.spatial_queries-43.py312.1.nbc",
+      "bytes": 114467
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/__pycache__/fy3c_eh_compute.spatial_queries-43.py312.2.nbc",
+      "bytes": 114519
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/__pycache__/fy3c_eh_compute.spatial_queries-43.py312.3.nbc",
+      "bytes": 114267
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/__pycache__/fy3c_eh_compute.spatial_queries-43.py312.nbi",
+      "bytes": 4148
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/__pycache__/fy3c_eh_data.cpython-312.pyc",
+      "bytes": 18196
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/__pycache__/fy3c_moderntcn_training.cpython-312.pyc",
+      "bytes": 6450
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/__pycache__/fy3c_modis_native.integrate-30.py312.1.nbc",
+      "bytes": 148479
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/__pycache__/fy3c_modis_native.integrate-30.py312.nbi",
+      "bytes": 1697
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/__pycache__/fy3c_saits_training.cpython-312.pyc",
+      "bytes": 18003
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/__pycache__/prepare_fy3c_benchmark_diagnostics.cpython-312.pyc",
+      "bytes": 15741
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/__pycache__/report_fy3c_cnn_moderntcn.cpython-312.pyc",
+      "bytes": 28202
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/__pycache__/report_fy3c_eh_comparison.cpython-312.pyc",
+      "bytes": 22196
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/__pycache__/report_fy3c_moderntcn_baseline.cpython-312.pyc",
+      "bytes": 22792
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/__pycache__/report_fy3c_saits_comparison.cpython-312.pyc",
+      "bytes": 79432
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/__pycache__/report_fy3c_spatiotemporal_pilot.cpython-312.pyc",
+      "bytes": 56583
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/__pycache__/run_fy3c_cnn_moderntcn.cpython-312.pyc",
+      "bytes": 43443
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/__pycache__/run_fy3c_eh_comparison.cpython-312.pyc",
+      "bytes": 42899
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/__pycache__/run_fy3c_moderntcn_baseline.cpython-312.pyc",
+      "bytes": 22847
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/__pycache__/run_fy3c_saits_comparison.cpython-312.pyc",
+      "bytes": 35136
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/__pycache__/run_fy3c_saits_pilot.cpython-312.pyc",
+      "bytes": 55736
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/__pycache__/run_fy3c_spatiotemporal_pilot.cpython-312.pyc",
+      "bytes": 37077
+    },
+    {
+      "group": "A_cache",
+      "path": "scripts/reconstruction/__pycache__/run_fy3c_temporal_convergence.cpython-312.pyc",
+      "bytes": 7148
+    },
+    {
+      "group": "A_cache",
+      "path": "tests/__pycache__/test_eh_gapfill_core.cpython-312.pyc",
+      "bytes": 9121
+    },
+    {
+      "group": "A_cache",
+      "path": "tests/__pycache__/test_fy3c_annual.cpython-312.pyc",
+      "bytes": 6327
+    },
+    {
+      "group": "A_cache",
+      "path": "tests/__pycache__/test_fy3c_benchmark_protocol.cpython-312.pyc",
+      "bytes": 9765
+    },
+    {
+      "group": "A_cache",
+      "path": "tests/__pycache__/test_fy3c_cnn_moderntcn.cpython-312.pyc",
+      "bytes": 8272
+    },
+    {
+      "group": "A_cache",
+      "path": "tests/__pycache__/test_fy3c_eh_experiment.cpython-312.pyc",
+      "bytes": 6453
+    },
+    {
+      "group": "A_cache",
+      "path": "tests/__pycache__/test_fy3c_moderntcn.cpython-312.pyc",
+      "bytes": 8701
+    },
+    {
+      "group": "A_cache",
+      "path": "tests/__pycache__/test_fy3c_morphology.cpython-312.pyc",
+      "bytes": 3791
+    },
+    {
+      "group": "A_cache",
+      "path": "tests/__pycache__/test_fy3c_spatiotemporal.cpython-312.pyc",
+      "bytes": 10575
+    },
+    {
+      "group": "A_cache",
+      "path": "tests/__pycache__/test_fy3d_coverage.cpython-312.pyc",
+      "bytes": 8712
+    },
+    {
+      "group": "A_cache",
+      "path": "tests/__pycache__/test_saits_comparison.cpython-312.pyc",
+      "bytes": 8078
+    },
+    {
+      "group": "A_cache",
+      "path": "outputs/reports/literature_review_20261117/details/__pycache__/manuscript.cpython-312.pyc",
+      "bytes": 45508
+    },
+    {
+      "group": "A_cache",
+      "path": "outputs/reports/proposal_advisor_revision_20261117/__pycache__/revision_content.cpython-312.pyc",
+      "bytes": 19433
+    },
+    {
+      "group": "A_cache",
+      "path": "outputs/reports/proposal_climate_revision_20261118/__pycache__/revision_content.cpython-312.pyc",
+      "bytes": 14298
+    },
+    {
+      "group": "A_cache",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/__pycache__/revision_content.cpython-312.pyc",
+      "bytes": 14020
+    },
+    {
+      "group": "B_fig",
+      "path": "outputs/figures/era5_land_swvl1_202001_preview.png",
+      "bytes": 1403198
+    },
+    {
+      "group": "B_fig",
+      "path": "outputs/figures/fy3c_vsm_20200101_20200102_exploration.png",
+      "bytes": 773900
+    },
+    {
+      "group": "B_fig",
+      "path": "outputs/figures/fy3c_vsm_202001_monthly_analysis.png",
+      "bytes": 879746
+    },
+    {
+      "group": "B_fig",
+      "path": "outputs/figures/fy3c_vsm_preview_20200101.png",
+      "bytes": 844775
+    },
+    {
+      "group": "B_fig",
+      "path": "outputs/figures/fy3c_orbit_relationship_201601/fy3c_orbit_201601_pixel_common_valid_days.png",
+      "bytes": 489623
+    },
+    {
+      "group": "B_fig",
+      "path": "outputs/figures/fy3c_orbit_relationship_201601/fy3c_orbit_201601_pixel_temporal_bias_rmse.png",
+      "bytes": 853375
+    },
+    {
+      "group": "B_fig",
+      "path": "outputs/figures/fy3c_orbit_relationship_201601/fy3c_orbit_201601_pixel_temporal_correlations.png",
+      "bytes": 1138080
+    },
+    {
+      "group": "B_fig",
+      "path": "outputs/figures/fy3c_orbit_relationship_201601/fy3c_orbit_201601_selected_days_spatial_scatter.png",
+      "bytes": 1134154
+    },
+    {
+      "group": "B_fig",
+      "path": "outputs/figures/fy3c_orbit_relationship_2016q1/fy3c_orbit_2016q1_pixel_common_valid_days.png",
+      "bytes": 596897
+    },
+    {
+      "group": "B_fig",
+      "path": "outputs/figures/fy3c_orbit_relationship_2016q1/fy3c_orbit_2016q1_pixel_temporal_bias_rmse.png",
+      "bytes": 1245097
+    },
+    {
+      "group": "B_fig",
+      "path": "outputs/figures/fy3c_orbit_relationship_2016q1/fy3c_orbit_2016q1_pixel_temporal_correlations.png",
+      "bytes": 1582072
+    },
+    {
+      "group": "B_fig",
+      "path": "outputs/figures/fy3c_orbit_relationship_2016q1/fy3c_orbit_2016q1_selected_days_spatial_scatter.png",
+      "bytes": 1139715
+    },
+    {
+      "group": "B_fig",
+      "path": "outputs/figures/fy3c_era5_2016/fy3c_era5_20160101.png",
+      "bytes": 873136
+    },
+    {
+      "group": "B_fig",
+      "path": "outputs/figures/fy3c_era5_2016/fy3c_era5_20160102.png",
+      "bytes": 886145
+    },
+    {
+      "group": "B_fig",
+      "path": "outputs/figures/fy3c_era5_2016/fy3c_era5_20160103.png",
+      "bytes": 880329
+    },
+    {
+      "group": "B_fig",
+      "path": "outputs/figures/fy3c_era5_2016/fy3c_era5_20160104.png",
+      "bytes": 863441
+    },
+    {
+      "group": "B_fig",
+      "path": "outputs/figures/fy3c_era5_2016/fy3c_era5_20160105.png",
+      "bytes": 859863
+    },
+    {
+      "group": "B_fig",
+      "path": "outputs/figures/fy3c_era5_2016/fy3c_era5_20160106.png",
+      "bytes": 878046
+    },
+    {
+      "group": "B_fig",
+      "path": "outputs/figures/fy3c_era5_2016/fy3c_era5_20160107.png",
+      "bytes": 842582
+    },
+    {
+      "group": "B_fig",
+      "path": "outputs/figures/fy3c_era5_2016/fy3c_era5_20160108.png",
+      "bytes": 896276
+    },
+    {
+      "group": "B_fig",
+      "path": "outputs/figures/fy3c_era5_2016/fy3c_era5_20160109.png",
+      "bytes": 894575
+    },
+    {
+      "group": "B_fig",
+      "path": "outputs/figures/fy3c_era5_2016/fy3c_era5_20160110.png",
+      "bytes": 876159
+    },
+    {
+      "group": "B_fig",
+      "path": "outputs/figures/fy3c_era5_2016/fy3c_era5_20160111.png",
+      "bytes": 866705
+    },
+    {
+      "group": "B_fig",
+      "path": "outputs/figures/fy3c_era5_2016/fy3c_era5_20160112.png",
+      "bytes": 881522
+    },
+    {
+      "group": "B_fig",
+      "path": "outputs/figures/fy3c_era5_2016/fy3c_era5_20160113.png",
+      "bytes": 893139
+    },
+    {
+      "group": "B_fig",
+      "path": "outputs/figures/fy3c_era5_2016/fy3c_era5_20160114.png",
+      "bytes": 880117
+    },
+    {
+      "group": "B_fig",
+      "path": "outputs/figures/fy3c_era5_2016/fy3c_era5_20160115.png",
+      "bytes": 876419
+    },
+    {
+      "group": "B_fig",
+      "path": "outputs/figures/fy3c_era5_2016/fy3c_era5_20160116.png",
+      "bytes": 865705
+    },
+    {
+      "group": "B_fig",
+      "path": "outputs/figures/fy3c_era5_2016/fy3c_era5_20160117.png",
+      "bytes": 865681
+    },
+    {
+      "group": "B_fig",
+      "path": "outputs/figures/fy3c_era5_2016/fy3c_era5_20160118.png",
+      "bytes": 857489
+    },
+    {
+      "group": "B_fig",
+      "path": "outputs/figures/fy3c_era5_2016/fy3c_era5_20160119.png",
+      "bytes": 883224
+    },
+    {
+      "group": "B_fig",
+      "path": "outputs/figures/fy3c_era5_2016/fy3c_era5_20160120.png",
+      "bytes": 867707
+    },
+    {
+      "group": "B_fig",
+      "path": "outputs/figures/fy3c_era5_2016/fy3c_era5_20160121.png",
+      "bytes": 865196
+    },
+    {
+      "group": "B_fig",
+      "path": "outputs/figures/fy3c_era5_2016/fy3c_era5_20160122.png",
+      "bytes": 871851
+    },
+    {
+      "group": "B_fig",
+      "path": "outputs/figures/fy3c_era5_2016/fy3c_era5_20160123.png",
+      "bytes": 883534
+    },
+    {
+      "group": "B_fig",
+      "path": "outputs/figures/fy3c_era5_2016/fy3c_era5_20160124.png",
+      "bytes": 876897
+    },
+    {
+      "group": "B_fig",
+      "path": "outputs/figures/fy3c_era5_2016/fy3c_era5_20160125.png",
+      "bytes": 883646
+    },
+    {
+      "group": "B_fig",
+      "path": "outputs/figures/fy3c_era5_2016/fy3c_era5_20160126.png",
+      "bytes": 893207
+    },
+    {
+      "group": "B_fig",
+      "path": "outputs/figures/fy3c_era5_2016/fy3c_era5_20160127.png",
+      "bytes": 896199
+    },
+    {
+      "group": "B_fig",
+      "path": "outputs/figures/fy3c_era5_2016/fy3c_era5_20160128.png",
+      "bytes": 909959
+    },
+    {
+      "group": "B_fig",
+      "path": "outputs/figures/fy3c_era5_2016/fy3c_era5_20160129.png",
+      "bytes": 923508
+    },
+    {
+      "group": "B_fig",
+      "path": "outputs/figures/fy3c_era5_2016/fy3c_era5_20160130.png",
+      "bytes": 913405
+    },
+    {
+      "group": "B_fig",
+      "path": "outputs/figures/fy3c_era5_2016/fy3c_era5_20160131.png",
+      "bytes": 904053
+    },
+    {
+      "group": "B_old",
+      "path": "outputs/figures/fy3c_era5_2016/metrics_201601.csv",
+      "bytes": 3025
+    },
+    {
+      "group": "B_old",
+      "path": "scripts/exploration/analyze_fy3c_orbit_relationship_2016q1.py",
+      "bytes": 13857
+    },
+    {
+      "group": "B_old",
+      "path": "scripts/exploration/compare_fy3c_era5_grid_mapping.py",
+      "bytes": 10031
+    },
+    {
+      "group": "B_old",
+      "path": "scripts/exploration/plot_fy3c_vsm_daily.py",
+      "bytes": 7077
+    },
+    {
+      "group": "B_old",
+      "path": "scripts/exploration/plot_fy3c_vsm_two_days.py",
+      "bytes": 5395
+    },
+    {
+      "group": "B_old",
+      "path": "scripts/preprocessing/preprocess_fy3c_monthly.py",
+      "bytes": 10305
+    },
+    {
+      "group": "B_old",
+      "path": "scripts/preprocessing/preprocess_era5_land.py",
+      "bytes": 11026
+    },
+    {
+      "group": "D_EH",
+      "path": "outputs/experiments/fy3c_eh_comparison/run_20261116_v1/details/data/fy_2018.npy",
+      "bytes": 1183239608
+    },
+    {
+      "group": "D_EH",
+      "path": "outputs/experiments/fy3c_eh_comparison/run_20261116_v1/details/data/fy_2019.npy",
+      "bytes": 1183239608
+    },
+    {
+      "group": "D_EH",
+      "path": "outputs/experiments/fy3c_eh_comparison/run_20261116_v1/details/data/era_2018.npy",
+      "bytes": 1183239608
+    },
+    {
+      "group": "D_EH",
+      "path": "outputs/experiments/fy3c_eh_comparison/run_20261116_v1/details/data/era_2019.npy",
+      "bytes": 1183239608
+    },
+    {
+      "group": "D_EH",
+      "path": "outputs/experiments/fy3c_eh_comparison/run_20261116_v1/details/data/grid.npz",
+      "bytes": 271867
+    },
+    {
+      "group": "D_EH",
+      "path": "outputs/experiments/fy3c_eh_comparison/run_20261116_v1/details/data/era_land_fraction.npy",
+      "bytes": 3241880
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261113/details/deck_contact_sheet.png",
+      "bytes": 1309402
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261113/details/template_contact_sheet.png",
+      "bytes": 1009225
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261113/details/rendered/幻灯片1.PNG",
+      "bytes": 260398
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261113/details/rendered/幻灯片10.PNG",
+      "bytes": 132932
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261113/details/rendered/幻灯片2.PNG",
+      "bytes": 131793
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261113/details/rendered/幻灯片3.PNG",
+      "bytes": 352577
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261113/details/rendered/幻灯片4.PNG",
+      "bytes": 231533
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261113/details/rendered/幻灯片5.PNG",
+      "bytes": 151434
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261113/details/rendered/幻灯片6.PNG",
+      "bytes": 140550
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261113/details/rendered/幻灯片7.PNG",
+      "bytes": 122164
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261113/details/rendered/幻灯片8.PNG",
+      "bytes": 138362
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261113/details/rendered/幻灯片9.PNG",
+      "bytes": 157959
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261113/details/template_preview/幻灯片1.PNG",
+      "bytes": 263729
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261113/details/template_preview/幻灯片10.PNG",
+      "bytes": 356180
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261113/details/template_preview/幻灯片11.PNG",
+      "bytes": 213744
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261113/details/template_preview/幻灯片12.PNG",
+      "bytes": 142559
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261113/details/template_preview/幻灯片13.PNG",
+      "bytes": 357079
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261113/details/template_preview/幻灯片14.PNG",
+      "bytes": 895623
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261113/details/template_preview/幻灯片15.PNG",
+      "bytes": 147821
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261113/details/template_preview/幻灯片16.PNG",
+      "bytes": 139927
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261113/details/template_preview/幻灯片17.PNG",
+      "bytes": 725345
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261113/details/template_preview/幻灯片18.PNG",
+      "bytes": 94656
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261113/details/template_preview/幻灯片19.PNG",
+      "bytes": 160383
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261113/details/template_preview/幻灯片2.PNG",
+      "bytes": 125653
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261113/details/template_preview/幻灯片20.PNG",
+      "bytes": 240723
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261113/details/template_preview/幻灯片3.PNG",
+      "bytes": 349928
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261113/details/template_preview/幻灯片4.PNG",
+      "bytes": 714790
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261113/details/template_preview/幻灯片5.PNG",
+      "bytes": 171949
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261113/details/template_preview/幻灯片6.PNG",
+      "bytes": 356927
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261113/details/template_preview/幻灯片7.PNG",
+      "bytes": 1445563
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261113/details/template_preview/幻灯片8.PNG",
+      "bytes": 1025786
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261113/details/template_preview/幻灯片9.PNG",
+      "bytes": 204224
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261114/details/source_contact.png",
+      "bytes": 1213680
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261114/details/revised_rendered/幻灯片1.PNG",
+      "bytes": 250551
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261114/details/revised_rendered/幻灯片10.PNG",
+      "bytes": 132932
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261114/details/revised_rendered/幻灯片2.PNG",
+      "bytes": 132705
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261114/details/revised_rendered/幻灯片3.PNG",
+      "bytes": 351400
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261114/details/revised_rendered/幻灯片4.PNG",
+      "bytes": 238969
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261114/details/revised_rendered/幻灯片5.PNG",
+      "bytes": 145810
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261114/details/revised_rendered/幻灯片6.PNG",
+      "bytes": 137317
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261114/details/revised_rendered/幻灯片7.PNG",
+      "bytes": 121354
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261114/details/revised_rendered/幻灯片8.PNG",
+      "bytes": 149326
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261114/details/revised_rendered/幻灯片9.PNG",
+      "bytes": 157959
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261114/details/roundtrip_rendered/幻灯片1.PNG",
+      "bytes": 250551
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261114/details/roundtrip_rendered/幻灯片10.PNG",
+      "bytes": 132932
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261114/details/roundtrip_rendered/幻灯片2.PNG",
+      "bytes": 130784
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261114/details/roundtrip_rendered/幻灯片3.PNG",
+      "bytes": 349265
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261114/details/roundtrip_rendered/幻灯片4.PNG",
+      "bytes": 221624
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261114/details/roundtrip_rendered/幻灯片5.PNG",
+      "bytes": 138182
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261114/details/roundtrip_rendered/幻灯片6.PNG",
+      "bytes": 128953
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261114/details/roundtrip_rendered/幻灯片7.PNG",
+      "bytes": 121354
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261114/details/roundtrip_rendered/幻灯片8.PNG",
+      "bytes": 138362
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261114/details/roundtrip_rendered/幻灯片9.PNG",
+      "bytes": 157959
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261114/details/source_rendered/幻灯片1.PNG",
+      "bytes": 250551
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261114/details/source_rendered/幻灯片10.PNG",
+      "bytes": 132932
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261114/details/source_rendered/幻灯片2.PNG",
+      "bytes": 130784
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261114/details/source_rendered/幻灯片3.PNG",
+      "bytes": 349265
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261114/details/source_rendered/幻灯片4.PNG",
+      "bytes": 221624
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261114/details/source_rendered/幻灯片5.PNG",
+      "bytes": 138182
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261114/details/source_rendered/幻灯片6.PNG",
+      "bytes": 128953
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261114/details/source_rendered/幻灯片7.PNG",
+      "bytes": 121354
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261114/details/source_rendered/幻灯片8.PNG",
+      "bytes": 138362
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy3c_progress_20261114/details/source_rendered/幻灯片9.PNG",
+      "bytes": 157959
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy_validation_20261030/render/page-1.png",
+      "bytes": 330493
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy_validation_20261030/render/page-2.png",
+      "bytes": 338498
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy_validation_20261030/render/page-3.png",
+      "bytes": 489288
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy_validation_20261030/render/page-4.png",
+      "bytes": 309697
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy_validation_20261030/render/page-5.png",
+      "bytes": 326321
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy_validation_20261030/render/page-6.png",
+      "bytes": 368193
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy_validation_20261030/render/page-7.png",
+      "bytes": 447078
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy_validation_20261030/render/page-8.png",
+      "bytes": 345370
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/fy_validation_20261030/render/page-9.png",
+      "bytes": 345289
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/literature_review_20261117/details/proposal_contact_1.png",
+      "bytes": 860049
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/literature_review_20261117/details/proposal_contact_7.png",
+      "bytes": 218804
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/literature_review_20261117/details/review_contact_1.png",
+      "bytes": 1016384
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/literature_review_20261117/details/review_contact_7.png",
+      "bytes": 211438
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/literature_review_20261117/details/render_proposal/page-1.png",
+      "bytes": 162843
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/literature_review_20261117/details/render_proposal/page-2.png",
+      "bytes": 434378
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/literature_review_20261117/details/render_proposal/page-3.png",
+      "bytes": 618826
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/literature_review_20261117/details/render_proposal/page-4.png",
+      "bytes": 472408
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/literature_review_20261117/details/render_proposal/page-5.png",
+      "bytes": 746856
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/literature_review_20261117/details/render_proposal/page-6.png",
+      "bytes": 672370
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/literature_review_20261117/details/render_proposal/page-7.png",
+      "bytes": 446822
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/literature_review_20261117/details/render_proposal/page-8.png",
+      "bytes": 216063
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/literature_review_20261117/details/render_proposal/page-9.png",
+      "bytes": 103499
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/literature_review_20261117/details/render_review/page-1.png",
+      "bytes": 297679
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/literature_review_20261117/details/render_review/page-2.png",
+      "bytes": 696354
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/literature_review_20261117/details/render_review/page-3.png",
+      "bytes": 798292
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/literature_review_20261117/details/render_review/page-4.png",
+      "bytes": 836142
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/literature_review_20261117/details/render_review/page-5.png",
+      "bytes": 764887
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/literature_review_20261117/details/render_review/page-6.png",
+      "bytes": 741931
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/literature_review_20261117/details/render_review/page-7.png",
+      "bytes": 684843
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/literature_review_20261117/revision_20261117/contact_1.png",
+      "bytes": 998050
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/literature_review_20261117/revision_20261117/contact_7.png",
+      "bytes": 643662
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/literature_review_20261117/revision_20261117/render_review/page-1.png",
+      "bytes": 297679
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/literature_review_20261117/revision_20261117/render_review/page-10.png",
+      "bytes": 385445
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/literature_review_20261117/revision_20261117/render_review/page-2.png",
+      "bytes": 696354
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/literature_review_20261117/revision_20261117/render_review/page-3.png",
+      "bytes": 741823
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/literature_review_20261117/revision_20261117/render_review/page-4.png",
+      "bytes": 789447
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/literature_review_20261117/revision_20261117/render_review/page-5.png",
+      "bytes": 746436
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/literature_review_20261117/revision_20261117/render_review/page-6.png",
+      "bytes": 773248
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/literature_review_20261117/revision_20261117/render_review/page-7.png",
+      "bytes": 774394
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/literature_review_20261117/revision_20261117/render_review/page-8.png",
+      "bytes": 619446
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/literature_review_20261117/revision_20261117/render_review/page-9.png",
+      "bytes": 783683
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_20261116/details/contact_1_6.png",
+      "bytes": 690048
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_20261116/details/contact_7_11.png",
+      "bytes": 430545
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_20261116/details/final_contact_1_5.png",
+      "bytes": 763507
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_20261116/details/final_contact_6_9.png",
+      "bytes": 389274
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_20261116/details/literature_contact.png",
+      "bytes": 460318
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_20261116/details/literature_page_1.png",
+      "bytes": 189912
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_20261116/details/literature_page_2.png",
+      "bytes": 287934
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_20261116/details/literature_page_3.png",
+      "bytes": 344704
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_20261116/details/literature_page_4.png",
+      "bytes": 295215
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_20261116/details/literature_page_5.png",
+      "bytes": 190369
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_20261116/details/literature_page_6.png",
+      "bytes": 66705
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_20261116/details/proposal_contact.png",
+      "bytes": 175101
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_20261116/details/proposal_page_1.png",
+      "bytes": 98691
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_20261116/details/proposal_page_2.png",
+      "bytes": 97507
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_20261116/details/proposal_page_3.png",
+      "bytes": 33953
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_20261116/details/proposal_page_4.png",
+      "bytes": 161781
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_20261116/details/proposal_page_5.png",
+      "bytes": 78336
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_20261116/details/render/page-1.png",
+      "bytes": 129058
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_20261116/details/render/page-10.png",
+      "bytes": 112396
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_20261116/details/render/page-11.png",
+      "bytes": 71069
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_20261116/details/render/page-2.png",
+      "bytes": 109325
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_20261116/details/render/page-3.png",
+      "bytes": 669674
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_20261116/details/render/page-4.png",
+      "bytes": 498422
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_20261116/details/render/page-5.png",
+      "bytes": 58462
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_20261116/details/render/page-6.png",
+      "bytes": 651791
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_20261116/details/render/page-7.png",
+      "bytes": 170275
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_20261116/details/render/page-8.png",
+      "bytes": 655934
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_20261116/details/render/page-9.png",
+      "bytes": 350246
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_20261116/details/render_final/page-1.png",
+      "bytes": 158433
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_20261116/details/render_final/page-2.png",
+      "bytes": 429824
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_20261116/details/render_final/page-3.png",
+      "bytes": 802528
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_20261116/details/render_final/page-4.png",
+      "bytes": 563255
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_20261116/details/render_final/page-5.png",
+      "bytes": 740609
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_20261116/details/render_final/page-6.png",
+      "bytes": 784725
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_20261116/details/render_final/page-7.png",
+      "bytes": 305591
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_20261116/details/render_final/page-8.png",
+      "bytes": 216063
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_20261116/details/render_final/page-9.png",
+      "bytes": 103499
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_advisor_revision_20261117/revised_proposal_contact_1.png",
+      "bytes": 930010
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_advisor_revision_20261117/revised_proposal_contact_7.png",
+      "bytes": 522361
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_advisor_revision_20261117/source_proposal_contact_1.png",
+      "bytes": 870275
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_advisor_revision_20261117/source_proposal_contact_7.png",
+      "bytes": 142359
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_advisor_revision_20261117/render_revised_proposal/page-1.png",
+      "bytes": 146560
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_advisor_revision_20261117/render_revised_proposal/page-10.png",
+      "bytes": 173501
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_advisor_revision_20261117/render_revised_proposal/page-11.png",
+      "bytes": 80493
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_advisor_revision_20261117/render_revised_proposal/page-2.png",
+      "bytes": 345951
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_advisor_revision_20261117/render_revised_proposal/page-3.png",
+      "bytes": 526284
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_advisor_revision_20261117/render_revised_proposal/page-4.png",
+      "bytes": 395354
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_advisor_revision_20261117/render_revised_proposal/page-5.png",
+      "bytes": 594520
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_advisor_revision_20261117/render_revised_proposal/page-6.png",
+      "bytes": 647071
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_advisor_revision_20261117/render_revised_proposal/page-7.png",
+      "bytes": 567108
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_advisor_revision_20261117/render_revised_proposal/page-8.png",
+      "bytes": 545883
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_advisor_revision_20261117/render_revised_proposal/page-9.png",
+      "bytes": 203943
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_advisor_revision_20261117/render_source_proposal/page-1.png",
+      "bytes": 146560
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_advisor_revision_20261117/render_source_proposal/page-2.png",
+      "bytes": 345951
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_advisor_revision_20261117/render_source_proposal/page-3.png",
+      "bytes": 495384
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_advisor_revision_20261117/render_source_proposal/page-4.png",
+      "bytes": 432336
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_advisor_revision_20261117/render_source_proposal/page-5.png",
+      "bytes": 546102
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_advisor_revision_20261117/render_source_proposal/page-6.png",
+      "bytes": 567014
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_advisor_revision_20261117/render_source_proposal/page-7.png",
+      "bytes": 115429
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_advisor_revision_20261117/render_source_proposal/page-8.png",
+      "bytes": 173745
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_advisor_revision_20261117/render_source_proposal/page-9.png",
+      "bytes": 80747
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/revised_proposal_contact_1.png",
+      "bytes": 643305
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/revised_proposal_contact_7.png",
+      "bytes": 506632
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/revised_proposal_final_contact_1.png",
+      "bytes": 825008
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/revised_proposal_final_contact_7.png",
+      "bytes": 291425
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/revised_proposal_v2_contact_1.png",
+      "bytes": 822487
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/revised_proposal_v2_contact_7.png",
+      "bytes": 326040
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/revised_proposal_v3_contact_1.png",
+      "bytes": 822487
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/revised_proposal_v3_contact_7.png",
+      "bytes": 291137
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/source_proposal_contact_1.png",
+      "bytes": 866800
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/source_proposal_contact_7.png",
+      "bytes": 239962
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/render_revised_proposal/page-1.png",
+      "bytes": 143780
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/render_revised_proposal/page-10.png",
+      "bytes": 173501
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/render_revised_proposal/page-11.png",
+      "bytes": 80493
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/render_revised_proposal/page-2.png",
+      "bytes": 101474
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/render_revised_proposal/page-3.png",
+      "bytes": 529326
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/render_revised_proposal/page-4.png",
+      "bytes": 389204
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/render_revised_proposal/page-5.png",
+      "bytes": 96007
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/render_revised_proposal/page-6.png",
+      "bytes": 535736
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/render_revised_proposal/page-7.png",
+      "bytes": 590135
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/render_revised_proposal/page-8.png",
+      "bytes": 580151
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/render_revised_proposal/page-9.png",
+      "bytes": 87081
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/render_revised_proposal_final/page-1.png",
+      "bytes": 143780
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/render_revised_proposal_final/page-2.png",
+      "bytes": 254700
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/render_revised_proposal_final/page-3.png",
+      "bytes": 481323
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/render_revised_proposal_final/page-4.png",
+      "bytes": 380999
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/render_revised_proposal_final/page-5.png",
+      "bytes": 538204
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/render_revised_proposal_final/page-6.png",
+      "bytes": 590223
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/render_revised_proposal_final/page-7.png",
+      "bytes": 554753
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/render_revised_proposal_final/page-8.png",
+      "bytes": 173745
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/render_revised_proposal_final/page-9.png",
+      "bytes": 80747
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/render_revised_proposal_v2/page-1.png",
+      "bytes": 143780
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/render_revised_proposal_v2/page-10.png",
+      "bytes": 80509
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/render_revised_proposal_v2/page-2.png",
+      "bytes": 254700
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/render_revised_proposal_v2/page-3.png",
+      "bytes": 482744
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/render_revised_proposal_v2/page-4.png",
+      "bytes": 371706
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/render_revised_proposal_v2/page-5.png",
+      "bytes": 538204
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/render_revised_proposal_v2/page-6.png",
+      "bytes": 590223
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/render_revised_proposal_v2/page-7.png",
+      "bytes": 580007
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/render_revised_proposal_v2/page-8.png",
+      "bytes": 87098
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/render_revised_proposal_v2/page-9.png",
+      "bytes": 173723
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/render_revised_proposal_v3/page-1.png",
+      "bytes": 143780
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/render_revised_proposal_v3/page-2.png",
+      "bytes": 254700
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/render_revised_proposal_v3/page-3.png",
+      "bytes": 482744
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/render_revised_proposal_v3/page-4.png",
+      "bytes": 371706
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/render_revised_proposal_v3/page-5.png",
+      "bytes": 538204
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/render_revised_proposal_v3/page-6.png",
+      "bytes": 590223
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/render_revised_proposal_v3/page-7.png",
+      "bytes": 553662
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/render_revised_proposal_v3/page-8.png",
+      "bytes": 173745
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/render_revised_proposal_v3/page-9.png",
+      "bytes": 80747
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/render_source_proposal/page-1.png",
+      "bytes": 143780
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/render_source_proposal/page-2.png",
+      "bytes": 323286
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/render_source_proposal/page-3.png",
+      "bytes": 503778
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/render_source_proposal/page-4.png",
+      "bytes": 392563
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/render_source_proposal/page-5.png",
+      "bytes": 544648
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/render_source_proposal/page-6.png",
+      "bytes": 550197
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/render_source_proposal/page-7.png",
+      "bytes": 405043
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/render_source_proposal/page-8.png",
+      "bytes": 173745
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_climate_revision_20261118/render_source_proposal/page-9.png",
+      "bytes": 80747
+    },
+    {
+      "group": "E_layout",
+      "path": "outputs/reports/proposal_defense_draft/authored_content.pptx.inspect.ndjson",
+      "bytes": 52890
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/candidate_render/幻灯片1.PNG",
+      "bytes": 262478
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/candidate_render/幻灯片10.PNG",
+      "bytes": 117940
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/candidate_render/幻灯片11.PNG",
+      "bytes": 299235
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/candidate_render/幻灯片12.PNG",
+      "bytes": 114917
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/candidate_render/幻灯片13.PNG",
+      "bytes": 141160
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/candidate_render/幻灯片14.PNG",
+      "bytes": 242068
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/candidate_render/幻灯片2.PNG",
+      "bytes": 715263
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/candidate_render/幻灯片3.PNG",
+      "bytes": 118299
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/candidate_render/幻灯片4.PNG",
+      "bytes": 192909
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/candidate_render/幻灯片5.PNG",
+      "bytes": 123934
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/candidate_render/幻灯片6.PNG",
+      "bytes": 113740
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/candidate_render/幻灯片7.PNG",
+      "bytes": 116194
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/candidate_render/幻灯片8.PNG",
+      "bytes": 117623
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/candidate_render/幻灯片9.PNG",
+      "bytes": 114516
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/complete_render/幻灯片1.PNG",
+      "bytes": 262478
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/complete_render/幻灯片10.PNG",
+      "bytes": 117940
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/complete_render/幻灯片11.PNG",
+      "bytes": 297430
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/complete_render/幻灯片12.PNG",
+      "bytes": 110582
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/complete_render/幻灯片13.PNG",
+      "bytes": 130678
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/complete_render/幻灯片14.PNG",
+      "bytes": 141064
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/complete_render/幻灯片15.PNG",
+      "bytes": 242068
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/complete_render/幻灯片2.PNG",
+      "bytes": 715257
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/complete_render/幻灯片3.PNG",
+      "bytes": 117110
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/complete_render/幻灯片4.PNG",
+      "bytes": 193565
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/complete_render/幻灯片5.PNG",
+      "bytes": 123003
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/complete_render/幻灯片6.PNG",
+      "bytes": 180323
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/complete_render/幻灯片7.PNG",
+      "bytes": 115328
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/complete_render/幻灯片8.PNG",
+      "bytes": 117623
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/complete_render/幻灯片9.PNG",
+      "bytes": 114516
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/final_render/幻灯片1.PNG",
+      "bytes": 262478
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/final_render/幻灯片10.PNG",
+      "bytes": 117940
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/final_render/幻灯片11.PNG",
+      "bytes": 297430
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/final_render/幻灯片12.PNG",
+      "bytes": 110582
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/final_render/幻灯片13.PNG",
+      "bytes": 141160
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/final_render/幻灯片14.PNG",
+      "bytes": 242068
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/final_render/幻灯片2.PNG",
+      "bytes": 715257
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/final_render/幻灯片3.PNG",
+      "bytes": 117110
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/final_render/幻灯片4.PNG",
+      "bytes": 193565
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/final_render/幻灯片5.PNG",
+      "bytes": 123003
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/final_render/幻灯片6.PNG",
+      "bytes": 180323
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/final_render/幻灯片7.PNG",
+      "bytes": 115328
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/final_render/幻灯片8.PNG",
+      "bytes": 117623
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/final_render/幻灯片9.PNG",
+      "bytes": 114516
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/template_render/幻灯片1.PNG",
+      "bytes": 263687
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/template_render/幻灯片10.PNG",
+      "bytes": 356161
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/template_render/幻灯片11.PNG",
+      "bytes": 213535
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/template_render/幻灯片12.PNG",
+      "bytes": 142367
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/template_render/幻灯片13.PNG",
+      "bytes": 357069
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/template_render/幻灯片14.PNG",
+      "bytes": 895120
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/template_render/幻灯片15.PNG",
+      "bytes": 147854
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/template_render/幻灯片16.PNG",
+      "bytes": 139830
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/template_render/幻灯片17.PNG",
+      "bytes": 725259
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/template_render/幻灯片18.PNG",
+      "bytes": 94662
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/template_render/幻灯片19.PNG",
+      "bytes": 160273
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/template_render/幻灯片2.PNG",
+      "bytes": 125677
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/template_render/幻灯片20.PNG",
+      "bytes": 240723
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/template_render/幻灯片3.PNG",
+      "bytes": 349894
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/template_render/幻灯片4.PNG",
+      "bytes": 714618
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/template_render/幻灯片5.PNG",
+      "bytes": 171933
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/template_render/幻灯片6.PNG",
+      "bytes": 356909
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/template_render/幻灯片7.PNG",
+      "bytes": 1444694
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/template_render/幻灯片8.PNG",
+      "bytes": 1025625
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/template_render/幻灯片9.PNG",
+      "bytes": 204184
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/v2_render/幻灯片1.PNG",
+      "bytes": 262478
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/v2_render/幻灯片10.PNG",
+      "bytes": 117940
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/v2_render/幻灯片11.PNG",
+      "bytes": 297430
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/v2_render/幻灯片12.PNG",
+      "bytes": 110582
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/v2_render/幻灯片13.PNG",
+      "bytes": 141160
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/v2_render/幻灯片14.PNG",
+      "bytes": 242068
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/v2_render/幻灯片2.PNG",
+      "bytes": 715257
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/v2_render/幻灯片3.PNG",
+      "bytes": 117110
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/v2_render/幻灯片4.PNG",
+      "bytes": 193746
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/v2_render/幻灯片5.PNG",
+      "bytes": 123003
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/v2_render/幻灯片6.PNG",
+      "bytes": 180832
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/v2_render/幻灯片7.PNG",
+      "bytes": 115328
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/v2_render/幻灯片8.PNG",
+      "bytes": 117623
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_draft/v2_render/幻灯片9.PNG",
+      "bytes": 114516
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_font_fix_20261125/after_contact.png",
+      "bytes": 934452
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_font_fix_20261125/after_render/幻灯片1.PNG",
+      "bytes": 253108
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_font_fix_20261125/after_render/幻灯片10.PNG",
+      "bytes": 116152
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_font_fix_20261125/after_render/幻灯片11.PNG",
+      "bytes": 115956
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_font_fix_20261125/after_render/幻灯片12.PNG",
+      "bytes": 344109
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_font_fix_20261125/after_render/幻灯片13.PNG",
+      "bytes": 149323
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_font_fix_20261125/after_render/幻灯片14.PNG",
+      "bytes": 116548
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_font_fix_20261125/after_render/幻灯片15.PNG",
+      "bytes": 242041
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_font_fix_20261125/after_render/幻灯片2.PNG",
+      "bytes": 74979
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_font_fix_20261125/after_render/幻灯片3.PNG",
+      "bytes": 280820
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_font_fix_20261125/after_render/幻灯片4.PNG",
+      "bytes": 118925
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_font_fix_20261125/after_render/幻灯片5.PNG",
+      "bytes": 116591
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_font_fix_20261125/after_render/幻灯片6.PNG",
+      "bytes": 126024
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_font_fix_20261125/after_render/幻灯片7.PNG",
+      "bytes": 174485
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_font_fix_20261125/after_render/幻灯片8.PNG",
+      "bytes": 121451
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_font_fix_20261125/after_render/幻灯片9.PNG",
+      "bytes": 121800
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_font_fix_20261125/before_render/幻灯片1.PNG",
+      "bytes": 252629
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_font_fix_20261125/before_render/幻灯片10.PNG",
+      "bytes": 113755
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_font_fix_20261125/before_render/幻灯片11.PNG",
+      "bytes": 112729
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_font_fix_20261125/before_render/幻灯片12.PNG",
+      "bytes": 343980
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_font_fix_20261125/before_render/幻灯片13.PNG",
+      "bytes": 151364
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_font_fix_20261125/before_render/幻灯片14.PNG",
+      "bytes": 114052
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_font_fix_20261125/before_render/幻灯片15.PNG",
+      "bytes": 241500
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_font_fix_20261125/before_render/幻灯片2.PNG",
+      "bytes": 72293
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_font_fix_20261125/before_render/幻灯片3.PNG",
+      "bytes": 275470
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_font_fix_20261125/before_render/幻灯片4.PNG",
+      "bytes": 114990
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_font_fix_20261125/before_render/幻灯片5.PNG",
+      "bytes": 113722
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_font_fix_20261125/before_render/幻灯片6.PNG",
+      "bytes": 122240
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_font_fix_20261125/before_render/幻灯片7.PNG",
+      "bytes": 173230
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_font_fix_20261125/before_render/幻灯片8.PNG",
+      "bytes": 118815
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_font_fix_20261125/before_render/幻灯片9.PNG",
+      "bytes": 118367
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_refined_20261125/contact.png",
+      "bytes": 745296
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_refined_20261125/render/幻灯片1.PNG",
+      "bytes": 258135
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_refined_20261125/render/幻灯片10.PNG",
+      "bytes": 119161
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_refined_20261125/render/幻灯片11.PNG",
+      "bytes": 114111
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_refined_20261125/render/幻灯片12.PNG",
+      "bytes": 152921
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_refined_20261125/render/幻灯片13.PNG",
+      "bytes": 314658
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_refined_20261125/render/幻灯片14.PNG",
+      "bytes": 118175
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_refined_20261125/render/幻灯片15.PNG",
+      "bytes": 120184
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_refined_20261125/render/幻灯片16.PNG",
+      "bytes": 242041
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_refined_20261125/render/幻灯片2.PNG",
+      "bytes": 92131
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_refined_20261125/render/幻灯片3.PNG",
+      "bytes": 200989
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_refined_20261125/render/幻灯片4.PNG",
+      "bytes": 103244
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_refined_20261125/render/幻灯片5.PNG",
+      "bytes": 119697
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_refined_20261125/render/幻灯片6.PNG",
+      "bytes": 117033
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_refined_20261125/render/幻灯片7.PNG",
+      "bytes": 119181
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_refined_20261125/render/幻灯片8.PNG",
+      "bytes": 115198
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_refined_20261125/render/幻灯片9.PNG",
+      "bytes": 114804
+    },
+    {
+      "group": "E_layout",
+      "path": "outputs/reports/proposal_defense_revision_20261124/authored_content.pptx.inspect.ndjson",
+      "bytes": 128594
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/contact.png",
+      "bytes": 890897
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/reference_contact.png",
+      "bytes": 862258
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/donor_render/幻灯片1.PNG",
+      "bytes": 320
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/donor_render/幻灯片10.PNG",
+      "bytes": 112716
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/donor_render/幻灯片11.PNG",
+      "bytes": 112133
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/donor_render/幻灯片12.PNG",
+      "bytes": 342889
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/donor_render/幻灯片13.PNG",
+      "bytes": 147326
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/donor_render/幻灯片14.PNG",
+      "bytes": 113433
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/donor_render/幻灯片15.PNG",
+      "bytes": 320
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/donor_render/幻灯片2.PNG",
+      "bytes": 72196
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/donor_render/幻灯片3.PNG",
+      "bytes": 271403
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/donor_render/幻灯片4.PNG",
+      "bytes": 114146
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/donor_render/幻灯片5.PNG",
+      "bytes": 113125
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/donor_render/幻灯片6.PNG",
+      "bytes": 121763
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/donor_render/幻灯片7.PNG",
+      "bytes": 172679
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/donor_render/幻灯片8.PNG",
+      "bytes": 117754
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/donor_render/幻灯片9.PNG",
+      "bytes": 117967
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/final_render/幻灯片1.PNG",
+      "bytes": 256595
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/final_render/幻灯片10.PNG",
+      "bytes": 113755
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/final_render/幻灯片11.PNG",
+      "bytes": 112729
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/final_render/幻灯片12.PNG",
+      "bytes": 343980
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/final_render/幻灯片13.PNG",
+      "bytes": 151364
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/final_render/幻灯片14.PNG",
+      "bytes": 114052
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/final_render/幻灯片15.PNG",
+      "bytes": 241500
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/final_render/幻灯片2.PNG",
+      "bytes": 72293
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/final_render/幻灯片3.PNG",
+      "bytes": 277340
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/final_render/幻灯片4.PNG",
+      "bytes": 114990
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/final_render/幻灯片5.PNG",
+      "bytes": 113722
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/final_render/幻灯片6.PNG",
+      "bytes": 122240
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/final_render/幻灯片7.PNG",
+      "bytes": 173230
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/final_render/幻灯片8.PNG",
+      "bytes": 118815
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/final_render/幻灯片9.PNG",
+      "bytes": 118367
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/reference_render/幻灯片1.PNG",
+      "bytes": 112313
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/reference_render/幻灯片10.PNG",
+      "bytes": 816695
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/reference_render/幻灯片11.PNG",
+      "bytes": 170169
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/reference_render/幻灯片12.PNG",
+      "bytes": 112616
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/reference_render/幻灯片13.PNG",
+      "bytes": 101180
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/reference_render/幻灯片14.PNG",
+      "bytes": 128092
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/reference_render/幻灯片15.PNG",
+      "bytes": 111734
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/reference_render/幻灯片16.PNG",
+      "bytes": 712606
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/reference_render/幻灯片2.PNG",
+      "bytes": 101239
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/reference_render/幻灯片3.PNG",
+      "bytes": 564048
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/reference_render/幻灯片4.PNG",
+      "bytes": 1228034
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/reference_render/幻灯片5.PNG",
+      "bytes": 119063
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/reference_render/幻灯片6.PNG",
+      "bytes": 117445
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/reference_render/幻灯片7.PNG",
+      "bytes": 116486
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/reference_render/幻灯片8.PNG",
+      "bytes": 987511
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/reference_render/幻灯片9.PNG",
+      "bytes": 1084302
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/render/幻灯片1.PNG",
+      "bytes": 256595
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/render/幻灯片10.PNG",
+      "bytes": 113755
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/render/幻灯片11.PNG",
+      "bytes": 112729
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/render/幻灯片12.PNG",
+      "bytes": 343980
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/render/幻灯片13.PNG",
+      "bytes": 148940
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/render/幻灯片14.PNG",
+      "bytes": 114052
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/render/幻灯片15.PNG",
+      "bytes": 241500
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/render/幻灯片2.PNG",
+      "bytes": 72293
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/render/幻灯片3.PNG",
+      "bytes": 271843
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/render/幻灯片4.PNG",
+      "bytes": 114990
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/render/幻灯片5.PNG",
+      "bytes": 113722
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/render/幻灯片6.PNG",
+      "bytes": 122240
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/render/幻灯片7.PNG",
+      "bytes": 173230
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/render/幻灯片8.PNG",
+      "bytes": 118815
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_revision_20261124/render/幻灯片9.PNG",
+      "bytes": 118367
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_two_pages_20261125/render/幻灯片1.PNG",
+      "bytes": 258135
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_two_pages_20261125/render/幻灯片10.PNG",
+      "bytes": 120109
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_two_pages_20261125/render/幻灯片11.PNG",
+      "bytes": 142361
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_two_pages_20261125/render/幻灯片12.PNG",
+      "bytes": 339844
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_two_pages_20261125/render/幻灯片13.PNG",
+      "bytes": 149163
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_two_pages_20261125/render/幻灯片14.PNG",
+      "bytes": 112563
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_two_pages_20261125/render/幻灯片15.PNG",
+      "bytes": 242041
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_two_pages_20261125/render/幻灯片2.PNG",
+      "bytes": 74979
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_two_pages_20261125/render/幻灯片3.PNG",
+      "bytes": 287231
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_two_pages_20261125/render/幻灯片4.PNG",
+      "bytes": 134826
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_two_pages_20261125/render/幻灯片5.PNG",
+      "bytes": 135393
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_two_pages_20261125/render/幻灯片6.PNG",
+      "bytes": 121623
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_two_pages_20261125/render/幻灯片7.PNG",
+      "bytes": 177976
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_two_pages_20261125/render/幻灯片8.PNG",
+      "bytes": 128437
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_defense_two_pages_20261125/render/幻灯片9.PNG",
+      "bytes": 122430
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/revised_proposal_contact_1.png",
+      "bytes": 882641
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/revised_proposal_contact_7.png",
+      "bytes": 296456
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/revised_proposal_v2_contact_1.png",
+      "bytes": 882773
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/revised_proposal_v2_contact_7.png",
+      "bytes": 296456
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/revised_proposal_v3_contact_1.png",
+      "bytes": 882773
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/revised_proposal_v3_contact_7.png",
+      "bytes": 296456
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/revised_proposal_v4_contact_1.png",
+      "bytes": 892819
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/revised_proposal_v4_contact_7.png",
+      "bytes": 281280
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/source_proposal_contact_1.png",
+      "bytes": 901473
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/source_proposal_contact_7.png",
+      "bytes": 502967
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/render_revised_proposal/page-1.png",
+      "bytes": 146634
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/render_revised_proposal/page-10.png",
+      "bytes": 80509
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/render_revised_proposal/page-2.png",
+      "bytes": 325974
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/render_revised_proposal/page-3.png",
+      "bytes": 503778
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/render_revised_proposal/page-4.png",
+      "bytes": 392563
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/render_revised_proposal/page-5.png",
+      "bytes": 545924
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/render_revised_proposal/page-6.png",
+      "bytes": 602767
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/render_revised_proposal/page-7.png",
+      "bytes": 461780
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/render_revised_proposal/page-8.png",
+      "bytes": 106384
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/render_revised_proposal/page-9.png",
+      "bytes": 173723
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/render_revised_proposal_v2/page-1.png",
+      "bytes": 146634
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/render_revised_proposal_v2/page-10.png",
+      "bytes": 80509
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/render_revised_proposal_v2/page-2.png",
+      "bytes": 325974
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/render_revised_proposal_v2/page-3.png",
+      "bytes": 503778
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/render_revised_proposal_v2/page-4.png",
+      "bytes": 392563
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/render_revised_proposal_v2/page-5.png",
+      "bytes": 545924
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/render_revised_proposal_v2/page-6.png",
+      "bytes": 603261
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/render_revised_proposal_v2/page-7.png",
+      "bytes": 461780
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/render_revised_proposal_v2/page-8.png",
+      "bytes": 106384
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/render_revised_proposal_v2/page-9.png",
+      "bytes": 173723
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/render_revised_proposal_v3/page-1.png",
+      "bytes": 146634
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/render_revised_proposal_v3/page-10.png",
+      "bytes": 80509
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/render_revised_proposal_v3/page-2.png",
+      "bytes": 325974
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/render_revised_proposal_v3/page-3.png",
+      "bytes": 503778
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/render_revised_proposal_v3/page-4.png",
+      "bytes": 392563
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/render_revised_proposal_v3/page-5.png",
+      "bytes": 545924
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/render_revised_proposal_v3/page-6.png",
+      "bytes": 603261
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/render_revised_proposal_v3/page-7.png",
+      "bytes": 461780
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/render_revised_proposal_v3/page-8.png",
+      "bytes": 106384
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/render_revised_proposal_v3/page-9.png",
+      "bytes": 173723
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/render_revised_proposal_v4/page-1.png",
+      "bytes": 146634
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/render_revised_proposal_v4/page-2.png",
+      "bytes": 325974
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/render_revised_proposal_v4/page-3.png",
+      "bytes": 503778
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/render_revised_proposal_v4/page-4.png",
+      "bytes": 392563
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/render_revised_proposal_v4/page-5.png",
+      "bytes": 545924
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/render_revised_proposal_v4/page-6.png",
+      "bytes": 633786
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/render_revised_proposal_v4/page-7.png",
+      "bytes": 525015
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/render_revised_proposal_v4/page-8.png",
+      "bytes": 173745
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/render_revised_proposal_v4/page-9.png",
+      "bytes": 80747
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/render_source_proposal/page-1.png",
+      "bytes": 146634
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/render_source_proposal/page-10.png",
+      "bytes": 173501
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/render_source_proposal/page-11.png",
+      "bytes": 80493
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/render_source_proposal/page-2.png",
+      "bytes": 345951
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/render_source_proposal/page-3.png",
+      "bytes": 510586
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/render_source_proposal/page-4.png",
+      "bytes": 405969
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/render_source_proposal/page-5.png",
+      "bytes": 473820
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/render_source_proposal/page-6.png",
+      "bytes": 630027
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/render_source_proposal/page-7.png",
+      "bytes": 551582
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/render_source_proposal/page-8.png",
+      "bytes": 550982
+    },
+    {
+      "group": "E_preview",
+      "path": "outputs/reports/proposal_multimetric_event_revision_20261117/render_source_proposal/page-9.png",
+      "bytes": 135782
+    },
+    {
+      "group": "E_copy",
+      "path": "outputs/reports/proposal_defense_draft/candidate_complete.pptx",
+      "bytes": 19227045
+    },
+    {
+      "group": "E_copy",
+      "path": "outputs/reports/proposal_defense_revision_20261124/candidate_embedded.pptx",
+      "bytes": 8911814
+    },
+    {
+      "group": "E_copy",
+      "path": "outputs/reports/fy3c_progress_20261113/details/rendered/研究进展汇报.pdf",
+      "bytes": 1167389
+    },
+    {
+      "group": "F_copy",
+      "path": "data/FY3C_VSM_2020_1.1-2/FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20200101_POAD_025KM_MS.HDF",
+      "bytes": 3250600
+    },
+    {
+      "group": "F_copy",
+      "path": "data/FY3C_VSM_2020_1.1-2/FY3C_MWRIX_GBAL_L2_VSM_MLT_ESD_20200102_POAD_025KM_MS.HDF",
+      "bytes": 3250600
+    }
+  ],
+  "total_bytes": 7041928998.0,
+  "status": "complete"
+}
