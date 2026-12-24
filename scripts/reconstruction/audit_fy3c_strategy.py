@@ -5,11 +5,13 @@ import numpy as np
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
-from fy3c_strategy_data import OLD,C,D,save,discover_files,ROOT
-from fy3c_scale_data import cube
-from validate_fy3c_strategy import restore,reconstruct
+from fy3c.splits import OLD,C,D,save
+from fy3c.runtime import STRATEGY_MEMORY_FRACTION, configure_device
+from fy3c_scale_data import cube,discover_files,ROOT
+from fy3c.inference import restore,reconstruct
 
 def audit():
+    configure_device(STRATEGY_MEMORY_FRACTION)
     files=discover_files(ROOT,{2018})
     with np.load(OLD/'sample2018.npz') as h:
         m=np.concatenate([h['meta'],h['donor']])

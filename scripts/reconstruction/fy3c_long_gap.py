@@ -3,12 +3,15 @@ import csv
 import json
 from pathlib import Path
 import numpy as np
+from fy3c.metrics import interval
+from fy3c.splits import load
+from fy3c.features import bounds
+from fy3c.paths import GAP_RUN as RUN
 from fy3c_benchmark_protocol import OUTPUT, REFERENCE, PATCHES, masked, SCENES
 from evaluate_fy3c_anomaly_baseline import anomaly_baseline
 from prepare_fy3c_benchmark_diagnostics import transplant_masks
 
 OLD = OUTPUT / 'details'
-RUN = OUTPUT.parents[1] / 'fy3c_long_gap/run_20261213_v1'
 D, CORE = RUN / 'details', RUN / 'core_results'
 S = 'mask_transplant'
 SEED = 20261213
@@ -30,21 +33,6 @@ def table(name, rows):
 
 def old(name):
     return np.load(OLD/(name+'_2018.npz'))
-
-
-def interval(delta, pixels):
-    _, k = np.unique(pixels,return_inverse=True)
-    n, e = np.bincount(k), np.bincount(k,weights=delta)
-    j = np.random.default_rng(SEED).integers(len(n),size=(2000,len(n)))
-    return np.quantile(e[j].sum(1)/n[j].sum(1),[.025,.975])
-
-
-def bounds(visible):
-    v = np.isfinite(visible[:,:,12])
-    t = np.arange(31)
-    left = np.maximum.accumulate(np.where(v,t,-1),axis=1)
-    right = np.minimum.accumulate(np.where(v,t,31)[:,::-1],axis=1)[:,::-1]
-    return left,right
 
 
 def prepare(year, scene=S):
@@ -91,11 +79,6 @@ def prepare(year, scene=S):
                                   ('visible_neighbor_count','seen'),('usable_neighbor_count','u')]:
                     np.testing.assert_allclose(saved[scene+'_'+key],z[field],atol=1e-7,rtol=0)
         return z
-
-
-def load(key):
-    with np.load(D/f'{key}.npz') as f:
-        return dict(f)
 
 
 def transfer(z,tau):

@@ -8,20 +8,15 @@ from fy3c_benchmark_protocol import CENTER, DAYS, SIDE
 from official_t1.model import Model as T1
 from official_helix.backbone import BackboneHELIX
 from official_imputeformer.model import ImputeFormerModel
-from run_fy3c_cnn_moderntcn import CNNModernTCN
+from fy3c.models.cnn import CNNModernTCN
+from fy3c.models.config import t1_settings
 
 CAPACITIES = {"t1": (32, 64), "helix": (64, 128), "imputeformer": (8, 16), "cnn": (0,)}
 
 
 def architecture_settings(name, capacity):
     if name == "t1":
-        return dict(task_name="imputation", seq_len=DAYS, pred_len=DAYS, label_len=0,
-                    enc_in=SIDE**2, n_heads=capacity, patch_size=2, patch_stride=1,
-                    n_blocks=[2, 2], downsample_ratio=2, kernel_size_large=[31, 15],
-                    kernel_size_small=5, imputation_use_mask_embedding=True,
-                    ffn_ratio=1., drop_attn=.1, drop_path=.1, drop_ffn=0., drop_proj=0.,
-                    drop_head=0., positional_encoding=False, cosine_attention=False,
-                    qkv_bias=True, head_params_shared=True, SACA=False)
+        return t1_settings(capacity, DAYS)
     if name == "helix":
         return dict(n_features=SIDE**2, d_pe=16, d_feature_embed=1, d_model=capacity,
                     n_heads=8, n_layers=2, dropout=.1)

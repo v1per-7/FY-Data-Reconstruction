@@ -1,5 +1,11 @@
 """Recheck derived B estimates and summarize within fixed assessment masks."""
-from fy3c_ab_base import *
+from fy3c.metrics import LONG_GAP_DAYS
+from fy3c.metrics import interval as resample
+import csv
+import json
+import numpy as np
+from fy3c.paths import B, FIG
+from fy3c.io import csvout
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
@@ -9,19 +15,14 @@ plt.rcParams.update({'font.family':['Microsoft YaHei','SimHei','DejaVu Sans'],'f
 def read(name):
     with (B/(name+'.csv')).open(encoding='utf-8-sig') as f:
         return list(csv.DictReader(f))
-def resample(delta,blk):
-    labels,ix=np.unique(blk,return_inverse=True)
-    count=np.bincount(ix)
-    sumval=np.bincount(ix,weights=delta)
-    draws=np.random.default_rng(20261213).integers(len(labels),size=(2000,len(labels)))
-    return np.quantile(sumval[draws].sum(1)/count[draws].sum(1),[.025,.975])
 def results():
+    FIG.mkdir(exist_ok=True,parents=True)
     j=json.loads((B/'validation.json').read_text())
     s=json.loads((B/'frozen.json').read_text())
     w=s['winner']['tag']
     held={x['group']:x for x in read('held')}
     p=dict(np.load(B/'held_predictions.npz'))
-    long=p['gap']>=7
+    long=p['gap']>=LONG_GAP_DAYS
     y=p['truth'].astype(float)
     assert long.sum()==7093 and len(y)==24754
     rm=[]
@@ -50,7 +51,7 @@ def results():
     rows=[]
     for label in ['held','outage','center']:
         h=dict(np.load(B/(label+'_predictions.npz')))
-        z=h['gap']>=7
+        z=h['gap']>=LONG_GAP_DAYS
         for name,ref in [('IF_2_5_61','linear61'),('IF_2_5_91','linear91'),('IF_2_5_91','IF_2_5_61')]:
             e,f=[abs(h[a][z]-h['truth'][z].astype(float)) for a in [name,ref]]
             lo,hi=resample(e-f,h['block'][z])
@@ -66,7 +67,7 @@ def results():
     rows=[]
     for label in ['held','center','outage']:
         with np.load(B/(label+'_predictions.npz')) as q:
-            z=q['gap']>=7
+            z=q['gap']>=LONG_GAP_DAYS
             orig=q['MLP'][z].astype(float)
             true=q['truth'][z].astype(float)
             for tag in ['IF_2_5_61','IF_2_5_91']:

@@ -20,8 +20,7 @@ import numpy as np
 import torch
 from torch import nn
 
-from fy3c_moderntcn_training import architecture
-from official_moderntcn.model import ModernTCN
+from fy3c.models.cnn import CNNModernTCN
 from run_fy3c_spatiotemporal_pilot import (
     CenterModernTCN, InMemoryThermalGuard, PATCH_3, DEFAULT_REFERENCE,
     DEFAULT_DATA_ROOT, PROJECT_ROOT, discover_files, orbit_composite,
@@ -61,45 +60,6 @@ class MixedChannelModel(nn.Module):
 
     def forward(self,values,visible):
         return self.net(values,visible)[:,:,4]
-
-
-class CNNModernTCN(nn.Module):
-    """Per-day, explicit 3x3 convolutions -> 8 latent series -> ModernTCN.
-
-    Missing values are zeroed after visible-only normalization; mask is the
-    second image channel. Output is in the same global-normalized VSM units.
-    Shared per-window scalar normalization avoids dividing empty latent masks.
-    This tests the package of CNN encoding + explicit mask encoding; it is not
-    a parameter-matched geometry-only ablation.
-    """
-    def __init__(self, patch_side=3):
-        super().__init__()
-        if patch_side not in (3, 5):
-            raise ValueError("CNN patch side must be 3 or 5")
-        self.patch_side = patch_side
-        self.spatial=nn.Sequential(nn.Conv2d(2,16,3,padding=1),nn.GELU(),
-                                   nn.Conv2d(16,8,3,padding=1),nn.GELU())
-        config=architecture(31)
-        config.update(nvars=8,c_in=8,revin=False)
-        self.temporal=ModernTCN(**config)
-        self.readout=nn.Linear(8,1)
-
-    def forward(self,values,visible):
-        b,t,c=values.shape
-        side = self.patch_side
-        if c != side * side:
-            raise ValueError("Unexpected CNN input grid")
-        safe=torch.where(visible,values,torch.zeros_like(values))
-        count=visible.sum(dim=(1,2),keepdim=True).clamp_min(1)
-        mean=(safe.sum(dim=(1,2),keepdim=True)/count).detach()
-        centered=torch.where(visible,safe-mean,torch.zeros_like(values))
-        scale=((centered.square().sum(dim=(1,2),keepdim=True)/count)+1e-5).sqrt().detach()
-        scale=scale.clamp_min(0.1)
-        image=torch.stack((centered/scale,visible.to(values.dtype)),dim=2).reshape(b*t,2,side,side)
-        center = side // 2
-        features=self.spatial(image)[:,:,center,center].reshape(b,t,8)
-        features=self.temporal(features.transpose(1,2),mask=None)
-        return self.readout(features).squeeze(-1)*scale[:,0,:]+mean[:,0,:]
 
 
 def make_model(name):

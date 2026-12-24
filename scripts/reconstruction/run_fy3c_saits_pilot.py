@@ -15,6 +15,8 @@ import time
 from datetime import date, timedelta
 from pathlib import Path
 
+from fy3c.features import linear_interpolation
+
 import h5py
 import numpy as np
 
@@ -291,16 +293,6 @@ def make_block_mask(
 
 def normalize(array: np.ndarray, mean: float, std: float) -> np.ndarray:
     return ((array - mean) / std).astype(np.float32)
-
-
-def linear_interpolation(x: np.ndarray) -> np.ndarray:
-    result = np.full(x.shape, np.nan, dtype=np.float32)
-    steps = np.arange(x.shape[1])
-    for sample in range(x.shape[0]):
-        valid = np.isfinite(x[sample, :, 0])
-        if valid.any():
-            result[sample, :, 0] = np.interp(steps, steps[valid], x[sample, valid, 0])
-    return result
 
 
 def metric_record(

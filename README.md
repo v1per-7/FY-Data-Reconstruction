@@ -29,7 +29,9 @@
 
 ## 现有脚本
 
-从 [重建脚本清单](docs/重建脚本清单.md) 可以按用途查看 59 个重建脚本、试填所依赖的模块和待决定的历史脚本。
+当前模型代码集中在 [fy3c 包](scripts/reconstruction/fy3c/)。修改网络可直接看 [自适应 MLP](scripts/reconstruction/fy3c/models/blend.py)、[ImputeFormer 与 T1 残差](scripts/reconstruction/fy3c/models/residual.py) 和 [CNN＋ModernTCN](scripts/reconstruction/fy3c/models/cnn.py)。原来的脚本入口继续可用。
+
+[重建脚本清单](docs/重建脚本清单.md) 列出了公共函数、训练与试填命令、所需数据及 59 个独立脚本的用途。
 
 - `scripts/acquisition/download_era5_hybrid.py`：下载 ERA5-Land 日均表层土壤湿度。
 - `scripts/exploration/inspect_fy3c_hdf.py`：查看单个 FY-3C HDF 的数据结构和属性。

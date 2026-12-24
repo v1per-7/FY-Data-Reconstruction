@@ -3,14 +3,12 @@ from pathlib import Path
 
 import numpy as np
 
-from run_fy3c_saits_pilot import linear_interpolation
+from fy3c.features import linear_interpolation
+from fy3c.paths import ROOT, EXPERIMENTS, BENCHMARK as OUTPUT
 
-ROOT = Path(__file__).resolve().parents[2]
-EXPERIMENTS = ROOT / "outputs/experiments"
 EARLY_RUNS = ROOT / "archive/01_早期模型实验"
 REFERENCE = EARLY_RUNS / "fy3c_saits_comparison/run_20261102_v1/prepared_data.npz"
 PATCHES = EARLY_RUNS / "fy3c_spatiotemporal_pilot/run_20261111_v1/details/neighborhood_windows.npz"
-OUTPUT = EXPERIMENTS / "fy3c_imputation_benchmark/run_20261201_v1"
 YEARS = (2014, 2015, 2016, 2017)
 DAYS, SIDE, CENTER = 31, 5, 12
 SPLIT_SEED, TRAIN_SEED = 20261130, 20261026

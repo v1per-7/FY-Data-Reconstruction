@@ -12,21 +12,8 @@ import torch
 from torch import nn
 
 from official_moderntcn.model import ModernTCN
+from fy3c.models.cnn import architecture
 from fy3c_saits_training import SAITSPilot
-
-
-def architecture(n_steps):
-    # Single-stage, no temporal downsampling; daily positions are preserved.
-    # The upstream constructor always creates four downsample entries, hence
-    # dims/dw_dims need four values even though only stage 0 is used.
-    return dict(task_name="imputation", patch_size=1, patch_stride=1,
-                stem_ratio=1, downsample_ratio=2, ffn_ratio=1,
-                num_blocks=[1], large_size=[31], small_size=[5],
-                dims=[32, 32, 32, 32], dw_dims=[32, 32, 32, 32],
-                nvars=1, small_kernel_merged=False, backbone_dropout=0.1,
-                head_dropout=0.1, use_multi_scale=False, revin=True,
-                affine=False, subtract_last=False, freq="h", seq_len=n_steps,
-                c_in=1, individual=False, target_window=0)
 
 
 class ModernTCNAdapter(nn.Module):

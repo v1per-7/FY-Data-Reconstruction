@@ -2,63 +2,18 @@
 import json
 import numpy as np
 import torch
-from torch import nn
-from fy3c_scale_data import D,C,save,area
-from fy3c_long_gap import bounds,load,interval
-from run_fy3c_cnn_moderntcn import CNNModernTCN
-from run_fy3c_spatiotemporal_pilot import InMemoryThermalGuard
+from fy3c_scale_data import D,save,area
+from fy3c.metrics import LONG_GAP_DAYS
+from fy3c.features import features
+from fy3c.metrics import metrics
+from fy3c.models.cnn import Residual
+from fy3c.runtime import STRATEGY_MEMORY_FRACTION, DEVICE, configure_device, scale_guard as guard
+from fy3c.splits import load
 
-torch.set_num_threads(2)
-DEVICE='cuda' if torch.cuda.is_available() else 'cpu'
-if DEVICE=='cuda':
-    torch.cuda.set_per_process_memory_fraction(.55)
-    torch.backends.cudnn.allow_tf32=False
-    torch.backends.cuda.matmul.allow_tf32=False
-guard=InMemoryThermalGuard(high=73,resume=64) if DEVICE=='cuda' else lambda:None
 SEED=20261026
 BATCH=192
 LIMIT=2400
 CHECK=200
-
-
-def fields(x):
-    v=np.isfinite(x)
-    d=np.arange(31)[None,:,None]
-    anchors=v&v[:,:,12:13]
-    left=np.maximum.accumulate(np.where(anchors,d,-1),axis=1)
-    right=np.minimum.accumulate(np.where(anchors,d,31)[:,::-1],axis=1)[:,::-1]
-    a=np.where(left<0,right,left).clip(0,30)
-    b=np.where(right>30,left,right).clip(0,30)
-    y=np.nan_to_num(x)
-    low=np.take_along_axis(y,a,axis=1)
-    high=np.take_along_axis(y,b,axis=1)
-    background=low+(high-low)*(d-a)/np.maximum(1,b-a)
-    lin=background[:,:,12]
-    good=v&(anchors.sum(1,keepdims=True)>=2)&~v[:,:,12:13]
-    count=good.sum(2)
-    anomaly=np.where(good,x-background,0).sum(2)/np.maximum(count,1)
-    l,r=left[:,:,12],right[:,:,12]
-    day=d[:,:,0]
-    gap=np.maximum(0,r-l-1)
-    before=np.maximum.accumulate(np.where(count>0,day,-1),axis=1)
-    after=np.minimum.accumulate(np.where(count>0,day,31)[:,::-1],axis=1)[:,::-1]
-    dl=np.where(before>l,day-before,99)
-    dr=np.where(after<r,after-day,99)
-    distance=np.minimum(dl,dr)
-    yl=np.take_along_axis(anomaly,before.clip(0,30),axis=1)
-    yr=np.take_along_axis(anomaly,after.clip(0,30),axis=1)
-    z=np.where(dl<dr,yl,np.where(dr<dl,yr,(yl+yr)*.5))
-    seen=(v.sum(2)-v[:,:,12])
-    change=np.where((seen==0)&(distance<99),z*np.exp(-distance/2),anomaly)
-    dl=np.where(l>=0,day-l,31)
-    dr=np.where(r<31,r-day,31)
-    extra=np.stack([change/.05,anomaly/.05,count/24,seen/24,dl/31,dr/31,
-                    (l<0)*1.,(r>30)*1.,np.minimum(distance,31)/31],axis=2)
-    return np.stack([lin,lin+anomaly,lin+change,gap],axis=2).astype('f'),extra.astype('f')
-
-
-def features(x):
-    return tuple(np.concatenate(y) for y in zip(*(fields(x[i:i+384]) for i in range(0,len(x),384))))
 
 
 def dataset(k):
@@ -97,28 +52,6 @@ def dataset(k):
     return [torch.as_tensor(a,device=DEVICE) for a in tensors],stats
 
 
-class Residual(nn.Module):
-    def __init__(self,kind):
-        super().__init__()
-        self.kind=kind
-        self.net=CNNModernTCN(5)
-        if kind=='features':
-            self.extra=nn.Linear(9,8,bias=False)
-            nn.init.zeros_(self.extra.weight)
-
-    def forward(self,x,v,extra,base):
-        n=v.sum((1,2),keepdim=True).clamp_min(1)
-        m=x.sum((1,2),keepdim=True)/n
-        centered=torch.where(v,x-m,0.)
-        s=((centered.square().sum((1,2),keepdim=True)/n)+1e-5*.14**2).sqrt().clamp_min(.014)
-        img=torch.stack((centered/s,v.float()),dim=2).reshape(-1,2,5,5)
-        f=self.net.spatial(img)[:,:,2,2].reshape(len(x),31,8)
-        if self.kind=='features':
-            f=f+self.extra(extra)
-        t=self.net.temporal(f.transpose(1,2),mask=None)
-        return base+self.net.readout(t).squeeze(-1)*s[:,0,:]
-
-
 @torch.no_grad()
 def predict(model,data):
     model.eval()
@@ -128,15 +61,6 @@ def predict(model,data):
         b=[x[i:i+BATCH] for x in data]
         out.append(model(*b[:4])[b[5]].cpu().numpy())
     return np.concatenate(out)
-
-
-def metrics(p,s):
-    j=s['gap']>=7
-    err=abs(p.astype(float)-s['y'])
-    diff=err-abs(s['cross'].astype(float)-s['y'])
-    ci=interval(diff[j],s['idx'][j])
-    return dict(mae=err.mean(),long=err[j].mean(),delta=diff[j].mean(),ci=ci,
-                enough=bool(ci[1]<0 and diff[j].mean()<=-.02*abs(s['cross'][j]-s['y'][j]).mean() and diff.mean()<=0))
 
 
 def fit(k,data,dev,kind='standard',seed=SEED):
@@ -149,7 +73,7 @@ def fit(k,data,dev,kind='standard',seed=SEED):
     opt=torch.optim.Adam(net.parameters(),lr=.001)
     sched=torch.optim.lr_scheduler.ReduceLROnPlateau(opt,mode='min',patience=2,factor=.4,threshold=.0005)
     test,stats=dev
-    j=stats['gap']>=7
+    j=stats['gap']>=LONG_GAP_DAYS
     history=[]
     best=np.inf
     error=count=0
@@ -204,6 +128,7 @@ def restore(name):
 
 
 def main():
+    configure_device(STRATEGY_MEMORY_FRACTION)
     save('config.json',dict(batch=BATCH,steps=LIMIT,check=CHECK,patience=1000,seed=SEED,
          optimizer='Adam',lr=.001,scale=.14,loss='MSE',cutoff=.02,reference='cross',tau=2,
          selection='2018 development long gap MAE',threshold='at least 2% better with paired CI below zero and no overall regression'))

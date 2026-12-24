@@ -8,8 +8,10 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib.colors import ListedColormap, LinearSegmentedColormap
 from fy3c_scale_data import D,C,save,cube,discover_files,ROOT,area
-from train_fy3c_scale import dataset,predict,restore,metrics,features
-from fy3c_long_gap import interval
+from train_fy3c_scale import dataset,predict,restore
+from fy3c.metrics import metrics
+from fy3c.features import features
+from fy3c.runtime import STRATEGY_MEMORY_FRACTION, configure_device
 
 plt.rcParams.update({'font.family':['Microsoft YaHei','SimHei','DejaVu Sans'],'font.size':11,'text.color':'#17324a','axes.labelcolor':'#17324a'})
 
@@ -143,6 +145,7 @@ def maps():
 
 
 if __name__=='__main__':
+    configure_device(STRATEGY_MEMORY_FRACTION)
     validate()
     maps()
     save('status.json',dict(stage='complete'))

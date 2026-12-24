@@ -8,9 +8,7 @@ import hashlib
 import json
 import math
 import re
-import subprocess
 import sys
-import time
 from datetime import date
 from pathlib import Path
 
@@ -19,7 +17,9 @@ import numpy as np
 import torch
 from torch import nn
 
-from fy3c_moderntcn_training import architecture
+from fy3c.models.cnn import architecture
+from fy3c.observations import valid_physical_values, orbit_composite
+from fy3c.runtime import InMemoryThermalGuard
 from run_fy3c_saits_comparison import SEEDS, hidden_masks, write_json
 from run_fy3c_saits_pilot import (
     DEFAULT_DATA_ROOT, PROJECT_ROOT, TRAIN_YEARS, linear_interpolation,
@@ -49,29 +49,6 @@ def discover_files(root):
                 result[current] = path
     if not result:
         raise FileNotFoundError(f"No FY-3C HDF files found under {root}")
-    return result
-
-
-def valid_physical_values(dataset, raw):
-    fill = np.asarray(dataset.attrs["FillValue"]).reshape(-1)[0]
-    valid_range = np.asarray(dataset.attrs["valid_range"]).reshape(-1)
-    slope = float(np.asarray(dataset.attrs["Slope"]).reshape(-1)[0])
-    intercept = float(np.asarray(dataset.attrs["Intercept"]).reshape(-1)[0])
-    valid = (raw != fill) & (raw >= valid_range[0]) & (raw <= valid_range[1])
-    values = raw.astype(np.float32) * slope + intercept
-    values[~valid] = np.nan
-    return values
-
-
-def orbit_composite(hdf):
-    a_ds, d_ds = hdf["VSM_A"], hdf["VSM_D"]
-    a, d = valid_physical_values(a_ds, a_ds[:]), valid_physical_values(d_ds, d_ds[:])
-    av, dv = np.isfinite(a), np.isfinite(d)
-    result = np.full(a.shape, np.nan, np.float32)
-    result[av & ~dv] = a[av & ~dv]
-    result[dv & ~av] = d[dv & ~av]
-    both = av & dv
-    result[both] = (a[both] + d[both]) * 0.5
     return result
 
 
@@ -222,33 +199,6 @@ def make_hidden_training(values, rng, rate=0.2):
             hidden[i, selected] = True
             x[i, selected, center_channel] = np.nan
     return x, hidden
-
-
-class InMemoryThermalGuard:
-    """Pause at batch boundaries if the GPU is hot; never writes telemetry."""
-    def __init__(self, high=75, resume=65):
-        self.high, self.resume = high, resume
-        self.last_check = 0.0
-
-    @staticmethod
-    def temperature():
-        result = subprocess.run(
-            ["nvidia-smi", "--id=0", "--query-gpu=temperature.gpu", "--format=csv,noheader,nounits"],
-            capture_output=True, text=True, timeout=10,
-            creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0), check=True)
-        return float(result.stdout.strip().splitlines()[0])
-
-    def __call__(self):
-        if time.monotonic() - self.last_check < 5:
-            return
-        temperature = self.temperature()
-        self.last_check = time.monotonic()
-        if temperature >= self.high:
-            print(f"Thermal pause at {temperature:.0f} C; waiting until <= {self.resume} C", flush=True)
-            while temperature > self.resume:
-                time.sleep(10)
-                temperature = self.temperature()
-            self.last_check = time.monotonic()
 
 
 def as_tensor(values, mean, std, device):
