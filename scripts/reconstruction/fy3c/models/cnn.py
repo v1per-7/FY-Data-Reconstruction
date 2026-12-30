@@ -48,7 +48,7 @@ class CNNModernTCN(nn.Module):
     a parameter-matched geometry-only ablation.
     """
 
-    def __init__(self, patch_side=3):
+    def __init__(self, patch_side=3, n_steps=31):
         super().__init__()
         if patch_side not in (3, 5):
             raise ValueError("CNN patch side must be 3 or 5")
@@ -56,7 +56,7 @@ class CNNModernTCN(nn.Module):
         self.spatial = nn.Sequential(
             nn.Conv2d(2, 16, 3, padding=1), nn.GELU(), nn.Conv2d(16, 8, 3, padding=1), nn.GELU()
         )
-        config = architecture(31)
+        config = architecture(n_steps)
         config.update(nvars=8, c_in=8, revin=False)
         self.temporal = ModernTCN(**config)
         self.readout = nn.Linear(8, 1)
@@ -82,10 +82,10 @@ class CNNModernTCN(nn.Module):
 
 
 class Residual(nn.Module):
-    def __init__(self, kind):
+    def __init__(self, kind, n_steps=31):
         super().__init__()
         self.kind = kind
-        self.net = CNNModernTCN(5)
+        self.net = CNNModernTCN(5, n_steps)
         if kind == "features":
             self.extra = nn.Linear(9, 8, bias=False)
             nn.init.zeros_(self.extra.weight)
@@ -100,7 +100,7 @@ class Residual(nn.Module):
             .clamp_min(0.014)
         )
         img = torch.stack((centered / s, v.float()), dim=2).reshape(-1, 2, 5, 5)
-        f = self.net.spatial(img)[:, :, 2, 2].reshape(len(x), 31, 8)
+        f = self.net.spatial(img)[:, :, 2, 2].reshape(len(x), x.shape[1], 8)
         if self.kind == "features":
             f = f + self.extra(extra)
         t = self.net.temporal(f.transpose(1, 2), mask=None)

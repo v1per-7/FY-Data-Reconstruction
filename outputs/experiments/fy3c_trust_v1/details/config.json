@@ -1,0 +1,24 @@
+{
+  "split_seed": 20261216,
+  "seeds": [
+    20261026,
+    20261027,
+    20261028
+  ],
+  "dev": "2018 spatial 60/15/25 fit/selection/calibration",
+  "evaluation": "2019 historical held-only replay",
+  "epochs": 50,
+  "patience": 8,
+  "batch": 512,
+  "lr": 0.003,
+  "model": "two independent 32-16 SiLU MLPs; masked 3-source simplex and log absolute-error scale",
+  "sources": [
+    "linear91",
+    "frozen V3 plus attention",
+    "2014-17 seasonal prior"
+  ],
+  "calibration": "90% absolute normalized residual by availability group, rank ceil(.90*(n+1))",
+  "pick": "2018 selection pooled MAE. Baseline is V3+attention then climate when n91=0",
+  "optimizer": "AdamW wd=0.0001 clip=1",
+  "loss": "gate SmoothL1 beta=.004; scale Laplace NLL"
+}
